@@ -1,0 +1,999 @@
+FederFunk Naturalist  /  Credits by image
+
+American Crow  /  Corvus brachyrhynchos
+birds/american-crow-audubon.png
+Audubon, 1827–1838
+John James Audubon. Source via Wikimedia Commons. Preparation by FederFunk Naturalist (chiamaslab), 2026. CC BY 4.0 applies to any original contributions only.
+Public domain
+FederFunk traced the silhouette, applied an alpha mask, cropped the figure and resized it for display.
+https://commons.wikimedia.org/wiki/File:156_American_Crow.jpg
+https://commons.wikimedia.org/wiki/File:156_American_Crow.jpg#Licensing
+https://github.com/chiamaslab/federfunk-artwork
+https://creativecommons.org/licenses/by/4.0/
+
+American Crow  /  Corvus brachyrhynchos
+birds/habird-flight-corvus-brachyrhynchos-2.png
+AvianVisitors / HABirdDashboard · flight illustration
+Copyright (c) 2026 Adam Oberley, Teddy Warner, and HABirdDashboard contributors. Original illustration library: Teddy Warner / AvianVisitors. AI-generated Japanese-print-style artwork, reused under the MIT License.
+MIT
+Upstream generated illustration and background extraction retained exactly. FederFunk adds source, licence and credit metadata only; decoded RGBA pixels, alpha, pose and colours are unchanged. Resizing, composition and display dithering happen at render time.
+https://github.com/adamoberley/HABirdDashboard/blob/3f3e2e78aa6537a58a51df05ac4b34dcdb118733/avian/assets/illustrations/corvus-brachyrhynchos-2.png
+https://github.com/adamoberley/HABirdDashboard/blob/3f3e2e78aa6537a58a51df05ac4b34dcdb118733/README.md#credits--license
+https://github.com/adamoberley/HABirdDashboard/blob/3f3e2e78aa6537a58a51df05ac4b34dcdb118733/LICENSE
+The complete notice is included in MIT.txt.
+
+American Goldfinch  /  Spinus tristis
+birds/american-goldfinch-fuertes.png
+Fuertes, 1919
+Louis Agassiz Fuertes. Scan via the Biodiversity Heritage Library. Preparation by FederFunk Naturalist (chiamaslab), 2026. CC BY 4.0 applies to any original contributions only.
+Public domain
+FederFunk traced the silhouette, applied an alpha mask, cropped the figure and resized it for display.
+https://commons.wikimedia.org/wiki/File:Chicoree_the_Goldfinch.jpg
+https://www.biodiversitylibrary.org/page/18025018
+https://commons.wikimedia.org/wiki/File:Chicoree_the_Goldfinch.jpg#Licensing
+https://github.com/chiamaslab/federfunk-artwork
+https://creativecommons.org/licenses/by/4.0/
+
+American Kestrel  /  Falco sparverius
+birds/fugleramme-na-falco-sparverius.png
+Audubon, Birds of America · Fugleramme
+John James Audubon; Robert Havell; courtesy of the John James Audubon Center at Mill Grove, Montgomery County Audubon Collection, and Zebra Publishing; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0.
+CC BY-SA 4.0
+Upstream: historical plate cut and digitally restored for Fugleramme, with a pale paper halo on some figures. FederFunk: lossless RGBA WebP-to-PNG conversion only; no painted, generated or reconstructed anatomy. Composition, resizing and display color conversion occur only at render time.
+https://www.audubon.org/art/birds-of-america/american-sparrow-hawk
+https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/birds/falco-sparverius.webp
+https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/ATTRIBUTION.md
+https://creativecommons.org/licenses/by-sa/4.0/
+
+American Robin  /  Turdus migratorius
+birds/robin-kittlitz.png
+Kittlitz, 1832
+Heinrich von Kittlitz. Source via Wikimedia Commons. Preparation by FederFunk Naturalist (chiamaslab), 2026. CC BY 4.0 applies to any original contributions only.
+Public domain
+FederFunk traced the silhouette, applied an alpha mask, cropped the figure and resized it for display.
+https://commons.wikimedia.org/wiki/File:Turdus_migratorius_1832.jpg
+https://commons.wikimedia.org/wiki/File:Turdus_migratorius_1832.jpg#Licensing
+https://github.com/chiamaslab/federfunk-artwork
+https://creativecommons.org/licenses/by/4.0/
+
+Barn Swallow  /  Hirundo rustica
+birds/fugleramme-na-hirundo-rustica-2.png
+von Wright, Svenska Fåglar · Fugleramme
+Magnus, Wilhelm and Ferdinand von Wright; rawpixel digitization; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0.
+CC BY-SA 4.0
+Upstream: historical plate cut and digitally restored for Fugleramme, with a pale paper halo on some figures. FederFunk: lossless RGBA WebP-to-PNG conversion only; no painted, generated or reconstructed anatomy. Composition, resizing and display color conversion occur only at render time.
+https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00018.jpg
+https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/birds/hirundo-rustica-2.webp
+https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/ATTRIBUTION.md
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Belted Kingfisher  /  Megaceryle alcyon
+birds/fugleramme-megaceryle-alcyon.png
+Audubon · perched male · Fugleramme
+John James Audubon; Robert Havell; historical plate, cutout and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Courtesy of the John James Audubon Center at Mill Grove, Montgomery County Audubon Collection, and Zebra Publishing. Prepared artwork: CC BY-SA 4.0.
+CC BY-SA 4.0
+Upstream: historical plate cut and digitally restored for Fugleramme, with paper halo. Federfunk: lossless RGBA WebP-to-PNG conversion only; no new painted, generated or reconstructed anatomy. Composition, resizing and optional display color conversion occur only at render time.
+https://www.audubon.org/art/birds-of-america/belted-kingfisher
+https://github.com/arnegiacomo/fugleramme/blob/33b943b41222b980f7bde913f3453028ea401fe7/assets/artwork/classic/birds/megaceryle-alcyon.webp
+https://github.com/arnegiacomo/fugleramme/blob/33b943b41222b980f7bde913f3453028ea401fe7/assets/artwork/classic/ATTRIBUTION.md
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Bewick's Wren  /  Thryomanes bewickii
+birds/fugleramme-na-thryomanes-bewickii.png
+Audubon, Birds of America · Fugleramme
+John James Audubon; Robert Havell; courtesy of the John James Audubon Center at Mill Grove, Montgomery County Audubon Collection, and Zebra Publishing; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0.
+CC BY-SA 4.0
+Upstream: historical plate cut and digitally restored for Fugleramme, with a pale paper halo on some figures. FederFunk: lossless RGBA WebP-to-PNG conversion only; no painted, generated or reconstructed anatomy. Composition, resizing and display color conversion occur only at render time.
+https://commons.wikimedia.org/wiki/File:18_Bewick%27s_Wren.jpg
+https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/birds/thryomanes-bewickii.webp
+https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/ATTRIBUTION.md
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Black Phoebe  /  Sayornis nigricans
+birds/fugleramme-na-sayornis-nigricans.png
+William John Swainson · Fugleramme
+William John Swainson; public-domain source scan via Wikimedia Commons; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0.
+CC BY-SA 4.0
+Upstream: historical plate cut and digitally restored for Fugleramme, with a pale paper halo on some figures. FederFunk: lossless RGBA WebP-to-PNG conversion only; no painted, generated or reconstructed anatomy. Composition, resizing and display color conversion occur only at render time.
+https://commons.wikimedia.org/wiki/File:A_selection_of_the_birds_of_Brazil_and_Mexico_(Plate_69)_(5977794422).jpg
+https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/birds/sayornis-nigricans.webp
+https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/ATTRIBUTION.md
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Black-billed Magpie  /  Pica hudsonia
+birds/black-billed-magpie-fuertes.png
+The second book of birds, plate 13 · 1901
+Louis Agassiz Fuertes. Scan via the Biodiversity Heritage Library. Preparation by FederFunk Naturalist (chiamaslab), 2026. CC BY 4.0 applies to any original contributions only.
+Public domain
+FederFunk traced the silhouette, applied an alpha mask, cropped the figure and resized it for display.
+Commons records both a public-domain scan declaration and an alternate CC BY 2.0 scan license. The retained source was downloaded directly from BHL; creator and library attribution are preserved. Alternate scan terms at https://creativecommons.org/licenses/by/2.0/
+https://commons.wikimedia.org/wiki/File%3AThe_second_book_of_birds_%28Pl._13%29_%286959762268%29.jpg
+https://www.biodiversitylibrary.org/page/13651434
+https://commons.wikimedia.org/wiki/File%3AThe_second_book_of_birds_%28Pl._13%29_%286959762268%29.jpg#Licensing
+https://github.com/chiamaslab/federfunk-artwork
+https://creativecommons.org/licenses/by/4.0/
+
+Black-capped Chickadee  /  Poecile atricapillus
+birds/black-capped-chickadee-fuertes.png
+Fuertes, 1919
+Louis Agassiz Fuertes. Scan via the Biodiversity Heritage Library. Preparation by FederFunk Naturalist (chiamaslab), 2026. CC BY 4.0 applies to any original contributions only.
+Public domain
+FederFunk traced the silhouette, applied an alpha mask, cropped the figure and resized it for display.
+https://commons.wikimedia.org/wiki/File:Tommy_Tit_the_Chickadee,_Yank-yank_the_White-breasted_Nuthatch.jpg
+https://www.biodiversitylibrary.org/page/18025058
+https://commons.wikimedia.org/wiki/File:Tommy_Tit_the_Chickadee,_Yank-yank_the_White-breasted_Nuthatch.jpg#Licensing
+https://github.com/chiamaslab/federfunk-artwork
+https://creativecommons.org/licenses/by/4.0/
+
+Black-capped Chickadee  /  Poecile atricapillus
+birds/habird-flight-poecile-atricapillus-2.png
+AvianVisitors / HABirdDashboard · flight illustration
+Copyright (c) 2026 Adam Oberley, Teddy Warner, and HABirdDashboard contributors. Original illustration library: Teddy Warner / AvianVisitors. AI-generated Japanese-print-style artwork, reused under the MIT License.
+MIT
+Upstream generated illustration and background extraction retained exactly. FederFunk adds source, licence and credit metadata only; decoded RGBA pixels, alpha, pose and colours are unchanged. Resizing, composition and display dithering happen at render time.
+https://github.com/adamoberley/HABirdDashboard/blob/3f3e2e78aa6537a58a51df05ac4b34dcdb118733/avian/assets/illustrations/poecile-atricapillus-2.png
+https://github.com/adamoberley/HABirdDashboard/blob/3f3e2e78aa6537a58a51df05ac4b34dcdb118733/README.md#credits--license
+https://github.com/adamoberley/HABirdDashboard/blob/3f3e2e78aa6537a58a51df05ac4b34dcdb118733/LICENSE
+The complete notice is included in MIT.txt.
+
+Black-crowned Night Heron  /  Nycticorax nycticorax
+birds/fugleramme-na-nycticorax-nycticorax.png
+Gould, Birds of Europe · Fugleramme
+John Gould and historical collaborators; public-domain plate scan via Wikimedia Commons; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0.
+CC BY-SA 4.0
+Upstream: historical plate cut and digitally restored for Fugleramme, with a pale paper halo on some figures. FederFunk: lossless RGBA WebP-to-PNG conversion only; no painted, generated or reconstructed anatomy. Composition, resizing and display color conversion occur only at render time.
+https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeIVCommon_Night_Heron.jpg
+https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/birds/nycticorax-nycticorax.webp
+https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/ATTRIBUTION.md
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Broad-tailed Hummingbird  /  Selasphorus platycercus
+birds/fugleramme-na-selasphorus-platycercus.png
+William John Swainson · Fugleramme
+William John Swainson; public-domain source scan via Wikimedia Commons; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0.
+CC BY-SA 4.0
+Upstream: historical plate cut and digitally restored for Fugleramme, with a pale paper halo on some figures. FederFunk: lossless RGBA WebP-to-PNG conversion only; no painted, generated or reconstructed anatomy. Composition, resizing and display color conversion occur only at render time.
+https://commons.wikimedia.org/wiki/File:Selasphorus_platycercus_1841.jpg
+https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/birds/selasphorus-platycercus.webp
+https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/ATTRIBUTION.md
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Brown Creeper  /  Certhia americana
+birds/fugleramme-na-certhia-americana.png
+Audubon, Birds of America · Fugleramme
+John James Audubon; Robert Havell; courtesy of the John James Audubon Center at Mill Grove, Montgomery County Audubon Collection, and Zebra Publishing; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0. FederFunk / chiamaslab: AI-assisted background and support removal using OpenAI image editing, 2026-10-27; adapted image remains CC BY-SA 4.0.
+CC BY-SA 4.0
+Fugleramme restored and cut out the historical illustration. On 2026-10-27 FederFunk used AI-assisted editing to remove the background and support. Fine edge details may differ from the source. Adaptation released under CC BY-SA 4.0.
+https://commons.wikimedia.org/wiki/File:415_I._Brown_Creeper_-_2._Californian_Nuthatch.jpg
+https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/birds/certhia-americana.webp
+https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/ATTRIBUTION.md
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Burrowing Owl  /  Athene cunicularia
+birds/fugleramme-na-athene-cunicularia.png
+Audubon, Birds of America · Fugleramme
+John James Audubon; Robert Havell; courtesy of the John James Audubon Center at Mill Grove, Montgomery County Audubon Collection, and Zebra Publishing; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0.
+CC BY-SA 4.0
+Upstream: historical plate cut and digitally restored for Fugleramme, with a pale paper halo on some figures. FederFunk: lossless RGBA WebP-to-PNG conversion only; no painted, generated or reconstructed anatomy. Composition, resizing and display color conversion occur only at render time.
+https://media.audubon.org/boa_illustration/plate-432-burrowing-owl.jpg
+https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/birds/athene-cunicularia.webp
+https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/ATTRIBUTION.md
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Bushtit  /  Psaltriparus minimus
+birds/fugleramme-na-psaltriparus-minimus-2.png
+Louis Agassiz Fuertes · Fugleramme
+Louis Agassiz Fuertes; historical source scan via Wikimedia Commons, Biodiversity Heritage Library or Internet Archive; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0.
+CC BY-SA 4.0
+Upstream: historical plate cut and digitally restored for Fugleramme, with a pale paper halo on some figures. FederFunk: lossless RGBA WebP-to-PNG conversion only; no painted, generated or reconstructed anatomy. Composition, resizing and display color conversion occur only at render time.
+https://archive.org/details/birdsofcaliforni30beal/page/n7/mode/1up
+https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/birds/psaltriparus-minimus-2.webp
+https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/ATTRIBUTION.md
+https://creativecommons.org/licenses/by-sa/4.0/
+
+California Quail  /  Callipepla californica
+birds/fugleramme-na-callipepla-californica.png
+Audubon, Birds of America · Fugleramme
+John James Audubon; Robert Havell; courtesy of the John James Audubon Center at Mill Grove, Montgomery County Audubon Collection, and Zebra Publishing; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0.
+CC BY-SA 4.0
+Upstream: historical plate cut and digitally restored for Fugleramme, with a pale paper halo on some figures. FederFunk: lossless RGBA WebP-to-PNG conversion only; no painted, generated or reconstructed anatomy. Composition, resizing and display color conversion occur only at render time.
+https://www.audubon.org/art/birds-of-america/california-partridge
+https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/birds/callipepla-californica.webp
+https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/ATTRIBUTION.md
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Canada Goose  /  Branta canadensis
+birds/fugleramme-na-branta-canadensis.png
+Morris, British Game Birds · Fugleramme
+Beverley R. Morris and historical collaborators; Biodiversity Heritage Library source scan via Wikimedia Commons; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0.
+CC BY-SA 4.0
+Upstream: historical plate cut and digitally restored for Fugleramme, with a pale paper halo on some figures. FederFunk: lossless RGBA WebP-to-PNG conversion only; no painted, generated or reconstructed anatomy. Composition, resizing and display color conversion occur only at render time.
+https://commons.wikimedia.org/wiki/File:British_game_birds_and_wildfowl_(Plate_32)_(8093637854).jpg
+https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/birds/branta-canadensis.webp
+https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/ATTRIBUTION.md
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Canyon Wren  /  Catherpes mexicanus
+birds/canyon-wren-cassin.png
+Cassin, 1862
+William E. Hitchcock; John T. Bowen (Cassin, plate 30). Scan via the Biodiversity Heritage Library. Preparation by FederFunk Naturalist (chiamaslab), 2026. CC BY 4.0 applies to any original contributions only.
+Public domain
+FederFunk traced the silhouette, applied an alpha mask, cropped the figure and resized it for display.
+Commons explicitly marks the scan public domain (PD-scan). Retained source downloaded directly from BHL.
+https://commons.wikimedia.org/wiki/File%3AIllustrations_of_the_birds_of_California%2C_Texas%2C_Oregon%2C_British_and_Russian_America_%28Plate_30%29_%286306537648%29.jpg
+https://www.biodiversitylibrary.org/page/27214293
+https://commons.wikimedia.org/wiki/File%3AIllustrations_of_the_birds_of_California%2C_Texas%2C_Oregon%2C_British_and_Russian_America_%28Plate_30%29_%286306537648%29.jpg#Licensing
+https://github.com/chiamaslab/federfunk-artwork
+https://creativecommons.org/licenses/by/4.0/
+
+Canyon Wren  /  Catherpes mexicanus
+birds/habird-flight-catherpes-mexicanus-2.png
+AvianVisitors / HABirdDashboard · flight illustration
+Copyright (c) 2026 Adam Oberley, Teddy Warner, and HABirdDashboard contributors. Original illustration library: Teddy Warner / AvianVisitors. AI-generated Japanese-print-style artwork, reused under the MIT License.
+MIT
+Upstream generated illustration and background extraction retained exactly. FederFunk adds source, licence and credit metadata only; decoded RGBA pixels, alpha, pose and colours are unchanged. Resizing, composition and display dithering happen at render time.
+https://github.com/adamoberley/HABirdDashboard/blob/3f3e2e78aa6537a58a51df05ac4b34dcdb118733/avian/assets/illustrations/catherpes-mexicanus-2.png
+https://github.com/adamoberley/HABirdDashboard/blob/3f3e2e78aa6537a58a51df05ac4b34dcdb118733/README.md#credits--license
+https://github.com/adamoberley/HABirdDashboard/blob/3f3e2e78aa6537a58a51df05ac4b34dcdb118733/LICENSE
+The complete notice is included in MIT.txt.
+
+Cedar Waxwing  /  Bombycilla cedrorum
+birds/cedar-waxwing-fuertes.png
+Fuertes, 1919
+Louis Agassiz Fuertes. Source via Wikimedia Commons. Preparation by FederFunk Naturalist (chiamaslab), 2026. CC BY 4.0 applies to any original contributions only.
+Public domain
+FederFunk traced the silhouette, applied an alpha mask, cropped the figure and resized it for display.
+https://commons.wikimedia.org/wiki/File:Dandy_the_Cedar_Waxwing.jpg
+https://commons.wikimedia.org/wiki/File:Dandy_the_Cedar_Waxwing.jpg#Licensing
+https://github.com/chiamaslab/federfunk-artwork
+https://creativecommons.org/licenses/by/4.0/
+
+Common Grackle  /  Quiscalus quiscula
+birds/fugleramme-na-quiscalus-quiscula.png
+Vieillot · Fugleramme
+Louis Pierre Vieillot and historical collaborators; University of Amsterdam Special Collections source via Wikimedia Commons; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0.
+CC BY-SA 4.0
+Upstream: historical plate cut and digitally restored for Fugleramme, with a pale paper halo on some figures. FederFunk: lossless RGBA WebP-to-PNG conversion only; no painted, generated or reconstructed anatomy. Composition, resizing and display color conversion occur only at render time.
+https://commons.wikimedia.org/wiki/File:Quiscalus_purpureus_-_1825-1834_-_Print_-_Iconographia_Zoologica_-_Special_Collections_University_of_Amsterdam_-_UBA01_IZ15800301.tif
+https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/birds/quiscalus-quiscula.webp
+https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/ATTRIBUTION.md
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Common Loon  /  Gavia immer
+birds/fugleramme-na-gavia-immer-2.png
+von Wright, Svenska Fåglar · Fugleramme
+Magnus, Wilhelm and Ferdinand von Wright; rawpixel digitization; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0.
+CC BY-SA 4.0
+Upstream: historical plate cut and digitally restored for Fugleramme, with a pale paper halo on some figures. FederFunk: lossless RGBA WebP-to-PNG conversion only; no painted, generated or reconstructed anatomy. Composition, resizing and display color conversion occur only at render time.
+https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00168.jpg
+https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/birds/gavia-immer-2.webp
+https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/ATTRIBUTION.md
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Common Nighthawk  /  Chordeiles minor
+birds/fugleramme-chordeiles-minor.png
+Audubon · flying · Fugleramme
+John James Audubon; Robert Havell; historical plate, cutout and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Courtesy of the John James Audubon Center at Mill Grove, Montgomery County Audubon Collection, and Zebra Publishing. Prepared artwork: CC BY-SA 4.0.
+CC BY-SA 4.0
+Upstream: historical plate cut and digitally restored for Fugleramme, with paper halo. Federfunk: lossless RGBA WebP-to-PNG conversion only; no new painted, generated or reconstructed anatomy. Composition, resizing and optional display color conversion occur only at render time.
+https://media.audubon.org/boa_illustration/plate-147-night-hawk.jpg
+https://github.com/arnegiacomo/fugleramme/blob/33b943b41222b980f7bde913f3453028ea401fe7/assets/artwork/classic/birds/chordeiles-minor.webp
+https://github.com/arnegiacomo/fugleramme/blob/33b943b41222b980f7bde913f3453028ea401fe7/assets/artwork/classic/ATTRIBUTION.md
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Common Raven  /  Corvus corax
+birds/fugleramme-corvus-corax.png
+Gould · perched · Fugleramme
+John and Elizabeth Gould; historical plate, cutout and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Source scan: University of Kansas Libraries. Prepared artwork: CC BY-SA 4.0.
+CC BY-SA 4.0
+Upstream: historical plate cut and digitally restored for Fugleramme, with paper halo. Federfunk: lossless RGBA WebP-to-PNG conversion only; no new painted, generated or reconstructed anatomy. Composition, resizing and optional display color conversion occur only at render time.
+https://digital.lib.ku.edu/ku-gould/10527
+https://github.com/arnegiacomo/fugleramme/blob/33b943b41222b980f7bde913f3453028ea401fe7/assets/artwork/classic/birds/corvus-corax.webp
+https://github.com/arnegiacomo/fugleramme/blob/33b943b41222b980f7bde913f3453028ea401fe7/assets/artwork/classic/ATTRIBUTION.md
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Common Raven  /  Corvus corax
+birds/habird-flight-corvus-corax-2.png
+AvianVisitors / HABirdDashboard · flight illustration
+Copyright (c) 2026 Adam Oberley, Teddy Warner, and HABirdDashboard contributors. Original illustration library: Teddy Warner / AvianVisitors. AI-generated Japanese-print-style artwork, reused under the MIT License.
+MIT
+Upstream generated illustration and background extraction retained exactly. FederFunk adds source, licence and credit metadata only; decoded RGBA pixels, alpha, pose and colours are unchanged. Resizing, composition and display dithering happen at render time.
+https://github.com/adamoberley/HABirdDashboard/blob/3f3e2e78aa6537a58a51df05ac4b34dcdb118733/avian/assets/illustrations/corvus-corax-2.png
+https://github.com/adamoberley/HABirdDashboard/blob/3f3e2e78aa6537a58a51df05ac4b34dcdb118733/README.md#credits--license
+https://github.com/adamoberley/HABirdDashboard/blob/3f3e2e78aa6537a58a51df05ac4b34dcdb118733/LICENSE
+The complete notice is included in MIT.txt.
+
+Cooper’s Hawk  /  Accipiter cooperii
+birds/fugleramme-astur-cooperii.png
+Audubon · flying · Fugleramme
+John James Audubon; Robert Havell; historical plate, cutout and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Courtesy of the John James Audubon Center at Mill Grove, Montgomery County Audubon Collection, and Zebra Publishing. Prepared artwork: CC BY-SA 4.0.
+CC BY-SA 4.0
+Upstream: historical plate cut and digitally restored for Fugleramme, with paper halo. Federfunk: lossless RGBA WebP-to-PNG conversion only; no new painted, generated or reconstructed anatomy. Composition, resizing and optional display color conversion occur only at render time.
+https://media.audubon.org/boa_illustration/plate-36-stanley-hawk.jpg
+https://github.com/arnegiacomo/fugleramme/blob/33b943b41222b980f7bde913f3453028ea401fe7/assets/artwork/classic/birds/astur-cooperii.webp
+https://github.com/arnegiacomo/fugleramme/blob/33b943b41222b980f7bde913f3453028ea401fe7/assets/artwork/classic/ATTRIBUTION.md
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Cooper's Hawk  /  Accipiter cooperii
+birds/habird-flight-accipiter-cooperii-2.png
+AvianVisitors / HABirdDashboard · flight illustration
+Copyright (c) 2026 Adam Oberley, Teddy Warner, and HABirdDashboard contributors. Original illustration library: Teddy Warner / AvianVisitors. AI-generated Japanese-print-style artwork, reused under the MIT License.
+MIT
+Upstream generated illustration and background extraction retained exactly. FederFunk adds source, licence and credit metadata only; decoded RGBA pixels, alpha, pose and colours are unchanged. Resizing, composition and display dithering happen at render time.
+https://github.com/adamoberley/HABirdDashboard/blob/3f3e2e78aa6537a58a51df05ac4b34dcdb118733/avian/assets/illustrations/accipiter-cooperii-2.png
+https://github.com/adamoberley/HABirdDashboard/blob/3f3e2e78aa6537a58a51df05ac4b34dcdb118733/README.md#credits--license
+https://github.com/adamoberley/HABirdDashboard/blob/3f3e2e78aa6537a58a51df05ac4b34dcdb118733/LICENSE
+The complete notice is included in MIT.txt.
+
+Dark-eyed Junco  /  Junco hyemalis
+birds/fugleramme-na-junco-hyemalis.png
+Audubon, Birds of America · Fugleramme
+John James Audubon; Robert Havell; courtesy of the John James Audubon Center at Mill Grove, Montgomery County Audubon Collection, and Zebra Publishing; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0.
+CC BY-SA 4.0
+Upstream: historical plate cut and digitally restored for Fugleramme, with a pale paper halo on some figures. FederFunk: lossless RGBA WebP-to-PNG conversion only; no painted, generated or reconstructed anatomy. Composition, resizing and display color conversion occur only at render time.
+https://www.audubon.org/art/birds-of-america/snow-bird
+https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/birds/junco-hyemalis.webp
+https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/ATTRIBUTION.md
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Downy Woodpecker  /  Dryobates pubescens
+birds/downy-woodpecker-seton.png
+Seton · climbing male, 1900
+Ernest Thompson Seton. Scan via the Biodiversity Heritage Library. Preparation by FederFunk Naturalist (chiamaslab), 2026. CC BY 4.0 applies to any original contributions only.
+Public domain
+FederFunk traced the silhouette, applied an alpha mask, cropped the figure and resized it for display.
+https://commons.wikimedia.org/wiki/File:Bird-life_%28Plate_XXIV%29_BHL7855802.jpg
+https://www.biodiversitylibrary.org/page/7855802
+https://commons.wikimedia.org/wiki/File:Bird-life_%28Plate_XXIV%29_BHL7855802.jpg#Licensing
+https://github.com/chiamaslab/federfunk-artwork
+https://creativecommons.org/licenses/by/4.0/
+
+Eastern Kingbird  /  Tyrannus tyrannus
+birds/fugleramme-na-tyrannus-tyrannus.png
+Louis Agassiz Fuertes · Fugleramme
+Louis Agassiz Fuertes; historical source scan via Wikimedia Commons, Biodiversity Heritage Library or Internet Archive; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0.
+CC BY-SA 4.0
+Upstream: historical plate cut and digitally restored for Fugleramme, with a pale paper halo on some figures. FederFunk: lossless RGBA WebP-to-PNG conversion only; no painted, generated or reconstructed anatomy. Composition, resizing and display color conversion occur only at render time.
+https://commons.wikimedia.org/wiki/Category:Birds_of_New_York_(1912)#/media/File:Annual_report_(1912)_(18431073241).jpg
+https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/birds/tyrannus-tyrannus.webp
+https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/ATTRIBUTION.md
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Eurasian Collared-Dove  /  Streptopelia decaocto
+birds/collared-dove-keulemans.png
+Keulemans · perched, 1891
+John Gerrard Keulemans. Source via Wikimedia Commons. Preparation by FederFunk Naturalist (chiamaslab), 2026. CC BY 4.0 applies to any original contributions only.
+Public domain
+FederFunk traced the silhouette, applied an alpha mask, cropped the figure and resized it for display.
+https://commons.wikimedia.org/wiki/File:TurturStoliczkaeKeulemans.jpg
+https://archive.org/stream/Aves00Shar#page/XIV/mode/1up
+https://commons.wikimedia.org/wiki/File:TurturStoliczkaeKeulemans.jpg#Licensing
+https://github.com/chiamaslab/federfunk-artwork
+https://creativecommons.org/licenses/by/4.0/
+
+European Starling  /  Sturnus vulgaris
+birds/starling-gould-summer.png
+Summer plumage · Gould & Richter
+John Gould and Henry Constantine Richter. Source via Wikimedia Commons. Preparation by FederFunk Naturalist (chiamaslab), 2026. CC BY 4.0 applies to any original contributions only.
+Public domain
+FederFunk traced the silhouette, applied an alpha mask, cropped the figure and resized it for display.
+https://commons.wikimedia.org/wiki/File:SturnusVulgarisGould.jpg
+https://commons.wikimedia.org/wiki/File:SturnusVulgarisGould.jpg#Licensing
+https://github.com/chiamaslab/federfunk-artwork
+https://creativecommons.org/licenses/by/4.0/
+
+European Starling  /  Sturnus vulgaris
+birds/starling-gould-winter.png
+Winter plumage · Gould & Richter
+John Gould and Henry Constantine Richter. Source via Wikimedia Commons. Preparation by FederFunk Naturalist (chiamaslab), 2026. CC BY 4.0 applies to any original contributions only.
+Public domain
+FederFunk traced the silhouette, applied an alpha mask, cropped the figure and resized it for display.
+https://commons.wikimedia.org/wiki/File:SturnusVulgarisGould.jpg
+https://commons.wikimedia.org/wiki/File:SturnusVulgarisGould.jpg#Licensing
+https://github.com/chiamaslab/federfunk-artwork
+https://creativecommons.org/licenses/by/4.0/
+
+Evening Grosbeak  /  Coccothraustes vespertinus
+birds/evening-grosbeak-brooks-female.png
+The birds of California, plate 15 · 1923
+Allan Brooks; Biodiversity Heritage Library and Smithsonian Libraries (scan). Cropped and alpha-masked. Preparation by FederFunk Naturalist (chiamaslab), 2026. CC BY 4.0 applies to any original contributions only.
+CC BY 2.0
+FederFunk traced the silhouette, applied an alpha mask, cropped the figure and resized it for display.
+https://commons.wikimedia.org/wiki/File:The_birds_of_California_%28Plate_15%29_%287699536850%29.jpg
+https://www.biodiversitylibrary.org/page/39754073
+https://creativecommons.org/licenses/by/2.0/
+https://github.com/chiamaslab/federfunk-artwork
+https://creativecommons.org/licenses/by/4.0/
+
+Great Blue Heron  /  Ardea herodias
+birds/great-blue-heron-butler.png
+Butler, 1891
+Uncredited illustrator, published by Amos W. Butler. Scan via the Biodiversity Heritage Library. Preparation by FederFunk Naturalist (chiamaslab), 2026. CC BY 4.0 applies to any original contributions only.
+Public domain
+FederFunk traced the silhouette, applied an alpha mask, cropped the figure and resized it for display.
+https://commons.wikimedia.org/wiki/File:Ardea_herodias_1891.jpg
+https://www.biodiversitylibrary.org/bibliography/14085
+https://commons.wikimedia.org/wiki/File:Ardea_herodias_1891.jpg#Licensing
+https://github.com/chiamaslab/federfunk-artwork
+https://creativecommons.org/licenses/by/4.0/
+
+Great Horned Owl  /  Bubo virginianus
+birds/great-horned-owl-audubon.png
+Audubon, plate 61
+John James Audubon; Robert Havell. Source via Wikimedia Commons. Preparation by FederFunk Naturalist (chiamaslab), 2026. CC BY 4.0 applies to any original contributions only.
+Public domain
+FederFunk traced the silhouette, applied an alpha mask, cropped the figure and resized it for display.
+https://commons.wikimedia.org/wiki/File%3A61_Great_Horned_Owl.jpg
+https://images.library.pitt.edu/a/audubon/
+https://commons.wikimedia.org/wiki/File%3A61_Great_Horned_Owl.jpg#Licensing
+https://github.com/chiamaslab/federfunk-artwork
+https://creativecommons.org/licenses/by/4.0/
+
+Great Horned Owl  /  Bubo virginianus
+birds/habird-flight-bubo-virginianus-2.png
+AvianVisitors / HABirdDashboard · flight illustration
+Copyright (c) 2026 Adam Oberley, Teddy Warner, and HABirdDashboard contributors. Original illustration library: Teddy Warner / AvianVisitors. AI-generated Japanese-print-style artwork, reused under the MIT License.
+MIT
+Upstream generated illustration and background extraction retained exactly. FederFunk adds source, licence and credit metadata only; decoded RGBA pixels, alpha, pose and colours are unchanged. Resizing, composition and display dithering happen at render time.
+https://github.com/adamoberley/HABirdDashboard/blob/3f3e2e78aa6537a58a51df05ac4b34dcdb118733/avian/assets/illustrations/bubo-virginianus-2.png
+https://github.com/adamoberley/HABirdDashboard/blob/3f3e2e78aa6537a58a51df05ac4b34dcdb118733/README.md#credits--license
+https://github.com/adamoberley/HABirdDashboard/blob/3f3e2e78aa6537a58a51df05ac4b34dcdb118733/LICENSE
+The complete notice is included in MIT.txt.
+
+Greater White-fronted Goose  /  Anser albifrons
+birds/fugleramme-na-anser-albifrons-2.png
+von Wright, Svenska Fåglar · Fugleramme
+Magnus, Wilhelm and Ferdinand von Wright; rawpixel digitization; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0. FederFunk / chiamaslab: AI-assisted background and support removal using OpenAI image editing, 2026-10-27; adapted image remains CC BY-SA 4.0.
+CC BY-SA 4.0
+Fugleramme restored and cut out the historical illustration. On 2026-10-27 FederFunk used AI-assisted editing to remove the background and support. Fine edge details may differ from the source. Adaptation released under CC BY-SA 4.0.
+https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00286.jpg
+https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/birds/anser-albifrons-2.webp
+https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/ATTRIBUTION.md
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Hermit Thrush  /  Catharus guttatus
+birds/habird-flight-catharus-guttatus-2.png
+AvianVisitors / HABirdDashboard · flight illustration
+Copyright (c) 2026 Adam Oberley, Teddy Warner, and HABirdDashboard contributors. Original illustration library: Teddy Warner / AvianVisitors. AI-generated Japanese-print-style artwork, reused under the MIT License.
+MIT
+Upstream generated illustration and background extraction retained exactly. FederFunk adds source, licence and credit metadata only; decoded RGBA pixels, alpha, pose and colours are unchanged. Resizing, composition and display dithering happen at render time.
+https://github.com/adamoberley/HABirdDashboard/blob/3f3e2e78aa6537a58a51df05ac4b34dcdb118733/avian/assets/illustrations/catharus-guttatus-2.png
+https://github.com/adamoberley/HABirdDashboard/blob/3f3e2e78aa6537a58a51df05ac4b34dcdb118733/README.md#credits--license
+https://github.com/adamoberley/HABirdDashboard/blob/3f3e2e78aa6537a58a51df05ac4b34dcdb118733/LICENSE
+The complete notice is included in MIT.txt.
+
+House Finch  /  Haemorhous mexicanus
+birds/house-finch-cassin-male.png
+Male · Cassin, 1862
+George G. White; William E. Hitchcock; John T. Bowen (Cassin plate 13). Scan via the Biodiversity Heritage Library. Preparation by FederFunk Naturalist (chiamaslab), 2026. CC BY 4.0 applies to any original contributions only.
+Public domain
+FederFunk traced the silhouette, applied an alpha mask, cropped the figure and resized it for display.
+https://commons.wikimedia.org/wiki/File:Illustrations_of_the_birds_of_California,_Texas,_Oregon,_British_and_Russian_America_(Plate_13)_(6306532410).jpg
+https://www.biodiversitylibrary.org/page/27214159
+https://commons.wikimedia.org/wiki/File:Illustrations_of_the_birds_of_California,_Texas,_Oregon,_British_and_Russian_America_(Plate_13)_(6306532410).jpg#Licensing
+https://github.com/chiamaslab/federfunk-artwork
+https://creativecommons.org/licenses/by/4.0/
+
+House Finch  /  Haemorhous mexicanus
+birds/house-finch-cassin-female.png
+Female · Cassin, 1862
+George G. White; William E. Hitchcock; John T. Bowen (Cassin plate 13). Scan via the Biodiversity Heritage Library. Preparation by FederFunk Naturalist (chiamaslab), 2026. CC BY 4.0 applies to any original contributions only.
+Public domain
+FederFunk traced the silhouette, applied an alpha mask, cropped the figure and resized it for display.
+https://commons.wikimedia.org/wiki/File:Illustrations_of_the_birds_of_California,_Texas,_Oregon,_British_and_Russian_America_(Plate_13)_(6306532410).jpg
+https://www.biodiversitylibrary.org/page/27214159
+https://commons.wikimedia.org/wiki/File:Illustrations_of_the_birds_of_California,_Texas,_Oregon,_British_and_Russian_America_(Plate_13)_(6306532410).jpg#Licensing
+https://github.com/chiamaslab/federfunk-artwork
+https://creativecommons.org/licenses/by/4.0/
+
+House Finch  /  Haemorhous mexicanus
+birds/fugleramme-haemorhous-mexicanus.png
+Audubon · leaning male · Fugleramme
+John James Audubon; Robert Havell; historical plate, cutout and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Courtesy of the John James Audubon Center at Mill Grove, Montgomery County Audubon Collection, and Zebra Publishing. Prepared artwork: CC BY-SA 4.0.
+CC BY-SA 4.0
+Upstream: historical plate cut and digitally restored for Fugleramme, with paper halo. Federfunk: lossless RGBA WebP-to-PNG conversion only; no new painted, generated or reconstructed anatomy. Composition, resizing and optional display color conversion occur only at render time.
+https://media.audubon.org/boa_illustration/plate-424-lazuli-finch.jpg
+https://github.com/arnegiacomo/fugleramme/blob/33b943b41222b980f7bde913f3453028ea401fe7/assets/artwork/classic/birds/haemorhous-mexicanus.webp
+https://github.com/arnegiacomo/fugleramme/blob/33b943b41222b980f7bde913f3453028ea401fe7/assets/artwork/classic/ATTRIBUTION.md
+https://creativecommons.org/licenses/by-sa/4.0/
+
+House Finch  /  Haemorhous mexicanus
+birds/habird-flight-haemorhous-mexicanus-2.png
+AvianVisitors / HABirdDashboard · flight illustration
+Copyright (c) 2026 Adam Oberley, Teddy Warner, and HABirdDashboard contributors. Original illustration library: Teddy Warner / AvianVisitors. AI-generated Japanese-print-style artwork, reused under the MIT License.
+MIT
+Upstream generated illustration and background extraction retained exactly. FederFunk adds source, licence and credit metadata only; decoded RGBA pixels, alpha, pose and colours are unchanged. Resizing, composition and display dithering happen at render time.
+https://github.com/adamoberley/HABirdDashboard/blob/3f3e2e78aa6537a58a51df05ac4b34dcdb118733/avian/assets/illustrations/haemorhous-mexicanus-2.png
+https://github.com/adamoberley/HABirdDashboard/blob/3f3e2e78aa6537a58a51df05ac4b34dcdb118733/README.md#credits--license
+https://github.com/adamoberley/HABirdDashboard/blob/3f3e2e78aa6537a58a51df05ac4b34dcdb118733/LICENSE
+The complete notice is included in MIT.txt.
+
+House Sparrow  /  Passer domesticus
+birds/fugleramme-passer-domesticus.png
+von Wright · male · Fugleramme
+Magnus von Wright; rawpixel digitization; historical plate, cutout and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0.
+CC BY-SA 4.0
+Upstream: historical plate cut and digitally restored for Fugleramme, with paper halo. Federfunk: lossless RGBA WebP-to-PNG conversion only; no new painted, generated or reconstructed anatomy. Composition, resizing and optional display color conversion occur only at render time.
+https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00220.jpg
+https://github.com/arnegiacomo/fugleramme/blob/33b943b41222b980f7bde913f3453028ea401fe7/assets/artwork/classic/birds/passer-domesticus.webp
+https://github.com/arnegiacomo/fugleramme/blob/33b943b41222b980f7bde913f3453028ea401fe7/assets/artwork/classic/ATTRIBUTION.md
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Killdeer  /  Charadrius vociferus
+birds/killdeer-seton.png
+Seton, 1900
+Ernest Thompson Seton. Scan via the Biodiversity Heritage Library. Preparation by FederFunk Naturalist (chiamaslab), 2026. CC BY 4.0 applies to any original contributions only.
+Public domain
+FederFunk traced the silhouette, applied an alpha mask, cropped the figure and resized it for display.
+https://commons.wikimedia.org/wiki/File:Bird-life_%28Plate_XI%29_BHL7855744.jpg
+https://www.biodiversitylibrary.org/page/7855744
+https://commons.wikimedia.org/wiki/File:Bird-life_%28Plate_XI%29_BHL7855744.jpg#Licensing
+https://github.com/chiamaslab/federfunk-artwork
+https://creativecommons.org/licenses/by/4.0/
+
+Lesser Goldfinch  /  Spinus psaltria
+birds/lesser-goldfinch-brooks-male.png
+The birds of California, plate 18 · 1923
+Allan Brooks; Biodiversity Heritage Library / Smithsonian Libraries, CC BY 2.0. Cropped, masked and resized. Preparation by FederFunk Naturalist (chiamaslab), 2026. CC BY 4.0 applies to any original contributions only.
+CC BY 2.0 (source scan; historical illustration public domain)
+FederFunk traced the silhouette, applied an alpha mask, cropped the figure and resized it for display.
+https://commons.wikimedia.org/wiki/File:The_birds_of_California_%28Plate_18%29_%287699539986%29.jpg
+https://www.biodiversitylibrary.org/page/39754137
+https://creativecommons.org/licenses/by/2.0/
+https://github.com/chiamaslab/federfunk-artwork
+https://creativecommons.org/licenses/by/4.0/
+
+Mountain Chickadee  /  Poecile gambeli
+birds/mountain-chickadee-fuertes.png
+Fuertes, 1902
+Louis Agassiz Fuertes. Scan via the Biodiversity Heritage Library. Preparation by FederFunk Naturalist (chiamaslab), 2026. CC BY 4.0 applies to any original contributions only.
+Public domain
+FederFunk traced the silhouette, applied an alpha mask, cropped the figure and resized it for display. Recorded rotation of -90 degrees.
+https://commons.wikimedia.org/wiki/File%3AHandbook_of_birds_of_the_western_United_States_BHL7576540.jpg
+https://www.biodiversitylibrary.org/page/7576540
+https://commons.wikimedia.org/wiki/File%3AHandbook_of_birds_of_the_western_United_States_BHL7576540.jpg#Licensing
+https://github.com/chiamaslab/federfunk-artwork
+https://creativecommons.org/licenses/by/4.0/
+
+Mourning Dove  /  Zenaida macroura
+birds/habird-flight-zenaida-macroura-2.png
+AvianVisitors / HABirdDashboard · flight illustration
+Copyright (c) 2026 Adam Oberley, Teddy Warner, and HABirdDashboard contributors. Original illustration library: Teddy Warner / AvianVisitors. AI-generated Japanese-print-style artwork, reused under the MIT License.
+MIT
+Upstream generated illustration and background extraction retained exactly. FederFunk adds source, licence and credit metadata only; decoded RGBA pixels, alpha, pose and colours are unchanged. Resizing, composition and display dithering happen at render time.
+https://github.com/adamoberley/HABirdDashboard/blob/3f3e2e78aa6537a58a51df05ac4b34dcdb118733/avian/assets/illustrations/zenaida-macroura-2.png
+https://github.com/adamoberley/HABirdDashboard/blob/3f3e2e78aa6537a58a51df05ac4b34dcdb118733/README.md#credits--license
+https://github.com/adamoberley/HABirdDashboard/blob/3f3e2e78aa6537a58a51df05ac4b34dcdb118733/LICENSE
+The complete notice is included in MIT.txt.
+
+Northern Flicker  /  Colaptes auratus
+birds/northern-flicker-fuertes.png
+Fuertes, 1919
+Louis Agassiz Fuertes. Scan via the Biodiversity Heritage Library. Preparation by FederFunk Naturalist (chiamaslab), 2026. CC BY 4.0 applies to any original contributions only.
+Public domain
+FederFunk traced the silhouette, applied an alpha mask, cropped the figure and resized it for display. Recorded rotation of -45 degrees.
+https://commons.wikimedia.org/wiki/File:Yellow_Wing_the_Flicker.jpg
+https://www.biodiversitylibrary.org/page/18024812
+https://commons.wikimedia.org/wiki/File:Yellow_Wing_the_Flicker.jpg#Licensing
+https://github.com/chiamaslab/federfunk-artwork
+https://creativecommons.org/licenses/by/4.0/
+
+Northern Flicker  /  Colaptes auratus
+birds/fugleramme-colaptes-auratus.png
+Audubon · upright perched · Fugleramme
+John James Audubon; Robert Havell; historical plate, cutout and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Courtesy of the John James Audubon Center at Mill Grove, Montgomery County Audubon Collection, and Zebra Publishing. Prepared artwork: CC BY-SA 4.0.
+CC BY-SA 4.0
+Upstream: historical plate cut and digitally restored for Fugleramme, with paper halo. Federfunk: lossless RGBA WebP-to-PNG conversion only; no new painted, generated or reconstructed anatomy. Composition, resizing and optional display color conversion occur only at render time.
+https://media.audubon.org/boa_illustration/plate-37-golden-winged-woodpecker.jpg
+https://github.com/arnegiacomo/fugleramme/blob/33b943b41222b980f7bde913f3453028ea401fe7/assets/artwork/classic/birds/colaptes-auratus.webp
+https://github.com/arnegiacomo/fugleramme/blob/33b943b41222b980f7bde913f3453028ea401fe7/assets/artwork/classic/ATTRIBUTION.md
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Peregrine Falcon  /  Falco peregrinus
+birds/fugleramme-na-falco-peregrinus-2.png
+von Wright, Svenska Fåglar · Fugleramme
+Magnus, Wilhelm and Ferdinand von Wright; rawpixel digitization; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0.
+CC BY-SA 4.0
+Upstream: historical plate cut and digitally restored for Fugleramme, with a pale paper halo on some figures. FederFunk: lossless RGBA WebP-to-PNG conversion only; no painted, generated or reconstructed anatomy. Composition, resizing and display color conversion occur only at render time.
+https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00082.jpg
+https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/birds/falco-peregrinus-2.webp
+https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/ATTRIBUTION.md
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Pileated Woodpecker  /  Dryocopus pileatus
+birds/fugleramme-na-dryocopus-pileatus.png
+Louis Agassiz Fuertes · Fugleramme
+Louis Agassiz Fuertes; historical source scan via Wikimedia Commons, Biodiversity Heritage Library or Internet Archive; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0.
+CC BY-SA 4.0
+Upstream: historical plate cut and digitally restored for Fugleramme, with a pale paper halo on some figures. FederFunk: lossless RGBA WebP-to-PNG conversion only; no painted, generated or reconstructed anatomy. Composition, resizing and display color conversion occur only at render time.
+https://commons.wikimedia.org/wiki/Category:Birds_of_New_York_(1912)#/media/File:Annual_report_(1912)_(18243151539).jpg
+https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/birds/dryocopus-pileatus.webp
+https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/ATTRIBUTION.md
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Pine Grosbeak  /  Pinicola enucleator
+birds/fugleramme-na-pinicola-enucleator-2.png
+von Wright, Svenska Fåglar · Fugleramme
+Magnus, Wilhelm and Ferdinand von Wright; rawpixel digitization; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0.
+CC BY-SA 4.0
+Upstream: historical plate cut and digitally restored for Fugleramme, with a pale paper halo on some figures. FederFunk: lossless RGBA WebP-to-PNG conversion only; no painted, generated or reconstructed anatomy. Composition, resizing and display color conversion occur only at render time.
+https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00228.jpg
+https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/birds/pinicola-enucleator-2.webp
+https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/ATTRIBUTION.md
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Pine Siskin  /  Spinus pinus
+birds/pine-siskin-audubon-180-upper.png
+Audubon · Pine Siskin · Female · head-down feeding
+John James Audubon, The Birds of America, plate 180; scan credited to University of Pittsburgh via Wikimedia Commons (public domain). Preparation by FederFunk Naturalist (chiamaslab), 2026. CC BY 4.0 applies to any original contributions only.
+Public domain
+FederFunk: manually traced alpha contour, tight bounding crop, and proportional resize to at most 1400 pixels. Original source pigment and orientation retained; no painting, generative fill, reconstructed anatomy, recoloring or white-key removal. Original occlusions remain. Composition and approved display color conversion occur only when rendered.
+https://commons.wikimedia.org/wiki/File:180_Pine_Finch.jpg
+https://commons.wikimedia.org/wiki/File:180_Pine_Finch.jpg#Licensing
+https://github.com/chiamaslab/federfunk-artwork
+https://creativecommons.org/licenses/by/4.0/
+
+Pine Siskin  /  Spinus pinus
+birds/pine-siskin-audubon-180-lower.png
+Audubon · Pine Siskin · Male · head-down feeding
+John James Audubon, The Birds of America, plate 180; scan credited to University of Pittsburgh via Wikimedia Commons (public domain). Preparation by FederFunk Naturalist (chiamaslab), 2026. CC BY 4.0 applies to any original contributions only.
+Public domain
+FederFunk: manually traced alpha contour, tight bounding crop, and proportional resize to at most 1400 pixels. Original source pigment and orientation retained; no painting, generative fill, reconstructed anatomy, recoloring or white-key removal. Original occlusions remain. Composition and approved display color conversion occur only when rendered.
+https://commons.wikimedia.org/wiki/File:180_Pine_Finch.jpg
+https://commons.wikimedia.org/wiki/File:180_Pine_Finch.jpg#Licensing
+https://github.com/chiamaslab/federfunk-artwork
+https://creativecommons.org/licenses/by/4.0/
+
+Red-breasted Nuthatch  /  Sitta canadensis
+birds/red-breasted-nuthatch-seton.png
+Seton, 1900
+Ernest Thompson Seton. Scan via the Biodiversity Heritage Library. Preparation by FederFunk Naturalist (chiamaslab), 2026. CC BY 4.0 applies to any original contributions only.
+Public domain
+FederFunk traced the silhouette, applied an alpha mask, cropped the figure and resized it for display. Recorded rotation of 57 degrees.
+https://commons.wikimedia.org/wiki/File:Bird-life_%28Plate_LXXI%29_BHL7856002.jpg
+https://www.biodiversitylibrary.org/page/7856002
+https://commons.wikimedia.org/wiki/File:Bird-life_%28Plate_LXXI%29_BHL7856002.jpg#Licensing
+https://github.com/chiamaslab/federfunk-artwork
+https://creativecommons.org/licenses/by/4.0/
+
+Red-breasted Nuthatch  /  Sitta canadensis
+birds/habird-flight-sitta-canadensis-2.png
+AvianVisitors / HABirdDashboard · flight illustration
+Copyright (c) 2026 Adam Oberley, Teddy Warner, and HABirdDashboard contributors. Original illustration library: Teddy Warner / AvianVisitors. AI-generated Japanese-print-style artwork, reused under the MIT License.
+MIT
+Upstream generated illustration and background extraction retained exactly. FederFunk adds source, licence and credit metadata only; decoded RGBA pixels, alpha, pose and colours are unchanged. Resizing, composition and display dithering happen at render time.
+https://github.com/adamoberley/HABirdDashboard/blob/3f3e2e78aa6537a58a51df05ac4b34dcdb118733/avian/assets/illustrations/sitta-canadensis-2.png
+https://github.com/adamoberley/HABirdDashboard/blob/3f3e2e78aa6537a58a51df05ac4b34dcdb118733/README.md#credits--license
+https://github.com/adamoberley/HABirdDashboard/blob/3f3e2e78aa6537a58a51df05ac4b34dcdb118733/LICENSE
+The complete notice is included in MIT.txt.
+
+Red-tailed Hawk  /  Buteo jamaicensis
+birds/fugleramme-na-buteo-jamaicensis.png
+Louis Agassiz Fuertes · Fugleramme
+Louis Agassiz Fuertes; historical source scan via Wikimedia Commons, Biodiversity Heritage Library or Internet Archive; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0.
+CC BY-SA 4.0
+Upstream: historical plate cut and digitally restored for Fugleramme, with a pale paper halo on some figures. FederFunk: lossless RGBA WebP-to-PNG conversion only; no painted, generated or reconstructed anatomy. Composition, resizing and display color conversion occur only at render time.
+https://commons.wikimedia.org/wiki/File:Annual_report_(1912)_(18425065022).jpg
+https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/birds/buteo-jamaicensis.webp
+https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/ATTRIBUTION.md
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Ring-necked Pheasant  /  Phasianus colchicus
+birds/fugleramme-na-phasianus-colchicus.png
+Gould, Birds of Europe · Fugleramme
+John Gould and historical collaborators; public-domain plate scan via Wikimedia Commons; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0. FederFunk / chiamaslab: AI-assisted background and support removal using OpenAI image editing, 2026-10-27; adapted image remains CC BY-SA 4.0.
+CC BY-SA 4.0
+Fugleramme restored and cut out the historical illustration. On 2026-10-27 FederFunk used AI-assisted editing to remove the background and support. The foreground male was isolated. Fine edge details may differ from the source. Adaptation released under CC BY-SA 4.0.
+https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeIVCommon_Pheasant.jpg
+https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/birds/phasianus-colchicus.webp
+https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/ATTRIBUTION.md
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Rock Pigeon  /  Columba livia
+birds/rock-pigeon-keulemans.png
+Keulemans, 1873
+John Gerrard Keulemans. Source via Wikimedia Commons. Preparation by FederFunk Naturalist (chiamaslab), 2026. CC BY 4.0 applies to any original contributions only.
+Public domain
+FederFunk traced the silhouette, applied an alpha mask, cropped the figure and resized it for display.
+https://commons.wikimedia.org/wiki/File:Columba_livia_1873.jpg
+https://commons.wikimedia.org/wiki/File:Columba_livia_1873.jpg#Licensing
+https://github.com/chiamaslab/federfunk-artwork
+https://creativecommons.org/licenses/by/4.0/
+
+Ruby-crowned Kinglet  /  Corthylio calendula
+birds/fugleramme-na-corthylio-calendula.png
+Audubon, Birds of America · Fugleramme
+John James Audubon; Robert Havell; courtesy of the John James Audubon Center at Mill Grove, Montgomery County Audubon Collection, and Zebra Publishing; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0.
+CC BY-SA 4.0
+Upstream: historical plate cut and digitally restored for Fugleramme, with a pale paper halo on some figures. FederFunk: lossless RGBA WebP-to-PNG conversion only; no painted, generated or reconstructed anatomy. Composition, resizing and display color conversion occur only at render time.
+https://www.audubon.org/art/birds-of-america/ruby-crowned-wren
+https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/birds/corthylio-calendula.webp
+https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/ATTRIBUTION.md
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Rufous Hummingbird  /  Selasphorus rufus
+birds/rufous-hummingbird-gould-male.png
+Gould & Richter · male with fanned tail, 1861
+John Gould and Henry Constantine Richter. Source via Wikimedia Commons. Preparation by FederFunk Naturalist (chiamaslab), 2026. CC BY 4.0 applies to any original contributions only.
+Public domain
+FederFunk traced the silhouette, applied an alpha mask, cropped the figure and resized it for display.
+https://commons.wikimedia.org/wiki/File:MonographTrochi3Goul_0092.jpg
+https://commons.wikimedia.org/wiki/File:MonographTrochi3Goul_0092.jpg#Licensing
+https://github.com/chiamaslab/federfunk-artwork
+https://creativecommons.org/licenses/by/4.0/
+
+Song Sparrow  /  Melospiza melodia
+birds/song-sparrow-fuertes.png
+Fuertes, 1919
+Louis Agassiz Fuertes. Scan via the Biodiversity Heritage Library. Preparation by FederFunk Naturalist (chiamaslab), 2026. CC BY 4.0 applies to any original contributions only.
+Public domain
+FederFunk traced the silhouette, applied an alpha mask, cropped the figure and resized it for display.
+https://commons.wikimedia.org/wiki/File%3ASweet_Voice_the_Vesper_Sparrow%2C_Little_Friend_the_Song_Sparrow.jpg
+https://www.biodiversitylibrary.org/page/18024721
+https://commons.wikimedia.org/wiki/File%3ASweet_Voice_the_Vesper_Sparrow%2C_Little_Friend_the_Song_Sparrow.jpg#Licensing
+https://github.com/chiamaslab/federfunk-artwork
+https://creativecommons.org/licenses/by/4.0/
+
+Song Sparrow  /  Melospiza melodia
+birds/habird-flight-melospiza-melodia-2.png
+AvianVisitors / HABirdDashboard · flight illustration
+Copyright (c) 2026 Adam Oberley, Teddy Warner, and HABirdDashboard contributors. Original illustration library: Teddy Warner / AvianVisitors. AI-generated Japanese-print-style artwork, reused under the MIT License.
+MIT
+Upstream generated illustration and background extraction retained exactly. FederFunk adds source, licence and credit metadata only; decoded RGBA pixels, alpha, pose and colours are unchanged. Resizing, composition and display dithering happen at render time.
+https://github.com/adamoberley/HABirdDashboard/blob/3f3e2e78aa6537a58a51df05ac4b34dcdb118733/avian/assets/illustrations/melospiza-melodia-2.png
+https://github.com/adamoberley/HABirdDashboard/blob/3f3e2e78aa6537a58a51df05ac4b34dcdb118733/README.md#credits--license
+https://github.com/adamoberley/HABirdDashboard/blob/3f3e2e78aa6537a58a51df05ac4b34dcdb118733/LICENSE
+The complete notice is included in MIT.txt.
+
+Sora  /  Porzana carolina
+birds/sora-audubon-233-left.png
+Audubon · Sora · Female · walking left
+John James Audubon, The Birds of America, plate 233; scan credited to University of Pittsburgh via Wikimedia Commons (public domain). Preparation by FederFunk Naturalist (chiamaslab), 2026. CC BY 4.0 applies to any original contributions only.
+Public domain
+FederFunk: manually traced alpha contour, tight bounding crop, and proportional resize to at most 1400 pixels. Original source pigment and orientation retained; no painting, generative fill, reconstructed anatomy, recoloring or white-key removal. Original occlusions remain. Composition and approved display color conversion occur only when rendered.
+https://commons.wikimedia.org/wiki/File:233_Sora_or_Rail.jpg
+https://commons.wikimedia.org/wiki/File:233_Sora_or_Rail.jpg#Licensing
+https://github.com/chiamaslab/federfunk-artwork
+https://creativecommons.org/licenses/by/4.0/
+
+Sora  /  Porzana carolina
+birds/sora-audubon-233-center.png
+Audubon · Sora · Male · reaching upward
+John James Audubon, The Birds of America, plate 233; scan credited to University of Pittsburgh via Wikimedia Commons (public domain). Preparation by FederFunk Naturalist (chiamaslab), 2026. CC BY 4.0 applies to any original contributions only.
+Public domain
+FederFunk: manually traced alpha contour, tight bounding crop, and proportional resize to at most 1400 pixels. Original source pigment and orientation retained; no painting, generative fill, reconstructed anatomy, recoloring or white-key removal. Original occlusions remain. Composition and approved display color conversion occur only when rendered.
+https://commons.wikimedia.org/wiki/File:233_Sora_or_Rail.jpg
+https://commons.wikimedia.org/wiki/File:233_Sora_or_Rail.jpg#Licensing
+https://github.com/chiamaslab/federfunk-artwork
+https://creativecommons.org/licenses/by/4.0/
+
+Sora  /  Porzana carolina
+birds/sora-audubon-233-right.png
+Audubon · Sora · Young bird · feeding left
+John James Audubon, The Birds of America, plate 233; scan credited to University of Pittsburgh via Wikimedia Commons (public domain). Preparation by FederFunk Naturalist (chiamaslab), 2026. CC BY 4.0 applies to any original contributions only.
+Public domain
+FederFunk: manually traced alpha contour, tight bounding crop, and proportional resize to at most 1400 pixels. Original source pigment and orientation retained; no painting, generative fill, reconstructed anatomy, recoloring or white-key removal. Original occlusions remain. Composition and approved display color conversion occur only when rendered.
+https://commons.wikimedia.org/wiki/File:233_Sora_or_Rail.jpg
+https://commons.wikimedia.org/wiki/File:233_Sora_or_Rail.jpg#Licensing
+https://github.com/chiamaslab/federfunk-artwork
+https://creativecommons.org/licenses/by/4.0/
+
+Spotted Towhee  /  Pipilo maculatus
+birds/fugleramme-na-pipilo-maculatus.png
+Jardine · Fugleramme
+Sir William Jardine and historical collaborators; source scan via Biodiversity Heritage Library and Wikimedia Commons; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0.
+CC BY-SA 4.0
+Upstream: historical plate cut and digitally restored for Fugleramme, with a pale paper halo on some figures. FederFunk: lossless RGBA WebP-to-PNG conversion only; no painted, generated or reconstructed anatomy. Composition, resizing and display color conversion occur only at render time.
+https://commons.wikimedia.org/wiki/File:Flickr_-_BioDivLibrary_-_n208_w1150_(1).jpg
+https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/birds/pipilo-maculatus.webp
+https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/ATTRIBUTION.md
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Steller’s Jay  /  Cyanocitta stelleri
+birds/fugleramme-cyanocitta-stelleri.png
+Swainson · perched · Fugleramme
+William Swainson; John Richardson; historical plate, cutout and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Source scan: Smithsonian Libraries via Internet Archive. Prepared artwork: CC BY-SA 4.0.
+CC BY-SA 4.0
+Upstream: historical plate cut and digitally restored for Fugleramme, with paper halo. Federfunk: lossless RGBA WebP-to-PNG conversion only; no new painted, generated or reconstructed anatomy. Composition, resizing and optional display color conversion occur only at render time.
+https://archive.org/download/faunaborealiamer22rich/page/n430.jpg
+https://github.com/arnegiacomo/fugleramme/blob/33b943b41222b980f7bde913f3453028ea401fe7/assets/artwork/classic/birds/cyanocitta-stelleri.webp
+https://github.com/arnegiacomo/fugleramme/blob/33b943b41222b980f7bde913f3453028ea401fe7/assets/artwork/classic/ATTRIBUTION.md
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Townsend's Solitaire  /  Myadestes townsendi
+birds/fugleramme-na-myadestes-townsendi.png
+Audubon, Birds of America · Fugleramme
+John James Audubon; Robert Havell; courtesy of the John James Audubon Center at Mill Grove, Montgomery County Audubon Collection, and Zebra Publishing; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0.
+CC BY-SA 4.0
+Upstream: historical plate cut and digitally restored for Fugleramme, with a pale paper halo on some figures. FederFunk: lossless RGBA WebP-to-PNG conversion only; no painted, generated or reconstructed anatomy. Composition, resizing and display color conversion occur only at render time.
+https://www.audubon.org/art/birds-of-america/little-tawny-thrush-ptiliogonys-townsendi-canada-jay
+https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/birds/myadestes-townsendi.webp
+https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/ATTRIBUTION.md
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Tundra Swan  /  Cygnus columbianus
+birds/fugleramme-na-cygnus-columbianus.png
+Gould, Birds of Europe · Fugleramme
+John Gould and historical collaborators; public-domain plate scan via Wikimedia Commons; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0.
+CC BY-SA 4.0
+Upstream: historical plate cut and digitally restored for Fugleramme, with a pale paper halo on some figures. FederFunk: lossless RGBA WebP-to-PNG conversion only; no painted, generated or reconstructed anatomy. Composition, resizing and display color conversion occur only at render time.
+https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeVBewicks_Swan.jpg
+https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/birds/cygnus-columbianus.webp
+https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/ATTRIBUTION.md
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Varied Thrush  /  Ixoreus naevius
+birds/fugleramme-na-ixoreus-naevius.png
+Audubon, Birds of America · Fugleramme
+John James Audubon; Robert Havell; courtesy of the John James Audubon Center at Mill Grove, Montgomery County Audubon Collection, and Zebra Publishing; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0.
+CC BY-SA 4.0
+Upstream: historical plate cut and digitally restored for Fugleramme, with a pale paper halo on some figures. FederFunk: lossless RGBA WebP-to-PNG conversion only; no painted, generated or reconstructed anatomy. Composition, resizing and display color conversion occur only at render time.
+https://media.audubon.org/boa_illustration/plate-369-mountain-mocking-bird.jpg
+https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/birds/ixoreus-naevius.webp
+https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/ATTRIBUTION.md
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Violet-green Swallow  /  Tachycineta thalassina
+birds/fugleramme-na-tachycineta-thalassina.png
+Audubon, Birds of America · Fugleramme
+John James Audubon; Robert Havell; courtesy of the John James Audubon Center at Mill Grove, Montgomery County Audubon Collection, and Zebra Publishing; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0.
+CC BY-SA 4.0
+Upstream: historical plate cut and digitally restored for Fugleramme, with a pale paper halo on some figures. FederFunk: lossless RGBA WebP-to-PNG conversion only; no painted, generated or reconstructed anatomy. Composition, resizing and display color conversion occur only at render time.
+https://commons.wikimedia.org/wiki/File:385_I._Bank_Swallow_-_2._Violet-green_Swallow.jpg
+https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/birds/tachycineta-thalassina.webp
+https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/ATTRIBUTION.md
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Western Tanager  /  Piranga ludoviciana
+birds/western-tanager-fuertes-male.png
+Fuertes · singing male, 1902
+Louis Agassiz Fuertes. Scan via the Biodiversity Heritage Library. Preparation by FederFunk Naturalist (chiamaslab), 2026. CC BY 4.0 applies to any original contributions only.
+Public domain
+FederFunk traced the silhouette, applied an alpha mask, cropped the figure and resized it for display.
+https://commons.wikimedia.org/wiki/File:Birds_of_the_Rockies_%28Plate_V%29_BHL6515153.jpg
+https://www.biodiversitylibrary.org/page/6515153
+https://commons.wikimedia.org/wiki/File:Birds_of_the_Rockies_%28Plate_V%29_BHL6515153.jpg#Licensing
+https://github.com/chiamaslab/federfunk-artwork
+https://creativecommons.org/licenses/by/4.0/
+
+Western Tanager  /  Piranga ludoviciana
+birds/fugleramme-piranga-ludoviciana.png
+Audubon · male · Fugleramme
+John James Audubon; Robert Havell; historical plate, cutout and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Courtesy of the John James Audubon Center at Mill Grove, Montgomery County Audubon Collection, and Zebra Publishing. Prepared artwork: CC BY-SA 4.0.
+CC BY-SA 4.0
+Upstream: historical plate cut and digitally restored for Fugleramme, with paper halo. Federfunk: lossless RGBA WebP-to-PNG conversion only; no new painted, generated or reconstructed anatomy. Composition, resizing and optional display color conversion occur only at render time.
+https://www.audubon.org/art/birds-of-america/louisiana-tanager-and-scarlet-tanager
+https://github.com/arnegiacomo/fugleramme/blob/33b943b41222b980f7bde913f3453028ea401fe7/assets/artwork/classic/birds/piranga-ludoviciana.webp
+https://github.com/arnegiacomo/fugleramme/blob/33b943b41222b980f7bde913f3453028ea401fe7/assets/artwork/classic/ATTRIBUTION.md
+https://creativecommons.org/licenses/by-sa/4.0/
+
+White-breasted Nuthatch  /  Sitta carolinensis
+birds/fugleramme-na-sitta-carolinensis.png
+Audubon, Birds of America · Fugleramme
+John James Audubon; Robert Havell; courtesy of the John James Audubon Center at Mill Grove, Montgomery County Audubon Collection, and Zebra Publishing; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0.
+CC BY-SA 4.0
+Upstream: historical plate cut and digitally restored for Fugleramme, with a pale paper halo on some figures. FederFunk: lossless RGBA WebP-to-PNG conversion only; no painted, generated or reconstructed anatomy. Composition, resizing and display color conversion occur only at render time.
+https://media.audubon.org/boa_illustration/plate-152-white-breasted-black-capped-nuthatch.jpg
+https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/birds/sitta-carolinensis.webp
+https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/ATTRIBUTION.md
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Wild Turkey  /  Meleagris gallopavo
+birds/fugleramme-na-meleagris-gallopavo.png
+Audubon, Birds of America · Fugleramme
+John James Audubon; Robert Havell; courtesy of the John James Audubon Center at Mill Grove, Montgomery County Audubon Collection, and Zebra Publishing; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0.
+CC BY-SA 4.0
+Upstream: historical plate cut and digitally restored for Fugleramme, with a pale paper halo on some figures. FederFunk: lossless RGBA WebP-to-PNG conversion only; no painted, generated or reconstructed anatomy. Composition, resizing and display color conversion occur only at render time.
+https://www.audubon.org/art/birds-of-america/wild-turkey
+https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/birds/meleagris-gallopavo.webp
+https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/ATTRIBUTION.md
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Yellow-rumped Warbler  /  Setophaga coronata
+birds/fugleramme-na-setophaga-coronata.png
+Audubon, Birds of America · Fugleramme
+John James Audubon; Robert Havell; courtesy of the John James Audubon Center at Mill Grove, Montgomery County Audubon Collection, and Zebra Publishing; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0.
+CC BY-SA 4.0
+Upstream: historical plate cut and digitally restored for Fugleramme, with a pale paper halo on some figures. FederFunk: lossless RGBA WebP-to-PNG conversion only; no painted, generated or reconstructed anatomy. Composition, resizing and display color conversion occur only at render time.
+https://www.audubon.org/art/birds-of-america/yellow-crown-warbler
+https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/birds/setophaga-coronata.webp
+https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/ATTRIBUTION.md
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Big Brown Bat  /  Eptesicus fuscus
+bats/big-brown-bat-dekay.png
+De Kay, 1842 · Carolina bat engraving
+Illustrator unrecorded here; De Kay (author), Zoology of New York, Mammalia, plate 2 figure 1; scan from The New York Public Library. Public-domain historical source. FederFunk: AI-assisted transparent extraction, 2026-11-08. Preparation by FederFunk Naturalist (chiamaslab), 2026. CC BY 4.0 applies to any original contributions only.
+Public domain historical source
+AI-assisted transparent background extraction using the built-in image editor, 2026-11-08. Paper, lettering and other figures removed. Original historical pose and monochrome style retained as closely as possible; fine tones and edges may differ. Not an untouched source-pixel crop.
+https://commons.wikimedia.org/wiki/File:1._The_Carolina_Bat_(Vespertilio_carolinensis);_2._The_Hoary_Bat_(V._pruinosus)_(NYPL_b14505696-113510).tiff
+https://science.mnhn.fr/taxon/species/vespertilio/carolinensis
+https://commons.wikimedia.org/wiki/File:1._The_Carolina_Bat_(Vespertilio_carolinensis);_2._The_Hoary_Bat_(V._pruinosus)_(NYPL_b14505696-113510).tiff#Licensing
+https://github.com/chiamaslab/federfunk-artwork
+https://creativecommons.org/licenses/by/4.0/
+
+California Myotis  /  Myotis californicus
+bats/california-myotis-flight.png
+California Myotis · flight study
+FederFunk Naturalist (chiamaslab), 2026. AI-generated flight study. Wildlife sources supplied species information only.
+CC BY 4.0 for rights held by the contributor
+Original AI-generated drawing for FederFunk. Credit metadata added without changing the pixels.
+https://tpwd.texas.gov/huntwild/wild/species/calmyotis/
+https://github.com/chiamaslab/federfunk-artwork
+https://creativecommons.org/licenses/by/4.0/
+
+Hoary Bat  /  Lasiurus cinereus
+bats/hoary-bat-dekay.png
+De Kay, 1842 · hoary bat engraving
+Illustrator unrecorded here; De Kay (author), Zoology of New York, Mammalia, plate 2 figure 2; scan from The New York Public Library. Public-domain historical source. FederFunk: AI-assisted transparent extraction, 2026-11-08. Preparation by FederFunk Naturalist (chiamaslab), 2026. CC BY 4.0 applies to any original contributions only.
+Public domain historical source
+AI-assisted transparent background extraction using the built-in image editor, 2026-11-08. Paper, lettering and other figures removed. Original historical pose and monochrome style retained as closely as possible; fine tones and edges may differ. Not an untouched source-pixel crop.
+https://commons.wikimedia.org/wiki/File:1._The_Carolina_Bat_(Vespertilio_carolinensis);_2._The_Hoary_Bat_(V._pruinosus)_(NYPL_b14505696-113510).tiff
+https://repository.si.edu/bitstream/handle/10088/23072/SMC_7_Allen_1864_1_ii-85.pdf
+https://commons.wikimedia.org/wiki/File:1._The_Carolina_Bat_(Vespertilio_carolinensis);_2._The_Hoary_Bat_(V._pruinosus)_(NYPL_b14505696-113510).tiff#Licensing
+https://github.com/chiamaslab/federfunk-artwork
+https://creativecommons.org/licenses/by/4.0/
+
+Little Brown Bat  /  Myotis lucifugus
+bats/little-brown-bat-seton.png
+Seton, 1898 · historical engraving
+Ernest Thompson Seton; Four-footed Americans and their kin by Mabel Osgood Wright, edited by Frank M. Chapman. Public-domain historical source. FederFunk: AI-assisted transparent extraction, 2026-11-08. Preparation by FederFunk Naturalist (chiamaslab), 2026. CC BY 4.0 applies to any original contributions only.
+Public domain historical source
+AI-assisted transparent background extraction using the built-in image editor, 2026-11-08. Paper, lettering and other figures removed. Original historical pose and monochrome style retained as closely as possible; fine tones and edges may differ. Not an untouched source-pixel crop.
+https://commons.wikimedia.org/wiki/File:Myotis_lucifugus_illustration.jpg
+https://commons.wikimedia.org/wiki/File:Myotis_lucifugus_illustration.jpg#Licensing
+https://github.com/chiamaslab/federfunk-artwork
+https://creativecommons.org/licenses/by/4.0/
+
+Mexican Free-tailed Bat  /  Tadarida brasiliensis
+bats/mexican-free-tailed-bat-iconographia.png
+Iconographia Zoologica · free-tailed bat engraving
+Artist unrecorded here; Annales des sciences naturelles, tome 1, plate 22, in Iconographia Zoologica; Special Collections, University of Amsterdam. Public-domain historical source. FederFunk: AI-assisted transparent extraction, 2026-11-08. Preparation by FederFunk Naturalist (chiamaslab), 2026. CC BY 4.0 applies to any original contributions only.
+Public domain historical source
+AI-assisted transparent background extraction using the built-in image editor, 2026-11-08. Paper, lettering and other figures removed. Original historical pose and monochrome style retained as closely as possible; fine tones and edges may differ. Not an untouched source-pixel crop.
+https://commons.wikimedia.org/wiki/File:Nyctinomus_brasiliensis_-_1700-1880_-_Print_-_Iconographia_Zoologica_-_Special_Collections_University_of_Amsterdam_-_UBA01_IZ20800059.tif
+https://mczbase.mcz.harvard.edu/name/Nyctinomus%20brasiliensis
+https://commons.wikimedia.org/wiki/File:Nyctinomus_brasiliensis_-_1700-1880_-_Print_-_Iconographia_Zoologica_-_Special_Collections_University_of_Amsterdam_-_UBA01_IZ20800059.tif#Licensing
+https://github.com/chiamaslab/federfunk-artwork
+https://creativecommons.org/licenses/by/4.0/
+
+Spotted Bat  /  Euderma maculatum
+bats/spotted-bat-flight.png
+Spotted Bat · flight study
+FederFunk Naturalist (chiamaslab), 2026. AI-generated flight study. Wildlife sources supplied species information only.
+CC BY 4.0 for rights held by the contributor
+Original AI-generated drawing for FederFunk. Credit metadata added without changing the pixels.
+https://tpwd.texas.gov/huntwild/wild/species/spotted/
+https://github.com/chiamaslab/federfunk-artwork
+https://creativecommons.org/licenses/by/4.0/
+
+Western Red Bat  /  Lasiurus blossevillii
+bats/western-red-bat-flight.png
+Western Red Bat · flight study
+FederFunk Naturalist (chiamaslab), 2026. AI-generated flight study. Wildlife sources supplied species information only.
+CC BY 4.0 for rights held by the contributor
+Original AI-generated drawing for FederFunk. Credit metadata added without changing the pixels.
+https://www.nps.gov/sagu/learn/nature/bats.htm
+https://github.com/chiamaslab/federfunk-artwork
+https://www.mammaldiversity.org/taxon/1005582/
+https://creativecommons.org/licenses/by/4.0/
+
+Western Small-footed Myotis  /  Myotis ciliolabrum
+bats/western-small-footed-myotis-flight.png
+Western Small-footed Myotis · flight study
+FederFunk Naturalist (chiamaslab), 2026. AI-generated flight study. Wildlife sources supplied species information only.
+CC BY 4.0 for rights held by the contributor
+Original AI-generated drawing for FederFunk. Credit metadata added without changing the pixels.
+https://tpwd.texas.gov/huntwild/wild/species/westsmfoot/
+https://github.com/chiamaslab/federfunk-artwork
+https://creativecommons.org/licenses/by/4.0/
+
+Yuma Myotis  /  Myotis yumanensis
+bats/yuma-myotis-flight.png
+Yuma Myotis · flight study
+FederFunk Naturalist (chiamaslab), 2026. AI-generated flight study. Wildlife sources supplied species information only.
+CC BY 4.0 for rights held by the contributor
+Original AI-generated drawing for FederFunk. Credit metadata added without changing the pixels.
+https://www.nps.gov/articles/000/yuma-myotis-bat.htm
+https://github.com/chiamaslab/federfunk-artwork
+https://creativecommons.org/licenses/by/4.0/

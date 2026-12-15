@@ -1,0 +1,235 @@
+{
+  "Accipiter cooperii": [
+    "birds/fugleramme-astur-cooperii.png",
+    "birds/habird-flight-accipiter-cooperii-2.png"
+  ],
+  "Anser albifrons": [
+    "birds/fugleramme-na-anser-albifrons-2.png"
+  ],
+  "Ardea herodias": [
+    "birds/great-blue-heron-butler.png"
+  ],
+  "Athene cunicularia": [
+    "birds/fugleramme-na-athene-cunicularia.png"
+  ],
+  "Bombycilla cedrorum": [
+    "birds/cedar-waxwing-fuertes.png"
+  ],
+  "Branta canadensis": [
+    "birds/fugleramme-na-branta-canadensis.png"
+  ],
+  "Bubo virginianus": [
+    "birds/great-horned-owl-audubon.png",
+    "birds/habird-flight-bubo-virginianus-2.png"
+  ],
+  "Buteo jamaicensis": [
+    "birds/fugleramme-na-buteo-jamaicensis.png"
+  ],
+  "Callipepla californica": [
+    "birds/fugleramme-na-callipepla-californica.png"
+  ],
+  "Catharus guttatus": [
+    "birds/habird-flight-catharus-guttatus-2.png"
+  ],
+  "Catherpes mexicanus": [
+    "birds/canyon-wren-cassin.png",
+    "birds/habird-flight-catherpes-mexicanus-2.png"
+  ],
+  "Certhia americana": [
+    "birds/fugleramme-na-certhia-americana.png"
+  ],
+  "Charadrius vociferus": [
+    "birds/killdeer-seton.png"
+  ],
+  "Chordeiles minor": [
+    "birds/fugleramme-chordeiles-minor.png"
+  ],
+  "Coccothraustes vespertinus": [
+    "birds/evening-grosbeak-brooks-female.png"
+  ],
+  "Colaptes auratus": [
+    "birds/northern-flicker-fuertes.png",
+    "birds/fugleramme-colaptes-auratus.png"
+  ],
+  "Columba livia": [
+    "birds/rock-pigeon-keulemans.png"
+  ],
+  "Corthylio calendula": [
+    "birds/fugleramme-na-corthylio-calendula.png"
+  ],
+  "Corvus brachyrhynchos": [
+    "birds/american-crow-audubon.png",
+    "birds/habird-flight-corvus-brachyrhynchos-2.png"
+  ],
+  "Corvus corax": [
+    "birds/fugleramme-corvus-corax.png",
+    "birds/habird-flight-corvus-corax-2.png"
+  ],
+  "Cyanocitta stelleri": [
+    "birds/fugleramme-cyanocitta-stelleri.png"
+  ],
+  "Cygnus columbianus": [
+    "birds/fugleramme-na-cygnus-columbianus.png"
+  ],
+  "Dryobates pubescens": [
+    "birds/downy-woodpecker-seton.png"
+  ],
+  "Dryocopus pileatus": [
+    "birds/fugleramme-na-dryocopus-pileatus.png"
+  ],
+  "Eptesicus fuscus": [
+    "bats/big-brown-bat-dekay.png"
+  ],
+  "Euderma maculatum": [
+    "bats/spotted-bat-flight.png"
+  ],
+  "Falco peregrinus": [
+    "birds/fugleramme-na-falco-peregrinus-2.png"
+  ],
+  "Falco sparverius": [
+    "birds/fugleramme-na-falco-sparverius.png"
+  ],
+  "Gavia immer": [
+    "birds/fugleramme-na-gavia-immer-2.png"
+  ],
+  "Haemorhous mexicanus": [
+    "birds/house-finch-cassin-male.png",
+    "birds/house-finch-cassin-female.png",
+    "birds/fugleramme-haemorhous-mexicanus.png",
+    "birds/habird-flight-haemorhous-mexicanus-2.png"
+  ],
+  "Hirundo rustica": [
+    "birds/fugleramme-na-hirundo-rustica-2.png"
+  ],
+  "Ixoreus naevius": [
+    "birds/fugleramme-na-ixoreus-naevius.png"
+  ],
+  "Junco hyemalis": [
+    "birds/fugleramme-na-junco-hyemalis.png"
+  ],
+  "Lasiurus blossevillii": [
+    "bats/western-red-bat-flight.png"
+  ],
+  "Lasiurus cinereus": [
+    "bats/hoary-bat-dekay.png"
+  ],
+  "Megaceryle alcyon": [
+    "birds/fugleramme-megaceryle-alcyon.png"
+  ],
+  "Meleagris gallopavo": [
+    "birds/fugleramme-na-meleagris-gallopavo.png"
+  ],
+  "Melospiza melodia": [
+    "birds/song-sparrow-fuertes.png",
+    "birds/habird-flight-melospiza-melodia-2.png"
+  ],
+  "Myadestes townsendi": [
+    "birds/fugleramme-na-myadestes-townsendi.png"
+  ],
+  "Myotis californicus": [
+    "bats/california-myotis-flight.png"
+  ],
+  "Myotis ciliolabrum": [
+    "bats/western-small-footed-myotis-flight.png"
+  ],
+  "Myotis lucifugus": [
+    "bats/little-brown-bat-seton.png"
+  ],
+  "Myotis yumanensis": [
+    "bats/yuma-myotis-flight.png"
+  ],
+  "Nycticorax nycticorax": [
+    "birds/fugleramme-na-nycticorax-nycticorax.png"
+  ],
+  "Passer domesticus": [
+    "birds/fugleramme-passer-domesticus.png"
+  ],
+  "Phasianus colchicus": [
+    "birds/fugleramme-na-phasianus-colchicus.png"
+  ],
+  "Pica hudsonia": [
+    "birds/black-billed-magpie-fuertes.png"
+  ],
+  "Pinicola enucleator": [
+    "birds/fugleramme-na-pinicola-enucleator-2.png"
+  ],
+  "Pipilo maculatus": [
+    "birds/fugleramme-na-pipilo-maculatus.png"
+  ],
+  "Piranga ludoviciana": [
+    "birds/western-tanager-fuertes-male.png",
+    "birds/fugleramme-piranga-ludoviciana.png"
+  ],
+  "Poecile atricapillus": [
+    "birds/black-capped-chickadee-fuertes.png",
+    "birds/habird-flight-poecile-atricapillus-2.png"
+  ],
+  "Poecile gambeli": [
+    "birds/mountain-chickadee-fuertes.png"
+  ],
+  "Porzana carolina": [
+    "birds/sora-audubon-233-left.png",
+    "birds/sora-audubon-233-center.png",
+    "birds/sora-audubon-233-right.png"
+  ],
+  "Psaltriparus minimus": [
+    "birds/fugleramme-na-psaltriparus-minimus-2.png"
+  ],
+  "Quiscalus quiscula": [
+    "birds/fugleramme-na-quiscalus-quiscula.png"
+  ],
+  "Sayornis nigricans": [
+    "birds/fugleramme-na-sayornis-nigricans.png"
+  ],
+  "Selasphorus platycercus": [
+    "birds/fugleramme-na-selasphorus-platycercus.png"
+  ],
+  "Selasphorus rufus": [
+    "birds/rufous-hummingbird-gould-male.png"
+  ],
+  "Setophaga coronata": [
+    "birds/fugleramme-na-setophaga-coronata.png"
+  ],
+  "Sitta canadensis": [
+    "birds/red-breasted-nuthatch-seton.png",
+    "birds/habird-flight-sitta-canadensis-2.png"
+  ],
+  "Sitta carolinensis": [
+    "birds/fugleramme-na-sitta-carolinensis.png"
+  ],
+  "Spinus pinus": [
+    "birds/pine-siskin-audubon-180-upper.png",
+    "birds/pine-siskin-audubon-180-lower.png"
+  ],
+  "Spinus psaltria": [
+    "birds/lesser-goldfinch-brooks-male.png"
+  ],
+  "Spinus tristis": [
+    "birds/american-goldfinch-fuertes.png"
+  ],
+  "Streptopelia decaocto": [
+    "birds/collared-dove-keulemans.png"
+  ],
+  "Sturnus vulgaris": [
+    "birds/starling-gould-summer.png",
+    "birds/starling-gould-winter.png"
+  ],
+  "Tachycineta thalassina": [
+    "birds/fugleramme-na-tachycineta-thalassina.png"
+  ],
+  "Tadarida brasiliensis": [
+    "bats/mexican-free-tailed-bat-iconographia.png"
+  ],
+  "Thryomanes bewickii": [
+    "birds/fugleramme-na-thryomanes-bewickii.png"
+  ],
+  "Turdus migratorius": [
+    "birds/robin-kittlitz.png"
+  ],
+  "Tyrannus tyrannus": [
+    "birds/fugleramme-na-tyrannus-tyrannus.png"
+  ],
+  "Zenaida macroura": [
+    "birds/habird-flight-zenaida-macroura-2.png"
+  ]
+}
