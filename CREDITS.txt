@@ -859,9 +859,9 @@ https://creativecommons.org/licenses/by/4.0/
 Western Tanager  /  Piranga ludoviciana
 birds/fugleramme-piranga-ludoviciana.png
 Audubon · male · Fugleramme
-John James Audubon; Robert Havell; historical plate, cutout and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Courtesy of the John James Audubon Center at Mill Grove, Montgomery County Audubon Collection, and Zebra Publishing. Prepared artwork: CC BY-SA 4.0.
+John James Audubon; Robert Havell; historical plate, cutout and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Courtesy of the John James Audubon Center at Mill Grove, Montgomery County Audubon Collection, and Zebra Publishing. Prepared artwork: CC BY-SA 4.0. FederFunk / chiamaslab, 2026-12-30. AI-assisted edge cleanup and support removal with OpenAI image editing. Adaptation under CC BY-SA 4.0.
 CC BY-SA 4.0
-Upstream: historical plate cut and digitally restored for Fugleramme, with paper halo. Federfunk: lossless RGBA WebP-to-PNG conversion only; no new painted, generated or reconstructed anatomy. Composition, resizing and optional display color conversion occur only at render time.
+Fugleramme cut out and digitally restored the historical illustration. FederFunk made an AI-assisted edit on 2026-12-30. Removed the diagonal twig and cream paper border around the male Western Tanager. Reconstructed the toes where they gripped the twig. Colors are richer and fine details may differ from the print. Adaptation shared under CC BY-SA 4.0.
 https://www.audubon.org/art/birds-of-america/louisiana-tanager-and-scarlet-tanager
 https://github.com/arnegiacomo/fugleramme/blob/33b943b41222b980f7bde913f3453028ea401fe7/assets/artwork/classic/birds/piranga-ludoviciana.webp
 https://github.com/arnegiacomo/fugleramme/blob/33b943b41222b980f7bde913f3453028ea401fe7/assets/artwork/classic/ATTRIBUTION.md

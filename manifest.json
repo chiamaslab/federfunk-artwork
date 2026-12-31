@@ -2249,7 +2249,7 @@
       "scientific_name": "Piranga ludoviciana",
       "common_name": "Western Tanager",
       "title": "Audubon · male · Fugleramme",
-      "variant": "Audubon · male",
+      "variant": "Audubon · male · bird only (edited)",
       "creator": "John James Audubon; Robert Havell",
       "date": "1829–1838",
       "rights": "CC BY-SA 4.0",
@@ -2258,85 +2258,46 @@
       "upstream_url": "https://github.com/arnegiacomo/fugleramme/blob/33b943b41222b980f7bde913f3453028ea401fe7/assets/artwork/classic/birds/piranga-ludoviciana.webp",
       "attribution_url": "https://github.com/arnegiacomo/fugleramme/blob/33b943b41222b980f7bde913f3453028ea401fe7/assets/artwork/classic/ATTRIBUTION.md",
       "source_sha256": "2672861fefecb87d3afe47cc7bacb2dcc087c5f791d439cc31f4d99d1acac4f8",
-      "pixel_sha256": "1ca572e01a18198f4bc63e77d3849e6664d597a820e9bec683bd5f8718bc78b9",
-      "sha256": "c106b527bc4dfd713c2ccaf3096a2df0516581504f1c71bddd2a32e789b366db",
-      "width": 1200,
-      "height": 628,
+      "pixel_sha256": "2a2ad3fd71c0fce3a77bd64e591024d59924d01ebfe72223086d624654cd8d8f",
+      "sha256": "4bf9a16ddc33ca0346f4526789db5bf05ce72110a135983002467dd1779eac24",
+      "width": 1734,
+      "height": 907,
       "subject_geometry": {
-        "pixel_sha256": "1ca572e01a18198f4bc63e77d3849e6664d597a820e9bec683bd5f8718bc78b9",
+        "sha256": "4bf9a16ddc33ca0346f4526789db5bf05ce72110a135983002467dd1779eac24",
+        "pixel_sha256": "2a2ad3fd71c0fce3a77bd64e591024d59924d01ebfe72223086d624654cd8d8f",
         "size": [
-          1200,
-          628
+          1734,
+          907
         ],
         "polygons": [],
-        "exclude": [
-          [
-            [
-              0.3,
-              0.58
-            ],
-            [
-              0.34,
-              0.59
-            ],
-            [
-              0.47,
-              0.79
-            ],
-            [
-              0.47,
-              0.82
-            ],
-            [
-              0.33,
-              0.65
-            ]
-          ],
-          [
-            [
-              0.51,
-              0.83
-            ],
-            [
-              0.57,
-              0.92
-            ],
-            [
-              0.55,
-              0.97
-            ],
-            [
-              0.5,
-              0.89
-            ]
-          ]
-        ],
+        "exclude": [],
         "review": {
           "status": "reviewed",
-          "date": "2026-10-14",
-          "notes": "Traced the visible bird against the full prepared image; external leaves and perch excluded. Small toe/perch boundaries and paper halo are approximate. Geometry changes measurement only."
+          "date": "2026-12-30",
+          "scope": "Reviewed the bird silhouette against dark and paper-colored backgrounds."
         }
       },
       "review": {
         "status": "reviewed",
-        "date": "2026-10-14",
-        "species_check": "Upper-left yellow-bodied, red-headed bird in Audubon plate 354; Western Tanager (historically Louisiana Tanager), not the red Scarlet Tanager below.",
-        "orientation": "Original left-facing horizontal perched pose.",
-        "crop": "Complete bird and visible feet with short diagonal twig. Other birds, leaves and labels excluded; pale halo retained.",
-        "scope": "Individually compared pinned upstream cutout on white with the linked complete historical plate. Identity, orientation, visible anatomy, number of birds, perimeter and retained perch reviewed. This is not a whole-library approval.",
+        "date": "2026-12-30",
+        "species_check": "Male Western Tanager from Audubon plate 354. The orange-red head, yellow body and rump, dark wings with two yellow bars and dark tail match the source.",
+        "orientation": "Left-facing horizontal pose with folded wing and slightly raised tail.",
+        "crop": "Removed the pale margin around the bird and the diagonal twig beneath both feet. Reconstructed the curled toes. The complete bill, feather tips, tail and feet fit within the transparent canvas.",
+        "scope": "Compared with the source on dark and paper-colored backgrounds. AI-assisted editing deepened the colors and can affect fine feather, bill and foot details.",
         "reviewed_source_sha256": "2672861fefecb87d3afe47cc7bacb2dcc087c5f791d439cc31f4d99d1acac4f8",
-        "reviewed_pixel_sha256": "1ca572e01a18198f4bc63e77d3849e6664d597a820e9bec683bd5f8718bc78b9",
-        "reviewed_sha256": "c106b527bc4dfd713c2ccaf3096a2df0516581504f1c71bddd2a32e789b366db"
+        "reviewed_pixel_sha256": "2a2ad3fd71c0fce3a77bd64e591024d59924d01ebfe72223086d624654cd8d8f",
+        "reviewed_sha256": "4bf9a16ddc33ca0346f4526789db5bf05ce72110a135983002467dd1779eac24"
       },
       "source_collection": "fugleramme-classic-reviewed",
       "source_revision": "33b943b41222b980f7bde913f3453028ea401fe7",
       "file": "birds/fugleramme-piranga-ludoviciana.png",
       "group": "birds",
-      "description": "Historical bird",
+      "description": "Edited cutout",
       "credit_title": "Audubon · male · Fugleramme",
-      "attribution": "John James Audubon; Robert Havell; historical plate, cutout and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Courtesy of the John James Audubon Center at Mill Grove, Montgomery County Audubon Collection, and Zebra Publishing. Prepared artwork: CC BY-SA 4.0.",
-      "changes": "Upstream: historical plate cut and digitally restored for Fugleramme, with paper halo. Federfunk: lossless RGBA WebP-to-PNG conversion only; no new painted, generated or reconstructed anatomy. Composition, resizing and optional display color conversion occur only at render time.",
-      "prior_file_sha256": "63563795113eb88f466da7e256a19b67396fb285a555ad9ac6ca85dd5948d883"
+      "attribution": "John James Audubon; Robert Havell; historical plate, cutout and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Courtesy of the John James Audubon Center at Mill Grove, Montgomery County Audubon Collection, and Zebra Publishing. Prepared artwork: CC BY-SA 4.0. FederFunk / chiamaslab, 2026-12-30. AI-assisted edge cleanup and support removal with OpenAI image editing. Adaptation under CC BY-SA 4.0.",
+      "changes": "Fugleramme cut out and digitally restored the historical illustration. FederFunk made an AI-assisted edit on 2026-12-30. Removed the diagonal twig and cream paper border around the male Western Tanager. Reconstructed the toes where they gripped the twig. Colors are richer and fine details may differ from the print. Adaptation shared under CC BY-SA 4.0.",
+      "prior_file_sha256": "63563795113eb88f466da7e256a19b67396fb285a555ad9ac6ca85dd5948d883",
+      "edit_method": "AI-assisted edge cleanup and support removal"
     },
     {
       "id": "fugleramme-na-cygnus-columbianus",
@@ -8067,5 +8028,5 @@
       "prior_file_sha256": "770bbc96944bd616d4eee72536eb95cb323eaa99c51a951220a9e00d1e742e19"
     }
   ],
-  "version": "1.1.1"
+  "version": "1.1.2"
 }

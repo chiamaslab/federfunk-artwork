@@ -1,22 +1,21 @@
 # FederFunk Naturalist artwork
 
-[**Browse the gallery**](https://chiamaslab.github.io/federfunk-artwork/) · [Download all illustrations](https://github.com/chiamaslab/federfunk-artwork/releases/download/v1.1.1/FederFunk-Illustrations.zip) · [Download bats only](https://github.com/chiamaslab/federfunk-artwork/releases/download/v1.1.1/FederFunk-Bats.zip)
+[**Browse the gallery**](https://chiamaslab.github.io/federfunk-artwork/) · [Download all illustrations](https://github.com/chiamaslab/federfunk-artwork/releases/download/v1.1.2/FederFunk-Illustrations.zip) · [Download bats only](https://github.com/chiamaslab/federfunk-artwork/releases/download/v1.1.2/FederFunk-Bats.zip)
 
 89 transparent PNGs for nature displays, covering **63 bird species and
 9 bat species**. The 80 bird illustrations include alternate poses. Search
 by name, artist or license in the gallery. Select **Credits & reuse** under
 a drawing to see its sources and any edits.
 
-[**See the seven latest repairs**](https://chiamaslab.github.io/federfunk-artwork/#latest) in v1.1.1.
-We cleaned up the American Crow, leaning male House Finch, male Lesser
-Goldfinch, Pine Grosbeak, Ruby-crowned Kinglet and Violet-green Swallow.
-Audubon's plate 233 guided the repair of the walking female Sora's bill
-and throat.
+[**See the Audubon male Western Tanager**](https://chiamaslab.github.io/federfunk-artwork/#latest)
+in v1.1.2. We removed the twig and cream border and reconstructed the
+toes with AI-assisted editing. The colors are richer than in the source
+cutout. The singing male by Fuertes is unchanged.
 
-[All 31 updated birds](https://chiamaslab.github.io/federfunk-artwork/#updated)
-include the Common Raven and Wild Turkey from v1.1.0. The filenames and
-species index are unchanged. Extract the full ZIP and keep the PNGs,
-species index and credits together. The nine bats are unchanged.
+[All 32 updated birds](https://chiamaslab.github.io/federfunk-artwork/#updated)
+include the seven repairs from v1.1.1 and the 24 cutouts from v1.1.0.
+The filenames, species index and nine bats are unchanged. Extract the
+full ZIP and keep the PNGs, species index and credits together.
 
 <table>
 <tr><td align="center"><img width="215" src="birds/black-capped-chickadee-fuertes.png" alt="Black-capped Chickadee"><br>Black-capped Chickadee</td>
@@ -63,7 +62,7 @@ files = [root / name for name in names.get("Myotis lucifugus", [])]
 
 [manifest.json](manifest.json) records file and pixel SHA-256 hashes,
 scientific names, visual reviews, sources, edits and terms. [SHA256SUMS](SHA256SUMS)
-covers the release files. The [versioned release](https://github.com/chiamaslab/federfunk-artwork/releases/tag/v1.1.1)
+covers the release files. The [versioned release](https://github.com/chiamaslab/federfunk-artwork/releases/tag/v1.1.2)
 keeps these paths and hashes together.
 
 ## Provenance
