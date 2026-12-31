@@ -37,9 +37,9 @@ https://creativecommons.org/licenses/by/4.0/
 American Kestrel  /  Falco sparverius
 birds/fugleramme-na-falco-sparverius.png
 Audubon, Birds of America · Fugleramme
-John James Audubon; Robert Havell; courtesy of the John James Audubon Center at Mill Grove, Montgomery County Audubon Collection, and Zebra Publishing; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0.
+John James Audubon; Robert Havell; courtesy of the John James Audubon Center at Mill Grove, Montgomery County Audubon Collection, and Zebra Publishing; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0. FederFunk / chiamaslab, 2026-12-30. AI-assisted background removal with OpenAI image editing. Adaptation under CC BY-SA 4.0.
 CC BY-SA 4.0
-Upstream: historical plate cut and digitally restored for Fugleramme, with a pale paper halo on some figures. FederFunk: lossless RGBA WebP-to-PNG conversion only; no painted, generated or reconstructed anatomy. Composition, resizing and display color conversion occur only at render time.
+Fugleramme cut out and digitally restored the historical plate. FederFunk made an AI-assisted edit on 2026-12-30. Removed the diagonal branch. Continued the interrupted wing and tail patterns and completed the two gripping feet. Adaptation shared under CC BY-SA 4.0.
 https://www.audubon.org/art/birds-of-america/american-sparrow-hawk
 https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/birds/falco-sparverius.webp
 https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/ATTRIBUTION.md
@@ -59,9 +59,9 @@ https://creativecommons.org/licenses/by/4.0/
 Barn Swallow  /  Hirundo rustica
 birds/fugleramme-na-hirundo-rustica-2.png
 von Wright, Svenska Fåglar · Fugleramme
-Magnus, Wilhelm and Ferdinand von Wright; rawpixel digitization; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0.
+Magnus, Wilhelm and Ferdinand von Wright; rawpixel digitization; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0. FederFunk / chiamaslab, 2026-12-30. AI-assisted background removal with OpenAI image editing. Adaptation under CC BY-SA 4.0.
 CC BY-SA 4.0
-Upstream: historical plate cut and digitally restored for Fugleramme, with a pale paper halo on some figures. FederFunk: lossless RGBA WebP-to-PNG conversion only; no painted, generated or reconstructed anatomy. Composition, resizing and display color conversion occur only at render time.
+Fugleramme cut out and digitally restored the historical plate. FederFunk made an AI-assisted edit on 2026-12-30. Removed the sawn post, paper and scan stripes. Reconstructed fine toe details and retained both long tail tips. Adaptation shared under CC BY-SA 4.0.
 https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00018.jpg
 https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/birds/hirundo-rustica-2.webp
 https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/ATTRIBUTION.md
@@ -81,9 +81,9 @@ https://creativecommons.org/licenses/by-sa/4.0/
 Bewick's Wren  /  Thryomanes bewickii
 birds/fugleramme-na-thryomanes-bewickii.png
 Audubon, Birds of America · Fugleramme
-John James Audubon; Robert Havell; courtesy of the John James Audubon Center at Mill Grove, Montgomery County Audubon Collection, and Zebra Publishing; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0.
+John James Audubon; Robert Havell; courtesy of the John James Audubon Center at Mill Grove, Montgomery County Audubon Collection, and Zebra Publishing; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0. FederFunk / chiamaslab, 2026-12-30. AI-assisted background removal with OpenAI image editing. Adaptation under CC BY-SA 4.0.
 CC BY-SA 4.0
-Upstream: historical plate cut and digitally restored for Fugleramme, with a pale paper halo on some figures. FederFunk: lossless RGBA WebP-to-PNG conversion only; no painted, generated or reconstructed anatomy. Composition, resizing and display color conversion occur only at render time.
+Fugleramme cut out and digitally restored the historical plate. FederFunk made an AI-assisted edit on 2026-12-30. Removed the vertical trunk and diagonal branch beneath the two feet. Completed toe outlines where they overlapped bark. Adaptation shared under CC BY-SA 4.0.
 https://commons.wikimedia.org/wiki/File:18_Bewick%27s_Wren.jpg
 https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/birds/thryomanes-bewickii.webp
 https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/ATTRIBUTION.md
@@ -92,9 +92,9 @@ https://creativecommons.org/licenses/by-sa/4.0/
 Black Phoebe  /  Sayornis nigricans
 birds/fugleramme-na-sayornis-nigricans.png
 William John Swainson · Fugleramme
-William John Swainson; public-domain source scan via Wikimedia Commons; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0.
+William John Swainson; public-domain source scan via Wikimedia Commons; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0. FederFunk / chiamaslab, 2026-12-30. AI-assisted background removal with OpenAI image editing. Adaptation under CC BY-SA 4.0.
 CC BY-SA 4.0
-Upstream: historical plate cut and digitally restored for Fugleramme, with a pale paper halo on some figures. FederFunk: lossless RGBA WebP-to-PNG conversion only; no painted, generated or reconstructed anatomy. Composition, resizing and display color conversion occur only at render time.
+Fugleramme cut out and digitally restored the historical plate. FederFunk made an AI-assisted edit on 2026-12-30. Removed the entire forked green limb, including the tip behind the back. Completed the toes on the former perch. Adaptation shared under CC BY-SA 4.0.
 https://commons.wikimedia.org/wiki/File:A_selection_of_the_birds_of_Brazil_and_Mexico_(Plate_69)_(5977794422).jpg
 https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/birds/sayornis-nigricans.webp
 https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/ATTRIBUTION.md
@@ -139,9 +139,9 @@ The complete notice is included in MIT.txt.
 Black-crowned Night Heron  /  Nycticorax nycticorax
 birds/fugleramme-na-nycticorax-nycticorax.png
 Gould, Birds of Europe · Fugleramme
-John Gould and historical collaborators; public-domain plate scan via Wikimedia Commons; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0.
+John Gould and historical collaborators; public-domain plate scan via Wikimedia Commons; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0. FederFunk / chiamaslab, 2026-12-30. AI-assisted background removal with OpenAI image editing. Adaptation under CC BY-SA 4.0.
 CC BY-SA 4.0
-Upstream: historical plate cut and digitally restored for Fugleramme, with a pale paper halo on some figures. FederFunk: lossless RGBA WebP-to-PNG conversion only; no painted, generated or reconstructed anatomy. Composition, resizing and display color conversion occur only at render time.
+Fugleramme cut out and digitally restored the historical plate. FederFunk made an AI-assisted edit on 2026-12-30. Removed the entire brown juvenile behind the adult, rocks, marsh plants, soil and cream border. Retained the adult alone, including its plumes and outstretched toes. Adaptation shared under CC BY-SA 4.0.
 https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeIVCommon_Night_Heron.jpg
 https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/birds/nycticorax-nycticorax.webp
 https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/ATTRIBUTION.md
@@ -150,9 +150,9 @@ https://creativecommons.org/licenses/by-sa/4.0/
 Broad-tailed Hummingbird  /  Selasphorus platycercus
 birds/fugleramme-na-selasphorus-platycercus.png
 William John Swainson · Fugleramme
-William John Swainson; public-domain source scan via Wikimedia Commons; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0.
+William John Swainson; public-domain source scan via Wikimedia Commons; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0. FederFunk / chiamaslab, 2026-12-30. AI-assisted background removal with OpenAI image editing. Adaptation under CC BY-SA 4.0.
 CC BY-SA 4.0
-Upstream: historical plate cut and digitally restored for Fugleramme, with a pale paper halo on some figures. FederFunk: lossless RGBA WebP-to-PNG conversion only; no painted, generated or reconstructed anatomy. Composition, resizing and display color conversion occur only at render time.
+Fugleramme cut out and digitally restored the historical plate. FederFunk made an AI-assisted edit on 2026-12-30. Removed the entire leafy stem, including its sections crossing behind both wings, and cleared the paper around the tail feathers. Adaptation shared under CC BY-SA 4.0.
 https://commons.wikimedia.org/wiki/File:Selasphorus_platycercus_1841.jpg
 https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/birds/selasphorus-platycercus.webp
 https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/ATTRIBUTION.md
@@ -172,9 +172,9 @@ https://creativecommons.org/licenses/by-sa/4.0/
 Burrowing Owl  /  Athene cunicularia
 birds/fugleramme-na-athene-cunicularia.png
 Audubon, Birds of America · Fugleramme
-John James Audubon; Robert Havell; courtesy of the John James Audubon Center at Mill Grove, Montgomery County Audubon Collection, and Zebra Publishing; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0.
+John James Audubon; Robert Havell; courtesy of the John James Audubon Center at Mill Grove, Montgomery County Audubon Collection, and Zebra Publishing; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0. FederFunk / chiamaslab, 2026-12-30. AI-assisted background removal with OpenAI image editing. Adaptation under CC BY-SA 4.0.
 CC BY-SA 4.0
-Upstream: historical plate cut and digitally restored for Fugleramme, with a pale paper halo on some figures. FederFunk: lossless RGBA WebP-to-PNG conversion only; no painted, generated or reconstructed anatomy. Composition, resizing and display color conversion occur only at render time.
+Fugleramme cut out and digitally restored the historical plate. FederFunk made an AI-assisted edit on 2026-12-30. Removed the sloping twig, enclosed paper and stray scan lines. Completed the toes around the former support. Adaptation shared under CC BY-SA 4.0.
 https://media.audubon.org/boa_illustration/plate-432-burrowing-owl.jpg
 https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/birds/athene-cunicularia.webp
 https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/ATTRIBUTION.md
@@ -251,9 +251,9 @@ https://creativecommons.org/licenses/by/4.0/
 Common Grackle  /  Quiscalus quiscula
 birds/fugleramme-na-quiscalus-quiscula.png
 Vieillot · Fugleramme
-Louis Pierre Vieillot and historical collaborators; University of Amsterdam Special Collections source via Wikimedia Commons; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0.
+Louis Pierre Vieillot and historical collaborators; University of Amsterdam Special Collections source via Wikimedia Commons; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0. FederFunk / chiamaslab, 2026-12-30. AI-assisted background removal with OpenAI image editing. Adaptation under CC BY-SA 4.0.
 CC BY-SA 4.0
-Upstream: historical plate cut and digitally restored for Fugleramme, with a pale paper halo on some figures. FederFunk: lossless RGBA WebP-to-PNG conversion only; no painted, generated or reconstructed anatomy. Composition, resizing and display color conversion occur only at render time.
+Fugleramme cut out and digitally restored the historical plate. FederFunk made an AI-assisted edit on 2026-12-30. Removed the stump, side twig and branch. Reconstructed the curved toes below the two slim legs. Adaptation shared under CC BY-SA 4.0.
 https://commons.wikimedia.org/wiki/File:Quiscalus_purpureus_-_1825-1834_-_Print_-_Iconographia_Zoologica_-_Special_Collections_University_of_Amsterdam_-_UBA01_IZ15800301.tif
 https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/birds/quiscalus-quiscula.webp
 https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/ATTRIBUTION.md
@@ -262,9 +262,9 @@ https://creativecommons.org/licenses/by-sa/4.0/
 Common Loon  /  Gavia immer
 birds/fugleramme-na-gavia-immer-2.png
 von Wright, Svenska Fåglar · Fugleramme
-Magnus, Wilhelm and Ferdinand von Wright; rawpixel digitization; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0.
+Magnus, Wilhelm and Ferdinand von Wright; rawpixel digitization; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0. FederFunk / chiamaslab, 2026-12-30. AI-assisted background removal with OpenAI image editing. Adaptation under CC BY-SA 4.0.
 CC BY-SA 4.0
-Upstream: historical plate cut and digitally restored for Fugleramme, with a pale paper halo on some figures. FederFunk: lossless RGBA WebP-to-PNG conversion only; no painted, generated or reconstructed anatomy. Composition, resizing and display color conversion occur only at render time.
+Fugleramme cut out and digitally restored the historical plate. FederFunk made an AI-assisted edit on 2026-12-30. Removed the rocky shore, water and pale border, including the gaps around the visible foot. Adaptation shared under CC BY-SA 4.0.
 https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00168.jpg
 https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/birds/gavia-immer-2.webp
 https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/ATTRIBUTION.md
@@ -284,9 +284,9 @@ https://creativecommons.org/licenses/by-sa/4.0/
 Common Raven  /  Corvus corax
 birds/fugleramme-corvus-corax.png
 Gould · perched · Fugleramme
-John and Elizabeth Gould; historical plate, cutout and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Source scan: University of Kansas Libraries. Prepared artwork: CC BY-SA 4.0.
+John and Elizabeth Gould; historical plate, cutout and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Source scan: University of Kansas Libraries. Prepared artwork: CC BY-SA 4.0. FederFunk / chiamaslab, 2026-12-30. AI-assisted background removal with OpenAI image editing. Adaptation under CC BY-SA 4.0.
 CC BY-SA 4.0
-Upstream: historical plate cut and digitally restored for Fugleramme, with paper halo. Federfunk: lossless RGBA WebP-to-PNG conversion only; no new painted, generated or reconstructed anatomy. Composition, resizing and optional display color conversion occur only at render time.
+Fugleramme cut out and digitally restored the historical plate. FederFunk made an AI-assisted edit on 2026-12-30. Removed the log, leaves, stems and pale paper border. Fine feather marks and the outline of the gripping foot may differ from the plate. Adaptation shared under CC BY-SA 4.0.
 https://digital.lib.ku.edu/ku-gould/10527
 https://github.com/arnegiacomo/fugleramme/blob/33b943b41222b980f7bde913f3453028ea401fe7/assets/artwork/classic/birds/corvus-corax.webp
 https://github.com/arnegiacomo/fugleramme/blob/33b943b41222b980f7bde913f3453028ea401fe7/assets/artwork/classic/ATTRIBUTION.md
@@ -351,9 +351,9 @@ https://creativecommons.org/licenses/by/4.0/
 Eastern Kingbird  /  Tyrannus tyrannus
 birds/fugleramme-na-tyrannus-tyrannus.png
 Louis Agassiz Fuertes · Fugleramme
-Louis Agassiz Fuertes; historical source scan via Wikimedia Commons, Biodiversity Heritage Library or Internet Archive; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0.
+Louis Agassiz Fuertes; historical source scan via Wikimedia Commons, Biodiversity Heritage Library or Internet Archive; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0. FederFunk / chiamaslab, 2026-12-30. AI-assisted background removal with OpenAI image editing. Adaptation under CC BY-SA 4.0.
 CC BY-SA 4.0
-Upstream: historical plate cut and digitally restored for Fugleramme, with a pale paper halo on some figures. FederFunk: lossless RGBA WebP-to-PNG conversion only; no painted, generated or reconstructed anatomy. Composition, resizing and display color conversion occur only at render time.
+Fugleramme cut out and digitally restored the historical plate. FederFunk made an AI-assisted edit on 2026-12-30. Removed the hanging green perch and cream paper border. Reconstructed the tips of the toes hidden in the plant. Adaptation shared under CC BY-SA 4.0.
 https://commons.wikimedia.org/wiki/Category:Birds_of_New_York_(1912)#/media/File:Annual_report_(1912)_(18431073241).jpg
 https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/birds/tyrannus-tyrannus.webp
 https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/ATTRIBUTION.md
@@ -420,9 +420,9 @@ https://creativecommons.org/licenses/by/4.0/
 Great Horned Owl  /  Bubo virginianus
 birds/great-horned-owl-audubon.png
 Audubon, plate 61
-John James Audubon; Robert Havell. Source via Wikimedia Commons. Preparation by FederFunk Naturalist (chiamaslab), 2026. CC BY 4.0 applies to any original contributions only.
+John James Audubon; Robert Havell. Source via Wikimedia Commons. Preparation by FederFunk Naturalist (chiamaslab), 2026. CC BY 4.0 applies to any original contributions only. FederFunk / chiamaslab, 2026-12-30. AI-assisted background removal with OpenAI image editing. Original contributions shared under CC BY 4.0.
 Public domain
-FederFunk traced the silhouette, applied an alpha mask, cropped the figure and resized it for display.
+FederFunk traced the silhouette, applied an alpha mask, cropped the figure and resized it for display. FederFunk made an AI-assisted edit on 2026-12-30. Removed the branch and paper rim. Completed the feet and talons around the former perch and separated the tail from the wing. Historical source remains public domain.
 https://commons.wikimedia.org/wiki/File%3A61_Great_Horned_Owl.jpg
 https://images.library.pitt.edu/a/audubon/
 https://commons.wikimedia.org/wiki/File%3A61_Great_Horned_Owl.jpg#Licensing
@@ -511,9 +511,9 @@ The complete notice is included in MIT.txt.
 House Sparrow  /  Passer domesticus
 birds/fugleramme-passer-domesticus.png
 von Wright · male · Fugleramme
-Magnus von Wright; rawpixel digitization; historical plate, cutout and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0.
+Magnus von Wright; rawpixel digitization; historical plate, cutout and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0. FederFunk / chiamaslab, 2026-12-30. AI-assisted background removal with OpenAI image editing. Adaptation under CC BY-SA 4.0.
 CC BY-SA 4.0
-Upstream: historical plate cut and digitally restored for Fugleramme, with paper halo. Federfunk: lossless RGBA WebP-to-PNG conversion only; no new painted, generated or reconstructed anatomy. Composition, resizing and optional display color conversion occur only at render time.
+Fugleramme cut out and digitally restored the historical plate. FederFunk made an AI-assisted edit on 2026-12-30. Removed the oblique cut branch and paper between the legs. Reconstructed curled toes. Adaptation shared under CC BY-SA 4.0.
 https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00220.jpg
 https://github.com/arnegiacomo/fugleramme/blob/33b943b41222b980f7bde913f3453028ea401fe7/assets/artwork/classic/birds/passer-domesticus.webp
 https://github.com/arnegiacomo/fugleramme/blob/33b943b41222b980f7bde913f3453028ea401fe7/assets/artwork/classic/ATTRIBUTION.md
@@ -546,9 +546,9 @@ https://creativecommons.org/licenses/by/4.0/
 Mountain Chickadee  /  Poecile gambeli
 birds/mountain-chickadee-fuertes.png
 Fuertes, 1902
-Louis Agassiz Fuertes. Scan via the Biodiversity Heritage Library. Preparation by FederFunk Naturalist (chiamaslab), 2026. CC BY 4.0 applies to any original contributions only.
+Louis Agassiz Fuertes. Scan via the Biodiversity Heritage Library. Preparation by FederFunk Naturalist (chiamaslab), 2026. CC BY 4.0 applies to any original contributions only. FederFunk / chiamaslab, 2026-12-30. AI-assisted background removal with OpenAI image editing. Original contributions shared under CC BY 4.0.
 Public domain
-FederFunk traced the silhouette, applied an alpha mask, cropped the figure and resized it for display. Recorded rotation of -90 degrees.
+FederFunk traced the silhouette, applied an alpha mask, cropped the figure and resized it for display. Recorded rotation of -90 degrees. FederFunk made an AI-assisted edit on 2026-12-30. Removed the pine branch, needles and paper. Reconstructed parts of the breast, wing, legs and curled toes previously obscured by the branch. Historical source remains public domain.
 https://commons.wikimedia.org/wiki/File%3AHandbook_of_birds_of_the_western_United_States_BHL7576540.jpg
 https://www.biodiversitylibrary.org/page/7576540
 https://commons.wikimedia.org/wiki/File%3AHandbook_of_birds_of_the_western_United_States_BHL7576540.jpg#Licensing
@@ -581,9 +581,9 @@ https://creativecommons.org/licenses/by/4.0/
 Northern Flicker  /  Colaptes auratus
 birds/fugleramme-colaptes-auratus.png
 Audubon · upright perched · Fugleramme
-John James Audubon; Robert Havell; historical plate, cutout and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Courtesy of the John James Audubon Center at Mill Grove, Montgomery County Audubon Collection, and Zebra Publishing. Prepared artwork: CC BY-SA 4.0.
+John James Audubon; Robert Havell; historical plate, cutout and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Courtesy of the John James Audubon Center at Mill Grove, Montgomery County Audubon Collection, and Zebra Publishing. Prepared artwork: CC BY-SA 4.0. FederFunk / chiamaslab, 2026-12-30. AI-assisted background removal with OpenAI image editing. Adaptation under CC BY-SA 4.0.
 CC BY-SA 4.0
-Upstream: historical plate cut and digitally restored for Fugleramme, with paper halo. Federfunk: lossless RGBA WebP-to-PNG conversion only; no new painted, generated or reconstructed anatomy. Composition, resizing and optional display color conversion occur only at render time.
+Fugleramme cut out and digitally restored the historical plate. FederFunk made an AI-assisted edit on 2026-12-30. Removed the rough limb and continued the tail pattern behind it. Completed both sets of gripping toes. Adaptation shared under CC BY-SA 4.0.
 https://media.audubon.org/boa_illustration/plate-37-golden-winged-woodpecker.jpg
 https://github.com/arnegiacomo/fugleramme/blob/33b943b41222b980f7bde913f3453028ea401fe7/assets/artwork/classic/birds/colaptes-auratus.webp
 https://github.com/arnegiacomo/fugleramme/blob/33b943b41222b980f7bde913f3453028ea401fe7/assets/artwork/classic/ATTRIBUTION.md
@@ -592,9 +592,9 @@ https://creativecommons.org/licenses/by-sa/4.0/
 Peregrine Falcon  /  Falco peregrinus
 birds/fugleramme-na-falco-peregrinus-2.png
 von Wright, Svenska Fåglar · Fugleramme
-Magnus, Wilhelm and Ferdinand von Wright; rawpixel digitization; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0.
+Magnus, Wilhelm and Ferdinand von Wright; rawpixel digitization; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0. FederFunk / chiamaslab, 2026-12-30. AI-assisted background removal with OpenAI image editing. Adaptation under CC BY-SA 4.0.
 CC BY-SA 4.0
-Upstream: historical plate cut and digitally restored for Fugleramme, with a pale paper halo on some figures. FederFunk: lossless RGBA WebP-to-PNG conversion only; no painted, generated or reconstructed anatomy. Composition, resizing and display color conversion occur only at render time.
+Fugleramme cut out and digitally restored the historical plate. FederFunk made an AI-assisted edit on 2026-12-30. Removed the rock ledge, plants and pale border. Separated the splayed yellow toes and black talons from the rock. Adaptation shared under CC BY-SA 4.0.
 https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00082.jpg
 https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/birds/falco-peregrinus-2.webp
 https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/ATTRIBUTION.md
@@ -603,9 +603,9 @@ https://creativecommons.org/licenses/by-sa/4.0/
 Pileated Woodpecker  /  Dryocopus pileatus
 birds/fugleramme-na-dryocopus-pileatus.png
 Louis Agassiz Fuertes · Fugleramme
-Louis Agassiz Fuertes; historical source scan via Wikimedia Commons, Biodiversity Heritage Library or Internet Archive; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0.
+Louis Agassiz Fuertes; historical source scan via Wikimedia Commons, Biodiversity Heritage Library or Internet Archive; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0. FederFunk / chiamaslab, 2026-12-30. AI-assisted background removal with OpenAI image editing. Adaptation under CC BY-SA 4.0.
 CC BY-SA 4.0
-Upstream: historical plate cut and digitally restored for Fugleramme, with a pale paper halo on some figures. FederFunk: lossless RGBA WebP-to-PNG conversion only; no painted, generated or reconstructed anatomy. Composition, resizing and display color conversion occur only at render time.
+Fugleramme cut out and digitally restored the historical plate. FederFunk made an AI-assisted edit on 2026-12-30. Removed the full trunk and bark around the bill, wing and tail. Completed the tips of the visible gripping toes above the wing. Adaptation shared under CC BY-SA 4.0.
 https://commons.wikimedia.org/wiki/Category:Birds_of_New_York_(1912)#/media/File:Annual_report_(1912)_(18243151539).jpg
 https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/birds/dryocopus-pileatus.webp
 https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/ATTRIBUTION.md
@@ -670,9 +670,9 @@ The complete notice is included in MIT.txt.
 Red-tailed Hawk  /  Buteo jamaicensis
 birds/fugleramme-na-buteo-jamaicensis.png
 Louis Agassiz Fuertes · Fugleramme
-Louis Agassiz Fuertes; historical source scan via Wikimedia Commons, Biodiversity Heritage Library or Internet Archive; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0.
+Louis Agassiz Fuertes; historical source scan via Wikimedia Commons, Biodiversity Heritage Library or Internet Archive; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0. FederFunk / chiamaslab, 2026-12-30. AI-assisted background removal with OpenAI image editing. Adaptation under CC BY-SA 4.0.
 CC BY-SA 4.0
-Upstream: historical plate cut and digitally restored for Fugleramme, with a pale paper halo on some figures. FederFunk: lossless RGBA WebP-to-PNG conversion only; no painted, generated or reconstructed anatomy. Composition, resizing and display color conversion occur only at render time.
+Fugleramme cut out and digitally restored the historical plate. FederFunk made an AI-assisted edit on 2026-12-30. Removed the tall post and striped paper remnants. Reconstructed the visible talons around the former post. Adaptation shared under CC BY-SA 4.0.
 https://commons.wikimedia.org/wiki/File:Annual_report_(1912)_(18425065022).jpg
 https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/birds/buteo-jamaicensis.webp
 https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/ATTRIBUTION.md
@@ -792,9 +792,9 @@ https://creativecommons.org/licenses/by-sa/4.0/
 Steller’s Jay  /  Cyanocitta stelleri
 birds/fugleramme-cyanocitta-stelleri.png
 Swainson · perched · Fugleramme
-William Swainson; John Richardson; historical plate, cutout and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Source scan: Smithsonian Libraries via Internet Archive. Prepared artwork: CC BY-SA 4.0.
+William Swainson; John Richardson; historical plate, cutout and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Source scan: Smithsonian Libraries via Internet Archive. Prepared artwork: CC BY-SA 4.0. FederFunk / chiamaslab, 2026-12-30. AI-assisted background removal with OpenAI image editing. Adaptation under CC BY-SA 4.0.
 CC BY-SA 4.0
-Upstream: historical plate cut and digitally restored for Fugleramme, with paper halo. Federfunk: lossless RGBA WebP-to-PNG conversion only; no new painted, generated or reconstructed anatomy. Composition, resizing and optional display color conversion occur only at render time.
+Fugleramme cut out and digitally restored the historical plate. FederFunk made an AI-assisted edit on 2026-12-30. Removed the pale diagonal limb on both sides of the tail. Completed the curled toes. Adaptation shared under CC BY-SA 4.0.
 https://archive.org/download/faunaborealiamer22rich/page/n430.jpg
 https://github.com/arnegiacomo/fugleramme/blob/33b943b41222b980f7bde913f3453028ea401fe7/assets/artwork/classic/birds/cyanocitta-stelleri.webp
 https://github.com/arnegiacomo/fugleramme/blob/33b943b41222b980f7bde913f3453028ea401fe7/assets/artwork/classic/ATTRIBUTION.md
@@ -803,9 +803,9 @@ https://creativecommons.org/licenses/by-sa/4.0/
 Townsend's Solitaire  /  Myadestes townsendi
 birds/fugleramme-na-myadestes-townsendi.png
 Audubon, Birds of America · Fugleramme
-John James Audubon; Robert Havell; courtesy of the John James Audubon Center at Mill Grove, Montgomery County Audubon Collection, and Zebra Publishing; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0.
+John James Audubon; Robert Havell; courtesy of the John James Audubon Center at Mill Grove, Montgomery County Audubon Collection, and Zebra Publishing; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0. FederFunk / chiamaslab, 2026-12-30. AI-assisted background removal with OpenAI image editing. Adaptation under CC BY-SA 4.0.
 CC BY-SA 4.0
-Upstream: historical plate cut and digitally restored for Fugleramme, with a pale paper halo on some figures. FederFunk: lossless RGBA WebP-to-PNG conversion only; no painted, generated or reconstructed anatomy. Composition, resizing and display color conversion occur only at render time.
+Fugleramme cut out and digitally restored the historical plate. FederFunk made an AI-assisted edit on 2026-12-30. Removed the long forked twig and paper between the legs. Reconstructed fine toe details. Adaptation shared under CC BY-SA 4.0.
 https://www.audubon.org/art/birds-of-america/little-tawny-thrush-ptiliogonys-townsendi-canada-jay
 https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/birds/myadestes-townsendi.webp
 https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/ATTRIBUTION.md
@@ -814,9 +814,9 @@ https://creativecommons.org/licenses/by-sa/4.0/
 Tundra Swan  /  Cygnus columbianus
 birds/fugleramme-na-cygnus-columbianus.png
 Gould, Birds of Europe · Fugleramme
-John Gould and historical collaborators; public-domain plate scan via Wikimedia Commons; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0.
+John Gould and historical collaborators; public-domain plate scan via Wikimedia Commons; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0. FederFunk / chiamaslab, 2026-12-30. AI-assisted background removal with OpenAI image editing. Adaptation under CC BY-SA 4.0.
 CC BY-SA 4.0
-Upstream: historical plate cut and digitally restored for Fugleramme, with a pale paper halo on some figures. FederFunk: lossless RGBA WebP-to-PNG conversion only; no painted, generated or reconstructed anatomy. Composition, resizing and display color conversion occur only at render time.
+Fugleramme cut out and digitally restored the historical plate. FederFunk made an AI-assisted edit on 2026-12-30. Removed the ground, stone, reeds, paper and vegetation. Completed the edge of the pale belly where the grass overlapped it. Adaptation shared under CC BY-SA 4.0.
 https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeVBewicks_Swan.jpg
 https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/birds/cygnus-columbianus.webp
 https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/ATTRIBUTION.md
@@ -825,9 +825,9 @@ https://creativecommons.org/licenses/by-sa/4.0/
 Varied Thrush  /  Ixoreus naevius
 birds/fugleramme-na-ixoreus-naevius.png
 Audubon, Birds of America · Fugleramme
-John James Audubon; Robert Havell; courtesy of the John James Audubon Center at Mill Grove, Montgomery County Audubon Collection, and Zebra Publishing; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0.
+John James Audubon; Robert Havell; courtesy of the John James Audubon Center at Mill Grove, Montgomery County Audubon Collection, and Zebra Publishing; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0. FederFunk / chiamaslab, 2026-12-30. AI-assisted background removal with OpenAI image editing. Adaptation under CC BY-SA 4.0.
 CC BY-SA 4.0
-Upstream: historical plate cut and digitally restored for Fugleramme, with a pale paper halo on some figures. FederFunk: lossless RGBA WebP-to-PNG conversion only; no painted, generated or reconstructed anatomy. Composition, resizing and display color conversion occur only at render time.
+Fugleramme cut out and digitally restored the historical plate. FederFunk made an AI-assisted edit on 2026-12-30. Removed both green stems and paper. Completed the pale hooked toes in the original staggered pose. Adaptation shared under CC BY-SA 4.0.
 https://media.audubon.org/boa_illustration/plate-369-mountain-mocking-bird.jpg
 https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/birds/ixoreus-naevius.webp
 https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/ATTRIBUTION.md
@@ -870,9 +870,9 @@ https://creativecommons.org/licenses/by-sa/4.0/
 White-breasted Nuthatch  /  Sitta carolinensis
 birds/fugleramme-na-sitta-carolinensis.png
 Audubon, Birds of America · Fugleramme
-John James Audubon; Robert Havell; courtesy of the John James Audubon Center at Mill Grove, Montgomery County Audubon Collection, and Zebra Publishing; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0.
+John James Audubon; Robert Havell; courtesy of the John James Audubon Center at Mill Grove, Montgomery County Audubon Collection, and Zebra Publishing; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0. FederFunk / chiamaslab, 2026-12-30. AI-assisted background removal with OpenAI image editing. Adaptation under CC BY-SA 4.0.
 CC BY-SA 4.0
-Upstream: historical plate cut and digitally restored for Fugleramme, with a pale paper halo on some figures. FederFunk: lossless RGBA WebP-to-PNG conversion only; no painted, generated or reconstructed anatomy. Composition, resizing and display color conversion occur only at render time.
+Fugleramme cut out and digitally restored the historical plate. FederFunk made an AI-assisted edit on 2026-12-30. Removed the lichen-covered horizontal branch. Reconstructed the narrow obscured strip of the neck, breast, underside and toes. Adaptation shared under CC BY-SA 4.0.
 https://media.audubon.org/boa_illustration/plate-152-white-breasted-black-capped-nuthatch.jpg
 https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/birds/sitta-carolinensis.webp
 https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/ATTRIBUTION.md
@@ -881,9 +881,9 @@ https://creativecommons.org/licenses/by-sa/4.0/
 Wild Turkey  /  Meleagris gallopavo
 birds/fugleramme-na-meleagris-gallopavo.png
 Audubon, Birds of America · Fugleramme
-John James Audubon; Robert Havell; courtesy of the John James Audubon Center at Mill Grove, Montgomery County Audubon Collection, and Zebra Publishing; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0.
+John James Audubon; Robert Havell; courtesy of the John James Audubon Center at Mill Grove, Montgomery County Audubon Collection, and Zebra Publishing; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0. FederFunk / chiamaslab, 2026-12-30. AI-assisted background removal with OpenAI image editing. Adaptation under CC BY-SA 4.0.
 CC BY-SA 4.0
-Upstream: historical plate cut and digitally restored for Fugleramme, with a pale paper halo on some figures. FederFunk: lossless RGBA WebP-to-PNG conversion only; no painted, generated or reconstructed anatomy. Composition, resizing and display color conversion occur only at render time.
+Fugleramme cut out and digitally restored the historical plate. FederFunk made an AI-assisted edit on 2026-12-30. Removed foliage, ground and pale paper, including leaves crossing a foot. Occluded toe details were reconstructed. Fine plumage and leg markings may differ from the plate. Adaptation shared under CC BY-SA 4.0.
 https://www.audubon.org/art/birds-of-america/wild-turkey
 https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/birds/meleagris-gallopavo.webp
 https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/ATTRIBUTION.md

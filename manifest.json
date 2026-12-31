@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "title": "FederFunk Naturalist illustrations",
-  "edition": "2026-12-14",
+  "edition": "2026-12-30",
   "assets": [
     {
       "id": "house-finch-cassin-male",
@@ -1542,7 +1542,7 @@
       "scientific_name": "Poecile gambeli",
       "common_name": "Mountain Chickadee",
       "title": "Fuertes, 1902",
-      "variant": "default",
+      "variant": "Historical illustration · bird only (edited)",
       "creator": "Louis Agassiz Fuertes",
       "date": "1902",
       "rights": "Public domain",
@@ -1550,194 +1550,47 @@
       "source_url": "https://commons.wikimedia.org/wiki/File%3AHandbook_of_birds_of_the_western_United_States_BHL7576540.jpg",
       "archive_url": "https://www.biodiversitylibrary.org/page/7576540",
       "source_sha256": "1d8e7274965de75a6fe48ac52b903c86e1b4926a48bf921770a7896a1b21f71f",
-      "sha256": "f1ff50d86ff9ca03c42418bc71553554ae2c623e47554b7e574663cd82c24a1f",
-      "width": 1305,
-      "height": 1393,
-      "pose": "Upper bird mechanically rotated clockwise 90 degrees to keep its head above its feet; source branch retained at feet",
+      "sha256": "3095776775361da3590f37560c131bf222d2b1558306dde1141d17a992b920a0",
+      "width": 1123,
+      "height": 1400,
+      "pose": "Upright with bill pointing left and tail extending down to the right.",
       "review": {
         "status": "reviewed",
-        "date": "2026-10-14",
-        "species_check": "Plate explicitly captioned Mountain Chickadee; distinctive white eyebrow present. Upper bird extracted.",
-        "orientation": "Upper bird mechanically rotated clockwise 90 degrees to keep its head above its feet; source branch retained at feet",
-        "crop": "Manual inspection of full source and alpha-composited cutout. Visible beak, wing, tail and feet are retained; source lettering, plate borders and unrelated birds are excluded. Small original perch retained only where needed to keep feet legible.",
-        "reviewed_sha256": "f1ff50d86ff9ca03c42418bc71553554ae2c623e47554b7e574663cd82c24a1f",
-        "reviewed_pixel_sha256": "1dbe192cfadecc0b7d2eb0c715acdb1157932d32ef3533ba5655598121879abd"
+        "date": "2026-12-30",
+        "species_check": "Mountain Chickadee. Dark cap with a white eyebrow, black bib, pale cheek and soft gray body in the monochrome Fuertes drawing.",
+        "orientation": "Upright with bill pointing left and tail extending down to the right.",
+        "crop": "Removed the pine branch, needles and paper. Reconstructed parts of the breast, wing, legs and curled toes previously obscured by the branch. Bill, plumage and extremities lie inside the transparent canvas.",
+        "scope": "Compared the isolated bird to the installed illustration. AI-assisted reconstruction and fine color, feather and toe detail may differ from the historical print.",
+        "reviewed_source_sha256": "1d8e7274965de75a6fe48ac52b903c86e1b4926a48bf921770a7896a1b21f71f",
+        "reviewed_pixel_sha256": "397b2e2836b6c5c2fc7329c900e66043e4de76022f53a70f2bc4a103c3fb9a12",
+        "reviewed_sha256": "3095776775361da3590f37560c131bf222d2b1558306dde1141d17a992b920a0"
       },
       "subject_geometry": {
-        "sha256": "f1ff50d86ff9ca03c42418bc71553554ae2c623e47554b7e574663cd82c24a1f",
+        "sha256": "3095776775361da3590f37560c131bf222d2b1558306dde1141d17a992b920a0",
+        "pixel_sha256": "397b2e2836b6c5c2fc7329c900e66043e4de76022f53a70f2bc4a103c3fb9a12",
         "size": [
-          1305,
-          1393
+          1123,
+          1400
         ],
         "polygons": [],
-        "exclude": [
-          [
-            [
-              0,
-              0.586925
-            ],
-            [
-              0.030675,
-              0.55819
-            ],
-            [
-              0.128067,
-              0.54023
-            ],
-            [
-              0.159509,
-              0.520833
-            ],
-            [
-              0.22316,
-              0.503592
-            ],
-            [
-              0.261503,
-              0.489224
-            ],
-            [
-              0.269172,
-              0.512213
-            ],
-            [
-              0.273006,
-              0.522989
-            ],
-            [
-              0.243865,
-              0.535201
-            ],
-            [
-              0.18635,
-              0.552443
-            ],
-            [
-              0.148006,
-              0.568247
-            ],
-            [
-              0.108896,
-              0.586207
-            ],
-            [
-              0.069785,
-              0.603448
-            ],
-            [
-              0.043712,
-              0.618534
-            ],
-            [
-              0.047546,
-              0.698994
-            ],
-            [
-              0.033742,
-              0.711925
-            ],
-            [
-              0.013037,
-              0.673851
-            ],
-            [
-              0.007669,
-              0.637931
-            ]
-          ],
-          [
-            [
-              0.341258,
-              0.468391
-            ],
-            [
-              0.352761,
-              0.465517
-            ],
-            [
-              0.392638,
-              0.460489
-            ],
-            [
-              0.424847,
-              0.444684
-            ],
-            [
-              0.447853,
-              0.440374
-            ],
-            [
-              0.489264,
-              0.4375
-            ],
-            [
-              0.526074,
-              0.430316
-            ],
-            [
-              0.562117,
-              0.428161
-            ],
-            [
-              0.595092,
-              0.403736
-            ],
-            [
-              0.611196,
-              0.430316
-            ],
-            [
-              0.579755,
-              0.457615
-            ],
-            [
-              0.529141,
-              0.476293
-            ],
-            [
-              0.498466,
-              0.48204
-            ],
-            [
-              0.467025,
-              0.491379
-            ],
-            [
-              0.432515,
-              0.497845
-            ],
-            [
-              0.395706,
-              0.502874
-            ],
-            [
-              0.357362,
-              0.507184
-            ],
-            [
-              0.339724,
-              0.514368
-            ]
-          ]
-        ],
+        "exclude": [],
         "review": {
           "status": "reviewed",
-          "date": "2026-10-14",
-          "method": "Independent visual refinement on original prepared RGBA composited onto white, with enlarged foot/perch coordinate inspection.",
-          "notes": "Hooked left branch and exposed right section traced separately, retaining toes where the foot crosses the branch.",
-          "limitation": "Visible-ink estimate, not biological body area. Anti-aliased edge pixels and small occluded toe/perch boundaries are approximate."
+          "date": "2026-12-30",
+          "scope": "Bird-only alpha after reviewed support removal."
         }
       },
       "file": "birds/mountain-chickadee-fuertes.png",
       "group": "birds",
-      "description": "Historical bird",
+      "description": "Edited cutout",
       "credit_title": "Fuertes, 1902",
-      "attribution": "Louis Agassiz Fuertes. Scan via the Biodiversity Heritage Library. Preparation by FederFunk Naturalist (chiamaslab), 2026. CC BY 4.0 applies to any original contributions only.",
-      "changes": "FederFunk traced the silhouette, applied an alpha mask, cropped the figure and resized it for display. Recorded rotation of -90 degrees.",
-      "pixel_sha256": "1dbe192cfadecc0b7d2eb0c715acdb1157932d32ef3533ba5655598121879abd",
+      "attribution": "Louis Agassiz Fuertes. Scan via the Biodiversity Heritage Library. Preparation by FederFunk Naturalist (chiamaslab), 2026. CC BY 4.0 applies to any original contributions only. FederFunk / chiamaslab, 2026-12-30. AI-assisted background removal with OpenAI image editing. Original contributions shared under CC BY 4.0.",
+      "changes": "FederFunk traced the silhouette, applied an alpha mask, cropped the figure and resized it for display. Recorded rotation of -90 degrees. FederFunk made an AI-assisted edit on 2026-12-30. Removed the pine branch, needles and paper. Reconstructed parts of the breast, wing, legs and curled toes previously obscured by the branch. Historical source remains public domain.",
+      "pixel_sha256": "397b2e2836b6c5c2fc7329c900e66043e4de76022f53a70f2bc4a103c3fb9a12",
       "contribution_url": "https://github.com/chiamaslab/federfunk-artwork",
       "contribution_rights_url": "https://creativecommons.org/licenses/by/4.0/",
-      "prior_file_sha256": "ad1c1fd0c3a9cfb73d830c6e60771d9f4a85d0288aa71c8339b2afae7b7cd777"
+      "prior_file_sha256": "ad1c1fd0c3a9cfb73d830c6e60771d9f4a85d0288aa71c8339b2afae7b7cd777",
+      "edit_method": "AI-assisted support removal"
     },
     {
       "id": "black-billed-magpie-fuertes",
@@ -1798,7 +1651,7 @@
       "scientific_name": "Bubo virginianus",
       "common_name": "Great Horned Owl",
       "title": "Audubon, plate 61",
-      "variant": "default",
+      "variant": "Historical illustration · bird only (edited)",
       "creator": "John James Audubon; Robert Havell",
       "date": "1827–1838",
       "rights": "Public domain",
@@ -1806,172 +1659,47 @@
       "source_url": "https://commons.wikimedia.org/wiki/File%3A61_Great_Horned_Owl.jpg",
       "archive_url": "https://images.library.pitt.edu/a/audubon/",
       "source_sha256": "ddb49965a8517f22ec1725ba5c70dccfa9e7f5288ee11ac1b7e95185b5f20999",
-      "sha256": "7fab99773a2e67439efaafe3245f6b5b94a8dc688c1aa7f9eb0394cd36d8c2f8",
-      "width": 892,
-      "height": 1400,
-      "pose": "Front bird upright on its original small perch; rear bird excluded",
+      "sha256": "7d2c31855ed6cc2b1c50a2d4216eb162836549f240f069fd96d4ad32ee0a88d2",
+      "width": 1001,
+      "height": 1571,
+      "pose": "Head turned toward the viewer, wings folded, tail to lower left.",
       "review": {
         "status": "reviewed",
-        "date": "2026-10-14",
-        "species_check": "Audubon Birds of America plate 61 explicitly Great Horned Owl (Bubo virginianus). Front bird extracted.",
-        "orientation": "Front bird upright on its original small perch; rear bird excluded",
-        "crop": "Manual inspection of full source and alpha-composited cutout. Visible beak, wing, tail and feet are retained; source lettering, plate borders and unrelated birds are excluded. Small original perch retained only where needed to keep feet legible.",
-        "reviewed_sha256": "7fab99773a2e67439efaafe3245f6b5b94a8dc688c1aa7f9eb0394cd36d8c2f8",
-        "reviewed_pixel_sha256": "ed26599d10786cbecdae0a0ec28000537a6c9e5f2647d04618b8cd2fb2f24513"
+        "date": "2026-12-30",
+        "species_check": "Great Horned Owl. Large yellow eyes, two long ear tufts, barred breast, mottled wings and feathered legs from the Audubon plate.",
+        "orientation": "Head turned toward the viewer, wings folded, tail to lower left.",
+        "crop": "Removed the branch and paper rim. Completed the feet and talons around the former perch and separated the tail from the wing. Bill, plumage and extremities lie inside the transparent canvas.",
+        "scope": "Compared the isolated bird to the installed illustration. AI-assisted reconstruction and fine color, feather and toe detail may differ from the historical print.",
+        "reviewed_source_sha256": "ddb49965a8517f22ec1725ba5c70dccfa9e7f5288ee11ac1b7e95185b5f20999",
+        "reviewed_pixel_sha256": "19f1a79c1b28a746c7ab713337d9ff9d6568dc683313a8a8436278552afac77c",
+        "reviewed_sha256": "7d2c31855ed6cc2b1c50a2d4216eb162836549f240f069fd96d4ad32ee0a88d2"
       },
       "subject_geometry": {
-        "sha256": "7fab99773a2e67439efaafe3245f6b5b94a8dc688c1aa7f9eb0394cd36d8c2f8",
+        "sha256": "7d2c31855ed6cc2b1c50a2d4216eb162836549f240f069fd96d4ad32ee0a88d2",
+        "pixel_sha256": "19f1a79c1b28a746c7ab713337d9ff9d6568dc683313a8a8436278552afac77c",
         "size": [
-          892,
-          1400
+          1001,
+          1571
         ],
         "polygons": [],
-        "exclude": [
-          [
-            [
-              0.325477,
-              0.864189
-            ],
-            [
-              0.372615,
-              0.869192
-            ],
-            [
-              0.419753,
-              0.881344
-            ],
-            [
-              0.461279,
-              0.889207
-            ],
-            [
-              0.459035,
-              0.89564
-            ],
-            [
-              0.43771,
-              0.904217
-            ],
-            [
-              0.447811,
-              0.922802
-            ],
-            [
-              0.328844,
-              0.903503
-            ],
-            [
-              0.300786,
-              0.894925
-            ]
-          ],
-          [
-            [
-              0.47138,
-              0.924946
-            ],
-            [
-              0.561167,
-              0.939242
-            ],
-            [
-              0.619529,
-              0.949964
-            ],
-            [
-              0.626263,
-              0.966405
-            ],
-            [
-              0.578002,
-              0.957827
-            ],
-            [
-              0.510662,
-              0.943531
-            ],
-            [
-              0.47138,
-              0.937098
-            ]
-          ],
-          [
-            [
-              0.748597,
-              0.93138
-            ],
-            [
-              0.810325,
-              0.937098
-            ],
-            [
-              0.875421,
-              0.932094
-            ],
-            [
-              0.941639,
-              0.916369
-            ],
-            [
-              0.98541,
-              0.919943
-            ],
-            [
-              1,
-              0.92852
-            ],
-            [
-              0.991021,
-              0.945675
-            ],
-            [
-              0.960718,
-              0.957827
-            ],
-            [
-              0.915825,
-              0.96569
-            ],
-            [
-              0.851852,
-              0.970693
-            ],
-            [
-              0.796857,
-              0.969979
-            ],
-            [
-              0.765432,
-              0.972123
-            ],
-            [
-              0.757576,
-              0.962831
-            ],
-            [
-              0.746352,
-              0.948535
-            ]
-          ]
-        ],
+        "exclude": [],
         "review": {
           "status": "reviewed",
-          "date": "2026-10-14",
-          "method": "Independent visual refinement on original prepared RGBA composited onto white, with enlarged foot/perch coordinate inspection.",
-          "notes": "Exposed branch segments traced around feathered feet and curled talons; uncertain contact pixels retained as bird.",
-          "limitation": "Visible-ink estimate, not biological body area. Anti-aliased edge pixels and small occluded toe/perch boundaries are approximate."
+          "date": "2026-12-30",
+          "scope": "Bird-only alpha after reviewed support removal."
         }
       },
       "file": "birds/great-horned-owl-audubon.png",
       "group": "birds",
-      "description": "Historical bird",
+      "description": "Edited cutout",
       "credit_title": "Audubon, plate 61",
-      "attribution": "John James Audubon; Robert Havell. Source via Wikimedia Commons. Preparation by FederFunk Naturalist (chiamaslab), 2026. CC BY 4.0 applies to any original contributions only.",
-      "changes": "FederFunk traced the silhouette, applied an alpha mask, cropped the figure and resized it for display.",
-      "pixel_sha256": "ed26599d10786cbecdae0a0ec28000537a6c9e5f2647d04618b8cd2fb2f24513",
+      "attribution": "John James Audubon; Robert Havell. Source via Wikimedia Commons. Preparation by FederFunk Naturalist (chiamaslab), 2026. CC BY 4.0 applies to any original contributions only. FederFunk / chiamaslab, 2026-12-30. AI-assisted background removal with OpenAI image editing. Original contributions shared under CC BY 4.0.",
+      "changes": "FederFunk traced the silhouette, applied an alpha mask, cropped the figure and resized it for display. FederFunk made an AI-assisted edit on 2026-12-30. Removed the branch and paper rim. Completed the feet and talons around the former perch and separated the tail from the wing. Historical source remains public domain.",
+      "pixel_sha256": "19f1a79c1b28a746c7ab713337d9ff9d6568dc683313a8a8436278552afac77c",
       "contribution_url": "https://github.com/chiamaslab/federfunk-artwork",
       "contribution_rights_url": "https://creativecommons.org/licenses/by/4.0/",
-      "prior_file_sha256": "a3866c0ba08703c1c4dcade16ec57c5cad74f8147b0e523624c42730eb229c74"
+      "prior_file_sha256": "a3866c0ba08703c1c4dcade16ec57c5cad74f8147b0e523624c42730eb229c74",
+      "edit_method": "AI-assisted support removal"
     },
     {
       "id": "great-blue-heron-butler",
@@ -2084,7 +1812,7 @@
       "scientific_name": "Corvus corax",
       "common_name": "Common Raven",
       "title": "Gould · perched · Fugleramme",
-      "variant": "Gould · perched",
+      "variant": "Historical illustration · bird only (edited)",
       "creator": "John and Elizabeth Gould",
       "date": "1832–1837",
       "rights": "CC BY-SA 4.0",
@@ -2093,198 +1821,53 @@
       "upstream_url": "https://github.com/arnegiacomo/fugleramme/blob/33b943b41222b980f7bde913f3453028ea401fe7/assets/artwork/classic/birds/corvus-corax.webp",
       "attribution_url": "https://github.com/arnegiacomo/fugleramme/blob/33b943b41222b980f7bde913f3453028ea401fe7/assets/artwork/classic/ATTRIBUTION.md",
       "source_sha256": "cca170f93b16167e0f39a041308c3efd8576bd3c72acbf311fbcb0f5e61830eb",
-      "pixel_sha256": "c0dc86b227d5870b6e91c3eff903a8f640f10103230bc71488d317507d7c8df6",
-      "sha256": "18606c52f5ab4f15a8f07ad9e5732766ee84e1f841c12a3ed9f606abc9ff7ab7",
-      "width": 908,
-      "height": 1200,
+      "pixel_sha256": "7320a85a11e5f60a75de6d382dc40b2a901496202b37d0ad04ed6584adf31a82",
+      "sha256": "294bd9621eaf80921cb9578c88318e49d908b3740cd25b71bd253c9999f395dd",
+      "width": 1095,
+      "height": 1436,
       "subject_geometry": {
-        "pixel_sha256": "c0dc86b227d5870b6e91c3eff903a8f640f10103230bc71488d317507d7c8df6",
+        "sha256": "294bd9621eaf80921cb9578c88318e49d908b3740cd25b71bd253c9999f395dd",
+        "pixel_sha256": "7320a85a11e5f60a75de6d382dc40b2a901496202b37d0ad04ed6584adf31a82",
         "size": [
-          908,
-          1200
+          1095,
+          1436
         ],
-        "polygons": [
-          [
-            [
-              0,
-              0.08
-            ],
-            [
-              0.18,
-              0.07
-            ],
-            [
-              0.34,
-              0.12
-            ],
-            [
-              0.44,
-              0.19
-            ],
-            [
-              0.68,
-              0.23
-            ],
-            [
-              0.88,
-              0.34
-            ],
-            [
-              0.94,
-              0.43
-            ],
-            [
-              0.97,
-              0.72
-            ],
-            [
-              1,
-              0.89
-            ],
-            [
-              0.94,
-              0.96
-            ],
-            [
-              0.81,
-              0.93
-            ],
-            [
-              0.75,
-              0.86
-            ],
-            [
-              0.72,
-              0.76
-            ],
-            [
-              0.63,
-              0.68
-            ],
-            [
-              0.61,
-              0.66
-            ],
-            [
-              0.58,
-              0.69
-            ],
-            [
-              0.51,
-              0.72
-            ],
-            [
-              0.46,
-              0.79
-            ],
-            [
-              0.38,
-              0.82
-            ],
-            [
-              0.36,
-              0.85
-            ],
-            [
-              0.33,
-              0.85
-            ],
-            [
-              0.35,
-              0.82
-            ],
-            [
-              0.31,
-              0.83
-            ],
-            [
-              0.3,
-              0.8
-            ],
-            [
-              0.34,
-              0.785
-            ],
-            [
-              0.34,
-              0.77
-            ],
-            [
-              0.37,
-              0.765
-            ],
-            [
-              0.44,
-              0.765
-            ],
-            [
-              0.51,
-              0.72
-            ],
-            [
-              0.53,
-              0.69
-            ],
-            [
-              0.51,
-              0.58
-            ],
-            [
-              0.47,
-              0.49
-            ],
-            [
-              0.3,
-              0.41
-            ],
-            [
-              0.22,
-              0.32
-            ],
-            [
-              0.17,
-              0.2
-            ],
-            [
-              0.12,
-              0.16
-            ]
-          ]
-        ],
+        "polygons": [],
         "exclude": [],
         "review": {
           "status": "reviewed",
-          "date": "2026-10-14",
-          "notes": "Traced the visible bird against the full prepared image; external leaves and perch excluded. Small toe/perch boundaries and paper halo are approximate. Geometry changes measurement only."
+          "date": "2026-12-30",
+          "scope": "Bird-only alpha after reviewed support removal."
         }
       },
       "review": {
         "status": "reviewed",
-        "date": "2026-10-14",
-        "species_check": "Single Raven, Corvus corax, from Gould Birds of Europe plate 220; matched KU record and source plate.",
-        "orientation": "Original upright left-facing pose.",
-        "crop": "Bill, tail and visible toes complete; botanical sprigs, branch and pale halo retained; excluded from bird-area measurement.",
-        "scope": "Individually compared pinned upstream cutout on white with the linked complete historical plate. Identity, orientation, visible anatomy, number of birds, perimeter and retained perch reviewed. This is not a whole-library approval.",
+        "date": "2026-12-30",
+        "species_check": "Common Raven from the Gould plate. The heavy black bill, dark eye, blue-black folded wing, long tail and overlapping foot in profile match the source subject.",
+        "orientation": "Upright, bill raised to the left, folded wings, tail toward the lower right.",
+        "crop": "The entire log, both sprays of leaves and the cream border are gone. Bill tip, toe and claw tips, and tail are inside the transparent canvas.",
+        "scope": "Compared the transparent edit with the historical illustration used in the released library. AI-assisted interpretation of details is disclosed.",
         "reviewed_source_sha256": "cca170f93b16167e0f39a041308c3efd8576bd3c72acbf311fbcb0f5e61830eb",
-        "reviewed_pixel_sha256": "c0dc86b227d5870b6e91c3eff903a8f640f10103230bc71488d317507d7c8df6",
-        "reviewed_sha256": "18606c52f5ab4f15a8f07ad9e5732766ee84e1f841c12a3ed9f606abc9ff7ab7"
+        "reviewed_pixel_sha256": "7320a85a11e5f60a75de6d382dc40b2a901496202b37d0ad04ed6584adf31a82",
+        "reviewed_sha256": "294bd9621eaf80921cb9578c88318e49d908b3740cd25b71bd253c9999f395dd"
       },
       "source_collection": "fugleramme-classic-reviewed",
       "source_revision": "33b943b41222b980f7bde913f3453028ea401fe7",
       "file": "birds/fugleramme-corvus-corax.png",
       "group": "birds",
-      "description": "Historical bird",
+      "description": "Edited cutout",
       "credit_title": "Gould · perched · Fugleramme",
-      "attribution": "John and Elizabeth Gould; historical plate, cutout and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Source scan: University of Kansas Libraries. Prepared artwork: CC BY-SA 4.0.",
-      "changes": "Upstream: historical plate cut and digitally restored for Fugleramme, with paper halo. Federfunk: lossless RGBA WebP-to-PNG conversion only; no new painted, generated or reconstructed anatomy. Composition, resizing and optional display color conversion occur only at render time.",
-      "prior_file_sha256": "8f8e92410b6ebc4f3cd9d696930b0f2e5aaa8241a20c91d27f9ce7eb1911d772"
+      "attribution": "John and Elizabeth Gould; historical plate, cutout and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Source scan: University of Kansas Libraries. Prepared artwork: CC BY-SA 4.0. FederFunk / chiamaslab, 2026-12-30. AI-assisted background removal with OpenAI image editing. Adaptation under CC BY-SA 4.0.",
+      "changes": "Fugleramme cut out and digitally restored the historical plate. FederFunk made an AI-assisted edit on 2026-12-30. Removed the log, leaves, stems and pale paper border. Fine feather marks and the outline of the gripping foot may differ from the plate. Adaptation shared under CC BY-SA 4.0.",
+      "prior_file_sha256": "8f8e92410b6ebc4f3cd9d696930b0f2e5aaa8241a20c91d27f9ce7eb1911d772",
+      "edit_method": "AI-assisted support removal"
     },
     {
       "id": "fugleramme-cyanocitta-stelleri",
       "scientific_name": "Cyanocitta stelleri",
       "common_name": "Steller’s Jay",
       "title": "Swainson · perched · Fugleramme",
-      "variant": "Swainson · perched",
+      "variant": "Historical illustration · bird only (edited)",
       "creator": "William Swainson; John Richardson",
       "date": "1831",
       "rights": "CC BY-SA 4.0",
@@ -2293,211 +1876,46 @@
       "upstream_url": "https://github.com/arnegiacomo/fugleramme/blob/33b943b41222b980f7bde913f3453028ea401fe7/assets/artwork/classic/birds/cyanocitta-stelleri.webp",
       "attribution_url": "https://github.com/arnegiacomo/fugleramme/blob/33b943b41222b980f7bde913f3453028ea401fe7/assets/artwork/classic/ATTRIBUTION.md",
       "source_sha256": "a4f4167b734b9ef8649169b2540074194b0cfc67052119c1d3510f3659859fd6",
-      "pixel_sha256": "81a76fdea2369871e0770bb8da1f22a06a82a5c5511a0242f6d2759eb50de27f",
-      "sha256": "75cbdc8dbb5e4bccc58d1705c4f2ceab8dc77b32a8ea77a0f1975c105a7a0d80",
-      "width": 765,
-      "height": 1200,
+      "pixel_sha256": "8cf57c29953839774fa61722cafebbf895230d3e9167a7cc679e1c7944604a12",
+      "sha256": "97a44505549c0444b64e1066bafc7c1e73069f0df6292c67fc3b20d083b48183",
+      "width": 1001,
+      "height": 1570,
       "subject_geometry": {
-        "pixel_sha256": "81a76fdea2369871e0770bb8da1f22a06a82a5c5511a0242f6d2759eb50de27f",
+        "sha256": "97a44505549c0444b64e1066bafc7c1e73069f0df6292c67fc3b20d083b48183",
+        "pixel_sha256": "8cf57c29953839774fa61722cafebbf895230d3e9167a7cc679e1c7944604a12",
         "size": [
-          765,
-          1200
+          1001,
+          1570
         ],
-        "polygons": [
-          [
-            [
-              0.01,
-              0.91
-            ],
-            [
-              0.12,
-              0.7
-            ],
-            [
-              0.14,
-              0.62
-            ],
-            [
-              0.12,
-              0.64
-            ],
-            [
-              0.17,
-              0.51
-            ],
-            [
-              0.29,
-              0.36
-            ],
-            [
-              0.52,
-              0.23
-            ],
-            [
-              0.67,
-              0.12
-            ],
-            [
-              0.82,
-              0.02
-            ],
-            [
-              0.95,
-              0
-            ],
-            [
-              0.95,
-              0.22
-            ],
-            [
-              1,
-              0.27
-            ],
-            [
-              0.87,
-              0.29
-            ],
-            [
-              0.87,
-              0.38
-            ],
-            [
-              0.81,
-              0.46
-            ],
-            [
-              0.64,
-              0.55
-            ],
-            [
-              0.46,
-              0.6
-            ],
-            [
-              0.42,
-              0.62
-            ],
-            [
-              0.39,
-              0.64
-            ],
-            [
-              0.38,
-              0.66
-            ],
-            [
-              0.36,
-              0.66
-            ],
-            [
-              0.36,
-              0.64
-            ],
-            [
-              0.39,
-              0.61
-            ],
-            [
-              0.44,
-              0.6
-            ],
-            [
-              0.49,
-              0.6
-            ],
-            [
-              0.65,
-              0.64
-            ],
-            [
-              0.69,
-              0.67
-            ],
-            [
-              0.69,
-              0.69
-            ],
-            [
-              0.64,
-              0.67
-            ],
-            [
-              0.55,
-              0.67
-            ],
-            [
-              0.51,
-              0.68
-            ],
-            [
-              0.5,
-              0.66
-            ],
-            [
-              0.54,
-              0.65
-            ],
-            [
-              0.62,
-              0.65
-            ],
-            [
-              0.48,
-              0.62
-            ],
-            [
-              0.38,
-              0.62
-            ],
-            [
-              0.33,
-              0.68
-            ],
-            [
-              0.3,
-              0.84
-            ],
-            [
-              0.27,
-              0.91
-            ],
-            [
-              0.18,
-              0.97
-            ],
-            [
-              0.09,
-              1
-            ]
-          ]
-        ],
+        "polygons": [],
         "exclude": [],
         "review": {
           "status": "reviewed",
-          "date": "2026-10-14",
-          "notes": "Traced the visible bird against the full prepared image; external leaves and perch excluded. Small toe/perch boundaries and paper halo are approximate. Geometry changes measurement only."
+          "date": "2026-12-30",
+          "scope": "Bird-only alpha after reviewed support removal."
         }
       },
       "review": {
         "status": "reviewed",
-        "date": "2026-10-14",
-        "species_check": "Source plate 54 caption Garrulus stelleri; tall black crest and blue barred wings/tail match the source.",
-        "orientation": "Original upright right-facing pose.",
-        "crop": "Complete crest, bill, wings, tail and toes. Thick pale branch retained; excluded from bird measurement.",
-        "scope": "Individually compared pinned upstream cutout on white with the linked complete historical plate. Identity, orientation, visible anatomy, number of birds, perimeter and retained perch reviewed. This is not a whole-library approval.",
+        "date": "2026-12-30",
+        "species_check": "Steller’s Jay. Tall pointed crest, pale forehead markings, dark head and barred deep blue wing and tail.",
+        "orientation": "Facing down and right, tail pointing down to the left.",
+        "crop": "Removed the pale diagonal limb on both sides of the tail. Completed the curled toes. Bill, plumage and extremities lie inside the transparent canvas.",
+        "scope": "Compared the isolated bird to the installed illustration. AI-assisted reconstruction and fine color, feather and toe detail may differ from the historical print.",
         "reviewed_source_sha256": "a4f4167b734b9ef8649169b2540074194b0cfc67052119c1d3510f3659859fd6",
-        "reviewed_pixel_sha256": "81a76fdea2369871e0770bb8da1f22a06a82a5c5511a0242f6d2759eb50de27f",
-        "reviewed_sha256": "75cbdc8dbb5e4bccc58d1705c4f2ceab8dc77b32a8ea77a0f1975c105a7a0d80"
+        "reviewed_pixel_sha256": "8cf57c29953839774fa61722cafebbf895230d3e9167a7cc679e1c7944604a12",
+        "reviewed_sha256": "97a44505549c0444b64e1066bafc7c1e73069f0df6292c67fc3b20d083b48183"
       },
       "source_collection": "fugleramme-classic-reviewed",
       "source_revision": "33b943b41222b980f7bde913f3453028ea401fe7",
       "file": "birds/fugleramme-cyanocitta-stelleri.png",
       "group": "birds",
-      "description": "Historical bird",
+      "description": "Edited cutout",
       "credit_title": "Swainson · perched · Fugleramme",
-      "attribution": "William Swainson; John Richardson; historical plate, cutout and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Source scan: Smithsonian Libraries via Internet Archive. Prepared artwork: CC BY-SA 4.0.",
-      "changes": "Upstream: historical plate cut and digitally restored for Fugleramme, with paper halo. Federfunk: lossless RGBA WebP-to-PNG conversion only; no new painted, generated or reconstructed anatomy. Composition, resizing and optional display color conversion occur only at render time.",
-      "prior_file_sha256": "101b08637480c1beb795137a207efe015eaa03d96464569fc8192ff1693b6176"
+      "attribution": "William Swainson; John Richardson; historical plate, cutout and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Source scan: Smithsonian Libraries via Internet Archive. Prepared artwork: CC BY-SA 4.0. FederFunk / chiamaslab, 2026-12-30. AI-assisted background removal with OpenAI image editing. Adaptation under CC BY-SA 4.0.",
+      "changes": "Fugleramme cut out and digitally restored the historical plate. FederFunk made an AI-assisted edit on 2026-12-30. Removed the pale diagonal limb on both sides of the tail. Completed the curled toes. Adaptation shared under CC BY-SA 4.0.",
+      "prior_file_sha256": "101b08637480c1beb795137a207efe015eaa03d96464569fc8192ff1693b6176",
+      "edit_method": "AI-assisted support removal"
     },
     {
       "id": "fugleramme-megaceryle-alcyon",
@@ -2626,7 +2044,7 @@
       "scientific_name": "Passer domesticus",
       "common_name": "House Sparrow",
       "title": "von Wright · male · Fugleramme",
-      "variant": "von Wright · male",
+      "variant": "Historical illustration · bird only (edited)",
       "creator": "Magnus von Wright; rawpixel digitization",
       "date": "19th century; exact edition date unverified",
       "rights": "CC BY-SA 4.0",
@@ -2635,211 +2053,46 @@
       "upstream_url": "https://github.com/arnegiacomo/fugleramme/blob/33b943b41222b980f7bde913f3453028ea401fe7/assets/artwork/classic/birds/passer-domesticus.webp",
       "attribution_url": "https://github.com/arnegiacomo/fugleramme/blob/33b943b41222b980f7bde913f3453028ea401fe7/assets/artwork/classic/ATTRIBUTION.md",
       "source_sha256": "d5b9d9b05a9d42e1f78e2b3c341bc52926b507526aa6a5f83d453f47eada70e3",
-      "pixel_sha256": "6ec96921450a6d54837bb77e09633995a246fa8daba9a997bed0cc55064ee950",
-      "sha256": "220adeac9f58111bfba82934b92985f1a97945766451b955eb57045b8531d031",
-      "width": 981,
-      "height": 752,
+      "pixel_sha256": "dd093692c9f0b974374280215cb274dde24abb7cc668bd67a1a67ef9c12074dc",
+      "sha256": "c8639197b7af0cfbfbb18ce3d33ab381293c2d6acc09c62e3ffb4bdfe3967a87",
+      "width": 1540,
+      "height": 1021,
       "subject_geometry": {
-        "pixel_sha256": "6ec96921450a6d54837bb77e09633995a246fa8daba9a997bed0cc55064ee950",
+        "sha256": "c8639197b7af0cfbfbb18ce3d33ab381293c2d6acc09c62e3ffb4bdfe3967a87",
+        "pixel_sha256": "dd093692c9f0b974374280215cb274dde24abb7cc668bd67a1a67ef9c12074dc",
         "size": [
-          981,
-          752
+          1540,
+          1021
         ],
-        "polygons": [
-          [
-            [
-              0,
-              0.1
-            ],
-            [
-              0.13,
-              0
-            ],
-            [
-              0.27,
-              0.04
-            ],
-            [
-              0.33,
-              0.17
-            ],
-            [
-              0.6,
-              0.28
-            ],
-            [
-              0.7,
-              0.27
-            ],
-            [
-              0.91,
-              0.09
-            ],
-            [
-              0.99,
-              0.18
-            ],
-            [
-              1,
-              0.27
-            ],
-            [
-              0.86,
-              0.35
-            ],
-            [
-              0.72,
-              0.42
-            ],
-            [
-              0.67,
-              0.48
-            ],
-            [
-              0.72,
-              0.57
-            ],
-            [
-              0.7,
-              0.6
-            ],
-            [
-              0.51,
-              0.6
-            ],
-            [
-              0.5,
-              0.66
-            ],
-            [
-              0.46,
-              0.72
-            ],
-            [
-              0.42,
-              0.8
-            ],
-            [
-              0.47,
-              0.84
-            ],
-            [
-              0.46,
-              0.88
-            ],
-            [
-              0.43,
-              0.85
-            ],
-            [
-              0.4,
-              0.85
-            ],
-            [
-              0.4,
-              0.88
-            ],
-            [
-              0.38,
-              0.875
-            ],
-            [
-              0.38,
-              0.82
-            ],
-            [
-              0.43,
-              0.74
-            ],
-            [
-              0.49,
-              0.65
-            ],
-            [
-              0.46,
-              0.6
-            ],
-            [
-              0.37,
-              0.6
-            ],
-            [
-              0.33,
-              0.62
-            ],
-            [
-              0.32,
-              0.67
-            ],
-            [
-              0.35,
-              0.69
-            ],
-            [
-              0.36,
-              0.72
-            ],
-            [
-              0.33,
-              0.7
-            ],
-            [
-              0.31,
-              0.68
-            ],
-            [
-              0.31,
-              0.64
-            ],
-            [
-              0.29,
-              0.61
-            ],
-            [
-              0.18,
-              0.52
-            ],
-            [
-              0.11,
-              0.41
-            ],
-            [
-              0.08,
-              0.2
-            ],
-            [
-              0.08,
-              0.16
-            ]
-          ]
-        ],
+        "polygons": [],
         "exclude": [],
         "review": {
           "status": "reviewed",
-          "date": "2026-10-14",
-          "notes": "Traced the visible bird against the full prepared image; external leaves and perch excluded. Small toe/perch boundaries and paper halo are approximate. Geometry changes measurement only."
+          "date": "2026-12-30",
+          "scope": "Bird-only alpha after reviewed support removal."
         }
       },
       "review": {
         "status": "reviewed",
-        "date": "2026-10-14",
-        "species_check": "Upper male in Svenska Fåglar plate caption Passer domesticus; grey crown, black bib and chestnut nape match source.",
-        "orientation": "Original upright left-facing pose.",
-        "crop": "Original feet and short diagonal perch retained. Female below on source plate excluded; pale cutout halo retained.",
-        "scope": "Individually compared pinned upstream cutout on white with the linked complete historical plate. Identity, orientation, visible anatomy, number of birds, perimeter and retained perch reviewed. This is not a whole-library approval.",
+        "date": "2026-12-30",
+        "species_check": "House Sparrow. Gray crown, chestnut head sides, stout bill, dark bib and bright wing bar of the male.",
+        "orientation": "Left profile with the tail raised toward the right and one foot higher than the other.",
+        "crop": "Removed the oblique cut branch and paper between the legs. Reconstructed curled toes. Bill, plumage and extremities lie inside the transparent canvas.",
+        "scope": "Compared the isolated bird to the installed illustration. AI-assisted reconstruction and fine color, feather and toe detail may differ from the historical print.",
         "reviewed_source_sha256": "d5b9d9b05a9d42e1f78e2b3c341bc52926b507526aa6a5f83d453f47eada70e3",
-        "reviewed_pixel_sha256": "6ec96921450a6d54837bb77e09633995a246fa8daba9a997bed0cc55064ee950",
-        "reviewed_sha256": "220adeac9f58111bfba82934b92985f1a97945766451b955eb57045b8531d031"
+        "reviewed_pixel_sha256": "dd093692c9f0b974374280215cb274dde24abb7cc668bd67a1a67ef9c12074dc",
+        "reviewed_sha256": "c8639197b7af0cfbfbb18ce3d33ab381293c2d6acc09c62e3ffb4bdfe3967a87"
       },
       "source_collection": "fugleramme-classic-reviewed",
       "source_revision": "33b943b41222b980f7bde913f3453028ea401fe7",
       "file": "birds/fugleramme-passer-domesticus.png",
       "group": "birds",
-      "description": "Historical bird",
+      "description": "Edited cutout",
       "credit_title": "von Wright · male · Fugleramme",
-      "attribution": "Magnus von Wright; rawpixel digitization; historical plate, cutout and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0.",
-      "changes": "Upstream: historical plate cut and digitally restored for Fugleramme, with paper halo. Federfunk: lossless RGBA WebP-to-PNG conversion only; no new painted, generated or reconstructed anatomy. Composition, resizing and optional display color conversion occur only at render time.",
-      "prior_file_sha256": "b17c847dbc2487d3df9c2799d995b4414837ebd9a1073a00d3d1a25d35cc268c"
+      "attribution": "Magnus von Wright; rawpixel digitization; historical plate, cutout and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0. FederFunk / chiamaslab, 2026-12-30. AI-assisted background removal with OpenAI image editing. Adaptation under CC BY-SA 4.0.",
+      "changes": "Fugleramme cut out and digitally restored the historical plate. FederFunk made an AI-assisted edit on 2026-12-30. Removed the oblique cut branch and paper between the legs. Reconstructed curled toes. Adaptation shared under CC BY-SA 4.0.",
+      "prior_file_sha256": "b17c847dbc2487d3df9c2799d995b4414837ebd9a1073a00d3d1a25d35cc268c",
+      "edit_method": "AI-assisted support removal"
     },
     {
       "id": "fugleramme-astur-cooperii",
@@ -2899,7 +2152,7 @@
       "scientific_name": "Colaptes auratus",
       "common_name": "Northern Flicker",
       "title": "Audubon · upright perched · Fugleramme",
-      "variant": "Audubon · upright perched",
+      "variant": "Historical illustration · bird only (edited)",
       "creator": "John James Audubon; Robert Havell",
       "date": "1829–1838",
       "rights": "CC BY-SA 4.0",
@@ -2908,187 +2161,46 @@
       "upstream_url": "https://github.com/arnegiacomo/fugleramme/blob/33b943b41222b980f7bde913f3453028ea401fe7/assets/artwork/classic/birds/colaptes-auratus.webp",
       "attribution_url": "https://github.com/arnegiacomo/fugleramme/blob/33b943b41222b980f7bde913f3453028ea401fe7/assets/artwork/classic/ATTRIBUTION.md",
       "source_sha256": "58518023fbe37c01276d576bd0dcf932881c32941ead3d5914184a807c5f1d0b",
-      "pixel_sha256": "48ce8a1258bccdb9d040b2cf177588d5f3df9ff12d7b9e0876a36d6ea5de4541",
-      "sha256": "f955769cf6926d514c52e8b15a3820bb84f23a3cb582ab2af3bf333e698e6fdc",
-      "width": 868,
-      "height": 1200,
+      "pixel_sha256": "bd6952e2a01672be86550dd2dde28f0e0afe8dd39b9f77abcf8b564f95e8701a",
+      "sha256": "c2d86ba4cdf7f37be325bde5931a1198069e7eb5967426f0c80b0e343d1a2593",
+      "width": 1067,
+      "height": 1475,
       "subject_geometry": {
-        "pixel_sha256": "48ce8a1258bccdb9d040b2cf177588d5f3df9ff12d7b9e0876a36d6ea5de4541",
+        "sha256": "c2d86ba4cdf7f37be325bde5931a1198069e7eb5967426f0c80b0e343d1a2593",
+        "pixel_sha256": "bd6952e2a01672be86550dd2dde28f0e0afe8dd39b9f77abcf8b564f95e8701a",
         "size": [
-          868,
-          1200
+          1067,
+          1475
         ],
-        "polygons": [
-          [
-            [
-              0.02,
-              0.7
-            ],
-            [
-              0.14,
-              0.55
-            ],
-            [
-              0.31,
-              0.35
-            ],
-            [
-              0.51,
-              0.2
-            ],
-            [
-              0.54,
-              0.11
-            ],
-            [
-              0.64,
-              0.04
-            ],
-            [
-              0.75,
-              0.02
-            ],
-            [
-              1,
-              0
-            ],
-            [
-              0.97,
-              0.04
-            ],
-            [
-              0.81,
-              0.1
-            ],
-            [
-              0.75,
-              0.18
-            ],
-            [
-              0.77,
-              0.35
-            ],
-            [
-              0.71,
-              0.46
-            ],
-            [
-              0.57,
-              0.57
-            ],
-            [
-              0.46,
-              0.61
-            ],
-            [
-              0.46,
-              0.64
-            ],
-            [
-              0.51,
-              0.68
-            ],
-            [
-              0.53,
-              0.72
-            ],
-            [
-              0.51,
-              0.75
-            ],
-            [
-              0.47,
-              0.75
-            ],
-            [
-              0.46,
-              0.73
-            ],
-            [
-              0.43,
-              0.76
-            ],
-            [
-              0.4,
-              0.765
-            ],
-            [
-              0.38,
-              0.75
-            ],
-            [
-              0.37,
-              0.71
-            ],
-            [
-              0.34,
-              0.71
-            ],
-            [
-              0.31,
-              0.77
-            ],
-            [
-              0.27,
-              0.9
-            ],
-            [
-              0.23,
-              0.97
-            ],
-            [
-              0.19,
-              0.94
-            ],
-            [
-              0.15,
-              1
-            ],
-            [
-              0.09,
-              0.94
-            ],
-            [
-              0.09,
-              0.8
-            ],
-            [
-              0.14,
-              0.65
-            ],
-            [
-              0.08,
-              0.68
-            ]
-          ]
-        ],
+        "polygons": [],
         "exclude": [],
         "review": {
           "status": "reviewed",
-          "date": "2026-10-14",
-          "notes": "Traced the visible bird against the full prepared image; external leaves and perch excluded. Small toe/perch boundaries and paper halo are approximate. Geometry changes measurement only."
+          "date": "2026-12-30",
+          "scope": "Bird-only alpha after reviewed support removal."
         }
       },
       "review": {
         "status": "reviewed",
-        "date": "2026-10-14",
-        "species_check": "Lower-right upright bird in Audubon plate 37, Golden-winged Woodpecker: Northern Flicker, yellow-shafted form; not a claim about the local subspecies.",
-        "orientation": "Original head-up, tail-down perched pose.",
-        "crop": "Complete bill, feet and tail; shortened original branch and pale halo retained. No invented feathers or toes.",
-        "scope": "Individually compared pinned upstream cutout on white with the linked complete historical plate. Identity, orientation, visible anatomy, number of birds, perimeter and retained perch reviewed. This is not a whole-library approval.",
+        "date": "2026-12-30",
+        "species_check": "Northern Flicker. Long bill, scarlet nape, black breast crescent, spotted belly and yellow feather edges.",
+        "orientation": "Head and bill pointing up and right, tail down at left.",
+        "crop": "Removed the rough limb and continued the tail pattern behind it. Completed both sets of gripping toes. Bill, plumage and extremities lie inside the transparent canvas.",
+        "scope": "Compared the isolated bird to the installed illustration. AI-assisted reconstruction and fine color, feather and toe detail may differ from the historical print.",
         "reviewed_source_sha256": "58518023fbe37c01276d576bd0dcf932881c32941ead3d5914184a807c5f1d0b",
-        "reviewed_pixel_sha256": "48ce8a1258bccdb9d040b2cf177588d5f3df9ff12d7b9e0876a36d6ea5de4541",
-        "reviewed_sha256": "f955769cf6926d514c52e8b15a3820bb84f23a3cb582ab2af3bf333e698e6fdc"
+        "reviewed_pixel_sha256": "bd6952e2a01672be86550dd2dde28f0e0afe8dd39b9f77abcf8b564f95e8701a",
+        "reviewed_sha256": "c2d86ba4cdf7f37be325bde5931a1198069e7eb5967426f0c80b0e343d1a2593"
       },
       "source_collection": "fugleramme-classic-reviewed",
       "source_revision": "33b943b41222b980f7bde913f3453028ea401fe7",
       "file": "birds/fugleramme-colaptes-auratus.png",
       "group": "birds",
-      "description": "Historical bird",
+      "description": "Edited cutout",
       "credit_title": "Audubon · upright perched · Fugleramme",
-      "attribution": "John James Audubon; Robert Havell; historical plate, cutout and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Courtesy of the John James Audubon Center at Mill Grove, Montgomery County Audubon Collection, and Zebra Publishing. Prepared artwork: CC BY-SA 4.0.",
-      "changes": "Upstream: historical plate cut and digitally restored for Fugleramme, with paper halo. Federfunk: lossless RGBA WebP-to-PNG conversion only; no new painted, generated or reconstructed anatomy. Composition, resizing and optional display color conversion occur only at render time.",
-      "prior_file_sha256": "58ed1970c4bbd5554423544795081e0895d2f09e1358ff0e6d8dc0a236b2756a"
+      "attribution": "John James Audubon; Robert Havell; historical plate, cutout and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Courtesy of the John James Audubon Center at Mill Grove, Montgomery County Audubon Collection, and Zebra Publishing. Prepared artwork: CC BY-SA 4.0. FederFunk / chiamaslab, 2026-12-30. AI-assisted background removal with OpenAI image editing. Adaptation under CC BY-SA 4.0.",
+      "changes": "Fugleramme cut out and digitally restored the historical plate. FederFunk made an AI-assisted edit on 2026-12-30. Removed the rough limb and continued the tail pattern behind it. Completed both sets of gripping toes. Adaptation shared under CC BY-SA 4.0.",
+      "prior_file_sha256": "58ed1970c4bbd5554423544795081e0895d2f09e1358ff0e6d8dc0a236b2756a",
+      "edit_method": "AI-assisted support removal"
     },
     {
       "id": "fugleramme-haemorhous-mexicanus",
@@ -3279,7 +2391,7 @@
       "scientific_name": "Cygnus columbianus",
       "common_name": "Tundra Swan",
       "title": "Gould, Birds of Europe · Fugleramme",
-      "variant": "Gould, Birds of Europe · single bird",
+      "variant": "Historical illustration · bird only (edited)",
       "creator": "John Gould and collaborators",
       "date": "1832–1837",
       "rights": "CC BY-SA 4.0",
@@ -3288,37 +2400,53 @@
       "upstream_url": "https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/birds/cygnus-columbianus.webp",
       "attribution_url": "https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/ATTRIBUTION.md",
       "source_sha256": "b68537b53da5400c05154d2fe50c798a717902da3a2623f3e05304160cc413c5",
-      "pixel_sha256": "729f5b50b982da4fee8bf7fb610ab2c1a074d5f6dda3b9b3ef1ed6d6363281eb",
-      "sha256": "76732178545f8384eb6560cc22d8784c83916736ae7fffe2f2e186631e8c9ded",
-      "width": 1200,
-      "height": 732,
+      "pixel_sha256": "c0808cf110874706e5a9032d06bb43df4825159331cc717707163d7e1e60fa46",
+      "sha256": "8a2908bf30c4eb1435cc26cd6146e4830a352b404ad9dadf76c4ca94f326968d",
+      "width": 1609,
+      "height": 978,
       "review": {
         "status": "reviewed",
-        "date": "2026-10-18",
-        "species_check": "Pinned upstream manifest at 4c41f772a0574e4348f6ff722b1acf97d536fc8b maps assets/artwork/classic/birds/cygnus-columbianus.webp to Cygnus columbianus; the linked historical source and prepared figure were checked for the reported species.",
-        "orientation": "Single resting swan, left-facing; complete bill, neck, body, folded wing, feet and tail retained with a small source ground patch.",
-        "crop": "Single resting swan, left-facing; complete bill, neck, body, folded wing, feet and tail retained with a small source ground patch. Paper-composited transparent pixels were reviewed at full size; exactly one bird is visible and no adjacent bird is retained.",
-        "scope": "Individually inspected at full size and on a paper contact sheet against the pinned upstream species mapping and linked historical source. Identity, orientation, number of birds, visible anatomy, perimeter and retained perch or ground were reviewed. Multi-bird alternatives were excluded. This is not a whole-collection approval.",
+        "date": "2026-12-30",
+        "species_check": "Tundra Swan. Resting white swan with a long curved neck and a yellow patch at the base of its dark bill.",
+        "orientation": "Head turned back to the left, folded wings, tail to left, one black webbed foot below.",
+        "crop": "Removed the ground, stone, reeds, paper and vegetation. Completed the edge of the pale belly where the grass overlapped it. Bill, plumage and extremities lie inside the transparent canvas.",
+        "scope": "Compared the isolated bird to the installed illustration. AI-assisted reconstruction and fine color, feather and toe detail may differ from the historical print.",
         "reviewed_source_sha256": "b68537b53da5400c05154d2fe50c798a717902da3a2623f3e05304160cc413c5",
-        "reviewed_pixel_sha256": "729f5b50b982da4fee8bf7fb610ab2c1a074d5f6dda3b9b3ef1ed6d6363281eb",
-        "reviewed_sha256": "76732178545f8384eb6560cc22d8784c83916736ae7fffe2f2e186631e8c9ded"
+        "reviewed_pixel_sha256": "c0808cf110874706e5a9032d06bb43df4825159331cc717707163d7e1e60fa46",
+        "reviewed_sha256": "8a2908bf30c4eb1435cc26cd6146e4830a352b404ad9dadf76c4ca94f326968d"
       },
       "source_collection": "fugleramme-north-america-reviewed",
       "source_revision": "4c41f772a0574e4348f6ff722b1acf97d536fc8b",
       "file": "birds/fugleramme-na-cygnus-columbianus.png",
       "group": "birds",
-      "description": "Historical bird",
+      "description": "Edited cutout",
       "credit_title": "Gould, Birds of Europe · Fugleramme",
-      "attribution": "John Gould and historical collaborators; public-domain plate scan via Wikimedia Commons; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0.",
-      "changes": "Upstream: historical plate cut and digitally restored for Fugleramme, with a pale paper halo on some figures. FederFunk: lossless RGBA WebP-to-PNG conversion only; no painted, generated or reconstructed anatomy. Composition, resizing and display color conversion occur only at render time.",
-      "prior_file_sha256": "6e1e01e52514ec0bc1cb0d75a2fad6943dfbd190d36342b998dab862943db7ab"
+      "attribution": "John Gould and historical collaborators; public-domain plate scan via Wikimedia Commons; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0. FederFunk / chiamaslab, 2026-12-30. AI-assisted background removal with OpenAI image editing. Adaptation under CC BY-SA 4.0.",
+      "changes": "Fugleramme cut out and digitally restored the historical plate. FederFunk made an AI-assisted edit on 2026-12-30. Removed the ground, stone, reeds, paper and vegetation. Completed the edge of the pale belly where the grass overlapped it. Adaptation shared under CC BY-SA 4.0.",
+      "prior_file_sha256": "6e1e01e52514ec0bc1cb0d75a2fad6943dfbd190d36342b998dab862943db7ab",
+      "subject_geometry": {
+        "sha256": "8a2908bf30c4eb1435cc26cd6146e4830a352b404ad9dadf76c4ca94f326968d",
+        "pixel_sha256": "c0808cf110874706e5a9032d06bb43df4825159331cc717707163d7e1e60fa46",
+        "size": [
+          1609,
+          978
+        ],
+        "polygons": [],
+        "exclude": [],
+        "review": {
+          "status": "reviewed",
+          "date": "2026-12-30",
+          "scope": "Bird-only alpha after reviewed support removal."
+        }
+      },
+      "edit_method": "AI-assisted support removal"
     },
     {
       "id": "fugleramme-na-hirundo-rustica-2",
       "scientific_name": "Hirundo rustica",
       "common_name": "Barn Swallow",
       "title": "von Wright, Svenska Fåglar · Fugleramme",
-      "variant": "von Wright, Svenska Fåglar · single bird",
+      "variant": "Historical illustration · bird only (edited)",
       "creator": "Magnus, Wilhelm and Ferdinand von Wright",
       "date": "1828–1929",
       "rights": "CC BY-SA 4.0",
@@ -3327,30 +2455,46 @@
       "upstream_url": "https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/birds/hirundo-rustica-2.webp",
       "attribution_url": "https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/ATTRIBUTION.md",
       "source_sha256": "ed449ad954f7b8402421a331b3120c65dc91ecf3615c711f9272ac97d4fa2ec4",
-      "pixel_sha256": "42fc0f7ae54cce4ad25cb572c50730d110eff2cfd935b4ab82014d94517f3750",
-      "sha256": "4e9e38fc018696ff1a5b4a8ea6d31e25bd7a65c2705f0b3b5b7a3bea2c8ef9a7",
-      "width": 1111,
-      "height": 791,
+      "pixel_sha256": "35f923b9dc4f34ab739294132418a2aa2e881b7b86b4f4da3651e121853bf49c",
+      "sha256": "c72fd79fbb651e272cf3d2bbbe0c2259a9330c8aca9e31a6d1b9ad53fd7eeb51",
+      "width": 1626,
+      "height": 967,
       "review": {
         "status": "reviewed",
-        "date": "2026-10-18",
-        "species_check": "Pinned upstream manifest at 4c41f772a0574e4348f6ff722b1acf97d536fc8b maps assets/artwork/classic/birds/hirundo-rustica-2.webp to Hirundo rustica; the linked historical source and prepared figure were checked for the reported species.",
-        "orientation": "Single perched swallow, left-facing; bill, folded wings, deeply forked tail and visible feet retained with a short post.",
-        "crop": "Single perched swallow, left-facing; bill, folded wings, deeply forked tail and visible feet retained with a short post. Paper-composited transparent pixels were reviewed at full size; exactly one bird is visible and no adjacent bird is retained.",
-        "scope": "Individually inspected at full size and on a paper contact sheet against the pinned upstream species mapping and linked historical source. Identity, orientation, number of birds, visible anatomy, perimeter and retained perch or ground were reviewed. Multi-bird alternatives were excluded. This is not a whole-collection approval.",
+        "date": "2026-12-30",
+        "species_check": "Barn Swallow. Blue-black crown and back, russet throat, white underside and two long tapered tail streamers.",
+        "orientation": "Facing left, folded wings and both tail streamers extending down and right.",
+        "crop": "Removed the sawn post, paper and scan stripes. Reconstructed fine toe details and retained both long tail tips. Bill, plumage and extremities lie inside the transparent canvas.",
+        "scope": "Compared the isolated bird to the installed illustration. AI-assisted reconstruction and fine color, feather and toe detail may differ from the historical print.",
         "reviewed_source_sha256": "ed449ad954f7b8402421a331b3120c65dc91ecf3615c711f9272ac97d4fa2ec4",
-        "reviewed_pixel_sha256": "42fc0f7ae54cce4ad25cb572c50730d110eff2cfd935b4ab82014d94517f3750",
-        "reviewed_sha256": "4e9e38fc018696ff1a5b4a8ea6d31e25bd7a65c2705f0b3b5b7a3bea2c8ef9a7"
+        "reviewed_pixel_sha256": "35f923b9dc4f34ab739294132418a2aa2e881b7b86b4f4da3651e121853bf49c",
+        "reviewed_sha256": "c72fd79fbb651e272cf3d2bbbe0c2259a9330c8aca9e31a6d1b9ad53fd7eeb51"
       },
       "source_collection": "fugleramme-north-america-reviewed",
       "source_revision": "4c41f772a0574e4348f6ff722b1acf97d536fc8b",
       "file": "birds/fugleramme-na-hirundo-rustica-2.png",
       "group": "birds",
-      "description": "Historical bird",
+      "description": "Edited cutout",
       "credit_title": "von Wright, Svenska Fåglar · Fugleramme",
-      "attribution": "Magnus, Wilhelm and Ferdinand von Wright; rawpixel digitization; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0.",
-      "changes": "Upstream: historical plate cut and digitally restored for Fugleramme, with a pale paper halo on some figures. FederFunk: lossless RGBA WebP-to-PNG conversion only; no painted, generated or reconstructed anatomy. Composition, resizing and display color conversion occur only at render time.",
-      "prior_file_sha256": "15897b41ae883bdf199b72a480fe5cf5d8825414395180a91d74ed9e990f2a0c"
+      "attribution": "Magnus, Wilhelm and Ferdinand von Wright; rawpixel digitization; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0. FederFunk / chiamaslab, 2026-12-30. AI-assisted background removal with OpenAI image editing. Adaptation under CC BY-SA 4.0.",
+      "changes": "Fugleramme cut out and digitally restored the historical plate. FederFunk made an AI-assisted edit on 2026-12-30. Removed the sawn post, paper and scan stripes. Reconstructed fine toe details and retained both long tail tips. Adaptation shared under CC BY-SA 4.0.",
+      "prior_file_sha256": "15897b41ae883bdf199b72a480fe5cf5d8825414395180a91d74ed9e990f2a0c",
+      "subject_geometry": {
+        "sha256": "c72fd79fbb651e272cf3d2bbbe0c2259a9330c8aca9e31a6d1b9ad53fd7eeb51",
+        "pixel_sha256": "35f923b9dc4f34ab739294132418a2aa2e881b7b86b4f4da3651e121853bf49c",
+        "size": [
+          1626,
+          967
+        ],
+        "polygons": [],
+        "exclude": [],
+        "review": {
+          "status": "reviewed",
+          "date": "2026-12-30",
+          "scope": "Bird-only alpha after reviewed support removal."
+        }
+      },
+      "edit_method": "AI-assisted support removal"
     },
     {
       "id": "fugleramme-na-phasianus-colchicus",
@@ -3412,7 +2556,7 @@
       "scientific_name": "Meleagris gallopavo",
       "common_name": "Wild Turkey",
       "title": "Audubon, Birds of America · Fugleramme",
-      "variant": "Audubon, Birds of America · single bird",
+      "variant": "Historical illustration · bird only (edited)",
       "creator": "John James Audubon; Robert Havell",
       "date": "1829–1838",
       "rights": "CC BY-SA 4.0",
@@ -3421,30 +2565,46 @@
       "upstream_url": "https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/birds/meleagris-gallopavo.webp",
       "attribution_url": "https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/ATTRIBUTION.md",
       "source_sha256": "fa8a98ccb472042694fff95ef0780c72dda512303d69c379e6813c129f62611c",
-      "pixel_sha256": "647f670b7737c8dd9eda5ba77cbe5bcd04cad5cf02eeafb78d9794a567ff2175",
-      "sha256": "edd4935cd5c4ed3d2ab07d1b4eab71156317b655de0db617ff185c8873ebac2c",
-      "width": 973,
-      "height": 1200,
+      "pixel_sha256": "c8f695fde77b782b9ffe6b5599feab7f25384c14efd7dfeafdbb70035739767f",
+      "sha256": "947f37a15b11e96f704dc65122ed417308ee0ac13003d04e6eb68adeb4c35743",
+      "width": 1129,
+      "height": 1393,
       "review": {
         "status": "reviewed",
-        "date": "2026-10-18",
-        "species_check": "Pinned upstream manifest at 4c41f772a0574e4348f6ff722b1acf97d536fc8b maps assets/artwork/classic/birds/meleagris-gallopavo.webp to Meleagris gallopavo; the linked historical source and prepared figure were checked for the reported species.",
-        "orientation": "Single upright turkey in right-facing profile; complete head, body, wing, tail and both legs retained with original low vegetation.",
-        "crop": "Single upright turkey in right-facing profile; complete head, body, wing, tail and both legs retained with original low vegetation. Paper-composited transparent pixels were reviewed at full size; exactly one bird is visible and no adjacent bird is retained.",
-        "scope": "Individually inspected at full size and on a paper contact sheet against the pinned upstream species mapping and linked historical source. Identity, orientation, number of birds, visible anatomy, perimeter and retained perch or ground were reviewed. Multi-bird alternatives were excluded. This is not a whole-collection approval.",
+        "date": "2026-12-30",
+        "species_check": "Wild Turkey from the Audubon plate. The wattled head, breast beard, barred wing, bronze plumage, broad tail and two scaled legs distinguish the same bird.",
+        "orientation": "Upright body at right, head turned left toward the back, tail toward the lower left, two legs in a walking position.",
+        "crop": "Foliage, ground and cream paper removed. Full bill, head, beard, folded wing, tail, two feet and claw tips fit within the transparent canvas. Parts of the toes previously behind leaves were inferred.",
+        "scope": "Compared the transparent edit with the historical illustration used in the released library. AI-assisted interpretation of details is disclosed.",
         "reviewed_source_sha256": "fa8a98ccb472042694fff95ef0780c72dda512303d69c379e6813c129f62611c",
-        "reviewed_pixel_sha256": "647f670b7737c8dd9eda5ba77cbe5bcd04cad5cf02eeafb78d9794a567ff2175",
-        "reviewed_sha256": "edd4935cd5c4ed3d2ab07d1b4eab71156317b655de0db617ff185c8873ebac2c"
+        "reviewed_pixel_sha256": "c8f695fde77b782b9ffe6b5599feab7f25384c14efd7dfeafdbb70035739767f",
+        "reviewed_sha256": "947f37a15b11e96f704dc65122ed417308ee0ac13003d04e6eb68adeb4c35743"
       },
       "source_collection": "fugleramme-north-america-reviewed",
       "source_revision": "4c41f772a0574e4348f6ff722b1acf97d536fc8b",
       "file": "birds/fugleramme-na-meleagris-gallopavo.png",
       "group": "birds",
-      "description": "Historical bird",
+      "description": "Edited cutout",
       "credit_title": "Audubon, Birds of America · Fugleramme",
-      "attribution": "John James Audubon; Robert Havell; courtesy of the John James Audubon Center at Mill Grove, Montgomery County Audubon Collection, and Zebra Publishing; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0.",
-      "changes": "Upstream: historical plate cut and digitally restored for Fugleramme, with a pale paper halo on some figures. FederFunk: lossless RGBA WebP-to-PNG conversion only; no painted, generated or reconstructed anatomy. Composition, resizing and display color conversion occur only at render time.",
-      "prior_file_sha256": "22558db6e6c001e9a9440cf2425c7186f663ef733b91e57cf373bf18bfad0082"
+      "attribution": "John James Audubon; Robert Havell; courtesy of the John James Audubon Center at Mill Grove, Montgomery County Audubon Collection, and Zebra Publishing; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0. FederFunk / chiamaslab, 2026-12-30. AI-assisted background removal with OpenAI image editing. Adaptation under CC BY-SA 4.0.",
+      "changes": "Fugleramme cut out and digitally restored the historical plate. FederFunk made an AI-assisted edit on 2026-12-30. Removed foliage, ground and pale paper, including leaves crossing a foot. Occluded toe details were reconstructed. Fine plumage and leg markings may differ from the plate. Adaptation shared under CC BY-SA 4.0.",
+      "prior_file_sha256": "22558db6e6c001e9a9440cf2425c7186f663ef733b91e57cf373bf18bfad0082",
+      "subject_geometry": {
+        "sha256": "947f37a15b11e96f704dc65122ed417308ee0ac13003d04e6eb68adeb4c35743",
+        "pixel_sha256": "c8f695fde77b782b9ffe6b5599feab7f25384c14efd7dfeafdbb70035739767f",
+        "size": [
+          1129,
+          1393
+        ],
+        "polygons": [],
+        "exclude": [],
+        "review": {
+          "status": "reviewed",
+          "date": "2026-12-30",
+          "scope": "Bird-only alpha after reviewed support removal."
+        }
+      },
+      "edit_method": "AI-assisted support removal"
     },
     {
       "id": "fugleramme-na-certhia-americana",
@@ -3506,7 +2666,7 @@
       "scientific_name": "Ixoreus naevius",
       "common_name": "Varied Thrush",
       "title": "Audubon, Birds of America · Fugleramme",
-      "variant": "Audubon, Birds of America · single bird",
+      "variant": "Historical illustration · bird only (edited)",
       "creator": "John James Audubon; Robert Havell",
       "date": "1829–1838",
       "rights": "CC BY-SA 4.0",
@@ -3515,37 +2675,53 @@
       "upstream_url": "https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/birds/ixoreus-naevius.webp",
       "attribution_url": "https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/ATTRIBUTION.md",
       "source_sha256": "fe65393ddf18d1d7a4f2f8dd33a5e7d3711319c7ca4bef34ef300193b67a0213",
-      "pixel_sha256": "af9334c1829c73a3cbdbdd907db7084f0962c987751a148a211cb6c76a089f12",
-      "sha256": "76ce6a83fa1bcbe3359ca6e919654f9506cf65bd542a6f1433e07cd9cc28ce80",
-      "width": 1200,
-      "height": 989,
+      "pixel_sha256": "3d32744990cf8394e71f4c7d06af860233fbeab89f1d4051d160b0fc91173fe0",
+      "sha256": "dd0b5c77fdb6d6d627cd77c2c05256a208bcc2c77db57cc5c0cf018da98cfa25",
+      "width": 1381,
+      "height": 1139,
       "review": {
         "status": "reviewed",
-        "date": "2026-10-18",
-        "species_check": "Pinned upstream manifest at 4c41f772a0574e4348f6ff722b1acf97d536fc8b maps assets/artwork/classic/birds/ixoreus-naevius.webp to Ixoreus naevius; the linked historical source and prepared figure were checked for the reported species.",
-        "orientation": "Single Varied Thrush in the original diagonal feeding pose; bill, wings, tail and visible feet retained with a short branch.",
-        "crop": "Single Varied Thrush in the original diagonal feeding pose; bill, wings, tail and visible feet retained with a short branch. Paper-composited transparent pixels were reviewed at full size; exactly one bird is visible and no adjacent bird is retained.",
-        "scope": "Individually inspected at full size and on a paper contact sheet against the pinned upstream species mapping and linked historical source. Identity, orientation, number of birds, visible anatomy, perimeter and retained perch or ground were reviewed. Multi-bird alternatives were excluded. This is not a whole-collection approval.",
+        "date": "2026-12-30",
+        "species_check": "Varied Thrush. Orange eyebrow and underside, dark mask and breast band, gray wings and pale legs.",
+        "orientation": "Diagonal pose with the bill pointing right and the wings and tail raised toward upper left.",
+        "crop": "Removed both green stems and paper. Completed the pale hooked toes in the original staggered pose. Bill, plumage and extremities lie inside the transparent canvas.",
+        "scope": "Compared the isolated bird to the installed illustration. AI-assisted reconstruction and fine color, feather and toe detail may differ from the historical print.",
         "reviewed_source_sha256": "fe65393ddf18d1d7a4f2f8dd33a5e7d3711319c7ca4bef34ef300193b67a0213",
-        "reviewed_pixel_sha256": "af9334c1829c73a3cbdbdd907db7084f0962c987751a148a211cb6c76a089f12",
-        "reviewed_sha256": "76ce6a83fa1bcbe3359ca6e919654f9506cf65bd542a6f1433e07cd9cc28ce80"
+        "reviewed_pixel_sha256": "3d32744990cf8394e71f4c7d06af860233fbeab89f1d4051d160b0fc91173fe0",
+        "reviewed_sha256": "dd0b5c77fdb6d6d627cd77c2c05256a208bcc2c77db57cc5c0cf018da98cfa25"
       },
       "source_collection": "fugleramme-north-america-reviewed",
       "source_revision": "4c41f772a0574e4348f6ff722b1acf97d536fc8b",
       "file": "birds/fugleramme-na-ixoreus-naevius.png",
       "group": "birds",
-      "description": "Historical bird",
+      "description": "Edited cutout",
       "credit_title": "Audubon, Birds of America · Fugleramme",
-      "attribution": "John James Audubon; Robert Havell; courtesy of the John James Audubon Center at Mill Grove, Montgomery County Audubon Collection, and Zebra Publishing; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0.",
-      "changes": "Upstream: historical plate cut and digitally restored for Fugleramme, with a pale paper halo on some figures. FederFunk: lossless RGBA WebP-to-PNG conversion only; no painted, generated or reconstructed anatomy. Composition, resizing and display color conversion occur only at render time.",
-      "prior_file_sha256": "25a59c6f0538c6ecea76db79bbda8d5fceae0686ace25f1cdbb234ac2cf56d8f"
+      "attribution": "John James Audubon; Robert Havell; courtesy of the John James Audubon Center at Mill Grove, Montgomery County Audubon Collection, and Zebra Publishing; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0. FederFunk / chiamaslab, 2026-12-30. AI-assisted background removal with OpenAI image editing. Adaptation under CC BY-SA 4.0.",
+      "changes": "Fugleramme cut out and digitally restored the historical plate. FederFunk made an AI-assisted edit on 2026-12-30. Removed both green stems and paper. Completed the pale hooked toes in the original staggered pose. Adaptation shared under CC BY-SA 4.0.",
+      "prior_file_sha256": "25a59c6f0538c6ecea76db79bbda8d5fceae0686ace25f1cdbb234ac2cf56d8f",
+      "subject_geometry": {
+        "sha256": "dd0b5c77fdb6d6d627cd77c2c05256a208bcc2c77db57cc5c0cf018da98cfa25",
+        "pixel_sha256": "3d32744990cf8394e71f4c7d06af860233fbeab89f1d4051d160b0fc91173fe0",
+        "size": [
+          1381,
+          1139
+        ],
+        "polygons": [],
+        "exclude": [],
+        "review": {
+          "status": "reviewed",
+          "date": "2026-12-30",
+          "scope": "Bird-only alpha after reviewed support removal."
+        }
+      },
+      "edit_method": "AI-assisted support removal"
     },
     {
       "id": "fugleramme-na-buteo-jamaicensis",
       "scientific_name": "Buteo jamaicensis",
       "common_name": "Red-tailed Hawk",
       "title": "Louis Agassiz Fuertes · Fugleramme",
-      "variant": "Louis Agassiz Fuertes · single bird",
+      "variant": "Historical illustration · bird only (edited)",
       "creator": "Louis Agassiz Fuertes",
       "date": "1910–1923",
       "rights": "CC BY-SA 4.0",
@@ -3554,37 +2730,53 @@
       "upstream_url": "https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/birds/buteo-jamaicensis.webp",
       "attribution_url": "https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/ATTRIBUTION.md",
       "source_sha256": "0760c725dc0d2c67840a0ad2106e77c21ff0614639ed2b4a4b86bee822c1e29f",
-      "pixel_sha256": "52db86b3cfc002d999927f765b1f2a2503d4094f2d682bea1abdce0ef5ccb162",
-      "sha256": "54e92c9dd5e64f58317ca0baaaec097b9f492af90f1080c73ee4667b10452f67",
-      "width": 476,
-      "height": 1035,
+      "pixel_sha256": "2c02773d28a22cbe97c7d08b571853c5b6829cbe0edd6f23b61f172692294a5b",
+      "sha256": "1dd3a08ae6226b0ceac8f5f6ed31c795418f0bc7b99769d4eece08af9132682e",
+      "width": 851,
+      "height": 1847,
       "review": {
         "status": "reviewed",
-        "date": "2026-10-18",
-        "species_check": "Pinned upstream manifest at 4c41f772a0574e4348f6ff722b1acf97d536fc8b maps assets/artwork/classic/birds/buteo-jamaicensis.webp to Buteo jamaicensis; the linked historical source and prepared figure were checked for the reported species.",
-        "orientation": "Single upright hawk in left-facing profile; complete head, folded wings, barred tail and both feet retained on the source post.",
-        "crop": "Single upright hawk in left-facing profile; complete head, folded wings, barred tail and both feet retained on the source post. Paper-composited transparent pixels were reviewed at full size; exactly one bird is visible and no adjacent bird is retained.",
-        "scope": "Individually inspected at full size and on a paper contact sheet against the pinned upstream species mapping and linked historical source. Identity, orientation, number of birds, visible anatomy, perimeter and retained perch or ground were reviewed. Multi-bird alternatives were excluded. This is not a whole-collection approval.",
+        "date": "2026-12-30",
+        "species_check": "Red-tailed Hawk. Hooked bill, yellow eye, mottled brown back, streaked belly band and long barred tail.",
+        "orientation": "Left profile, upright with folded wings and a single visible yellow gripping foot.",
+        "crop": "Removed the tall post and striped paper remnants. Reconstructed the visible talons around the former post. Bill, plumage and extremities lie inside the transparent canvas.",
+        "scope": "Compared the isolated bird to the installed illustration. AI-assisted reconstruction and fine color, feather and toe detail may differ from the historical print.",
         "reviewed_source_sha256": "0760c725dc0d2c67840a0ad2106e77c21ff0614639ed2b4a4b86bee822c1e29f",
-        "reviewed_pixel_sha256": "52db86b3cfc002d999927f765b1f2a2503d4094f2d682bea1abdce0ef5ccb162",
-        "reviewed_sha256": "54e92c9dd5e64f58317ca0baaaec097b9f492af90f1080c73ee4667b10452f67"
+        "reviewed_pixel_sha256": "2c02773d28a22cbe97c7d08b571853c5b6829cbe0edd6f23b61f172692294a5b",
+        "reviewed_sha256": "1dd3a08ae6226b0ceac8f5f6ed31c795418f0bc7b99769d4eece08af9132682e"
       },
       "source_collection": "fugleramme-north-america-reviewed",
       "source_revision": "4c41f772a0574e4348f6ff722b1acf97d536fc8b",
       "file": "birds/fugleramme-na-buteo-jamaicensis.png",
       "group": "birds",
-      "description": "Historical bird",
+      "description": "Edited cutout",
       "credit_title": "Louis Agassiz Fuertes · Fugleramme",
-      "attribution": "Louis Agassiz Fuertes; historical source scan via Wikimedia Commons, Biodiversity Heritage Library or Internet Archive; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0.",
-      "changes": "Upstream: historical plate cut and digitally restored for Fugleramme, with a pale paper halo on some figures. FederFunk: lossless RGBA WebP-to-PNG conversion only; no painted, generated or reconstructed anatomy. Composition, resizing and display color conversion occur only at render time.",
-      "prior_file_sha256": "a921802c254f4b63b1c0eac20935685f5113ded24842d82ecd2f29ae832ec165"
+      "attribution": "Louis Agassiz Fuertes; historical source scan via Wikimedia Commons, Biodiversity Heritage Library or Internet Archive; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0. FederFunk / chiamaslab, 2026-12-30. AI-assisted background removal with OpenAI image editing. Adaptation under CC BY-SA 4.0.",
+      "changes": "Fugleramme cut out and digitally restored the historical plate. FederFunk made an AI-assisted edit on 2026-12-30. Removed the tall post and striped paper remnants. Reconstructed the visible talons around the former post. Adaptation shared under CC BY-SA 4.0.",
+      "prior_file_sha256": "a921802c254f4b63b1c0eac20935685f5113ded24842d82ecd2f29ae832ec165",
+      "subject_geometry": {
+        "sha256": "1dd3a08ae6226b0ceac8f5f6ed31c795418f0bc7b99769d4eece08af9132682e",
+        "pixel_sha256": "2c02773d28a22cbe97c7d08b571853c5b6829cbe0edd6f23b61f172692294a5b",
+        "size": [
+          851,
+          1847
+        ],
+        "polygons": [],
+        "exclude": [],
+        "review": {
+          "status": "reviewed",
+          "date": "2026-12-30",
+          "scope": "Bird-only alpha after reviewed support removal."
+        }
+      },
+      "edit_method": "AI-assisted support removal"
     },
     {
       "id": "fugleramme-na-nycticorax-nycticorax",
       "scientific_name": "Nycticorax nycticorax",
       "common_name": "Black-crowned Night Heron",
       "title": "Gould, Birds of Europe · Fugleramme",
-      "variant": "Gould, Birds of Europe · single bird",
+      "variant": "Historical illustration · bird only (edited)",
       "creator": "John Gould and collaborators",
       "date": "1832–1837",
       "rights": "CC BY-SA 4.0",
@@ -3593,30 +2785,46 @@
       "upstream_url": "https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/birds/nycticorax-nycticorax.webp",
       "attribution_url": "https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/ATTRIBUTION.md",
       "source_sha256": "d08346318012c4f80fa6e9e43f3b10e4966df95195d66a8e8e504bab40e80280",
-      "pixel_sha256": "b2bff88e2f0db4f770fbab9d6cd4007012725e7e31adba1878e0e33bbf12dae5",
-      "sha256": "e854ca5918fa1025abf33b3decf82192908a20354749e910dbdbc917938993e3",
-      "width": 1200,
-      "height": 791,
+      "pixel_sha256": "a8cd7a31e8d33c6cc4eab0bc3f55ddce9d7f13d7d0d359b254e591db8f620335",
+      "sha256": "499fadfdf0b8bd4e1edd55b14cc3e86c95f895efd11ea47303f4f4f29a632517",
+      "width": 1426,
+      "height": 1103,
       "review": {
         "status": "reviewed",
-        "date": "2026-10-18",
-        "species_check": "Pinned upstream manifest at 4c41f772a0574e4348f6ff722b1acf97d536fc8b maps assets/artwork/classic/birds/nycticorax-nycticorax.webp to Nycticorax nycticorax; the linked historical source and prepared figure were checked for the reported species.",
-        "orientation": "Single night heron standing left-facing; bill, folded wings, legs and feet retained with a small source marsh patch.",
-        "crop": "Single night heron standing left-facing; bill, folded wings, legs and feet retained with a small source marsh patch. Paper-composited transparent pixels were reviewed at full size; exactly one bird is visible and no adjacent bird is retained.",
-        "scope": "Individually inspected at full size and on a paper contact sheet against the pinned upstream species mapping and linked historical source. Identity, orientation, number of birds, visible anatomy, perimeter and retained perch or ground were reviewed. Multi-bird alternatives were excluded. This is not a whole-collection approval.",
+        "date": "2026-12-30",
+        "species_check": "Black-crowned Night Heron. Foreground adult with a black crown and back, long head plumes, gray folded wing, light breast and long yellow-green toes.",
+        "orientation": "Adult facing right with the near leg extended and the head plumes trailing to the left.",
+        "crop": "Removed the entire brown juvenile behind the adult, rocks, marsh plants, soil and cream border. Retained the adult alone, including its plumes and outstretched toes. Bill, plumage and extremities lie inside the transparent canvas.",
+        "scope": "Compared the isolated bird to the installed illustration. AI-assisted reconstruction and fine color, feather and toe detail may differ from the historical print.",
         "reviewed_source_sha256": "d08346318012c4f80fa6e9e43f3b10e4966df95195d66a8e8e504bab40e80280",
-        "reviewed_pixel_sha256": "b2bff88e2f0db4f770fbab9d6cd4007012725e7e31adba1878e0e33bbf12dae5",
-        "reviewed_sha256": "e854ca5918fa1025abf33b3decf82192908a20354749e910dbdbc917938993e3"
+        "reviewed_pixel_sha256": "a8cd7a31e8d33c6cc4eab0bc3f55ddce9d7f13d7d0d359b254e591db8f620335",
+        "reviewed_sha256": "499fadfdf0b8bd4e1edd55b14cc3e86c95f895efd11ea47303f4f4f29a632517"
       },
       "source_collection": "fugleramme-north-america-reviewed",
       "source_revision": "4c41f772a0574e4348f6ff722b1acf97d536fc8b",
       "file": "birds/fugleramme-na-nycticorax-nycticorax.png",
       "group": "birds",
-      "description": "Historical bird",
+      "description": "Edited cutout",
       "credit_title": "Gould, Birds of Europe · Fugleramme",
-      "attribution": "John Gould and historical collaborators; public-domain plate scan via Wikimedia Commons; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0.",
-      "changes": "Upstream: historical plate cut and digitally restored for Fugleramme, with a pale paper halo on some figures. FederFunk: lossless RGBA WebP-to-PNG conversion only; no painted, generated or reconstructed anatomy. Composition, resizing and display color conversion occur only at render time.",
-      "prior_file_sha256": "2553f9d2a46b8d8a0c2e19a5864042efe35c499761f86ca5c1e41cfcbdea4bfc"
+      "attribution": "John Gould and historical collaborators; public-domain plate scan via Wikimedia Commons; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0. FederFunk / chiamaslab, 2026-12-30. AI-assisted background removal with OpenAI image editing. Adaptation under CC BY-SA 4.0.",
+      "changes": "Fugleramme cut out and digitally restored the historical plate. FederFunk made an AI-assisted edit on 2026-12-30. Removed the entire brown juvenile behind the adult, rocks, marsh plants, soil and cream border. Retained the adult alone, including its plumes and outstretched toes. Adaptation shared under CC BY-SA 4.0.",
+      "prior_file_sha256": "2553f9d2a46b8d8a0c2e19a5864042efe35c499761f86ca5c1e41cfcbdea4bfc",
+      "subject_geometry": {
+        "sha256": "499fadfdf0b8bd4e1edd55b14cc3e86c95f895efd11ea47303f4f4f29a632517",
+        "pixel_sha256": "a8cd7a31e8d33c6cc4eab0bc3f55ddce9d7f13d7d0d359b254e591db8f620335",
+        "size": [
+          1426,
+          1103
+        ],
+        "polygons": [],
+        "exclude": [],
+        "review": {
+          "status": "reviewed",
+          "date": "2026-12-30",
+          "scope": "Bird-only alpha after reviewed support removal."
+        }
+      },
+      "edit_method": "AI-assisted support removal"
     },
     {
       "id": "fugleramme-na-junco-hyemalis",
@@ -3701,7 +2909,7 @@
       "scientific_name": "Selasphorus platycercus",
       "common_name": "Broad-tailed Hummingbird",
       "title": "William John Swainson · Fugleramme",
-      "variant": "William John Swainson · single bird",
+      "variant": "Historical illustration · bird only (edited)",
       "creator": "William John Swainson",
       "date": "1841",
       "rights": "CC BY-SA 4.0",
@@ -3710,30 +2918,46 @@
       "upstream_url": "https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/birds/selasphorus-platycercus.webp",
       "attribution_url": "https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/ATTRIBUTION.md",
       "source_sha256": "136408672c25fbb9bc502156c0dd9f5bd8dae9b9f6c904ef1ad822d3acfc26cc",
-      "pixel_sha256": "cd59f0120b65ff0cf06bb7b67a2e2487578337a6d606810413f922679d7fd552",
-      "sha256": "8349a74bcf54a4b3d5f70ab35d1cc51aa1a10bbca3e866ed4d9a7491eb05c047",
-      "width": 1174,
-      "height": 1200,
+      "pixel_sha256": "b8d0938536c779a20c3bef72048d948ef615f72b86a6bcd9161526b2bb2b1c28",
+      "sha256": "63898f3f6a6f6fe05e1ff1db4a5a6a0fab4257f243a643940536fe1e7868511f",
+      "width": 1428,
+      "height": 1102,
       "review": {
         "status": "reviewed",
-        "date": "2026-10-18",
-        "species_check": "Pinned upstream manifest at 4c41f772a0574e4348f6ff722b1acf97d536fc8b maps assets/artwork/classic/birds/selasphorus-platycercus.webp to Selasphorus platycercus; the linked historical source and prepared figure were checked for the reported species.",
-        "orientation": "Single upright male hummingbird in left-facing profile; bill, folded wings, tail and feet retained with a short leafy perch.",
-        "crop": "Single upright male hummingbird in left-facing profile; bill, folded wings, tail and feet retained with a short leafy perch. Paper-composited transparent pixels were reviewed at full size; exactly one bird is visible and no adjacent bird is retained.",
-        "scope": "Individually inspected at full size and on a paper contact sheet against the pinned upstream species mapping and linked historical source. Identity, orientation, number of birds, visible anatomy, perimeter and retained perch or ground were reviewed. Multi-bird alternatives were excluded. This is not a whole-collection approval.",
+        "date": "2026-12-30",
+        "species_check": "Broad-tailed Hummingbird. Green back, bright red gorget, white throat, long thin bill, pointed wings and spread tail.",
+        "orientation": "Flight pose angled up toward the right, with the two wings swept down and the feet hidden.",
+        "crop": "Removed the entire leafy stem, including its sections crossing behind both wings, and cleared the paper around the tail feathers. Bill, plumage and extremities lie inside the transparent canvas.",
+        "scope": "Compared the isolated bird to the installed illustration. AI-assisted reconstruction and fine color, feather and toe detail may differ from the historical print.",
         "reviewed_source_sha256": "136408672c25fbb9bc502156c0dd9f5bd8dae9b9f6c904ef1ad822d3acfc26cc",
-        "reviewed_pixel_sha256": "cd59f0120b65ff0cf06bb7b67a2e2487578337a6d606810413f922679d7fd552",
-        "reviewed_sha256": "8349a74bcf54a4b3d5f70ab35d1cc51aa1a10bbca3e866ed4d9a7491eb05c047"
+        "reviewed_pixel_sha256": "b8d0938536c779a20c3bef72048d948ef615f72b86a6bcd9161526b2bb2b1c28",
+        "reviewed_sha256": "63898f3f6a6f6fe05e1ff1db4a5a6a0fab4257f243a643940536fe1e7868511f"
       },
       "source_collection": "fugleramme-north-america-reviewed",
       "source_revision": "4c41f772a0574e4348f6ff722b1acf97d536fc8b",
       "file": "birds/fugleramme-na-selasphorus-platycercus.png",
       "group": "birds",
-      "description": "Historical bird",
+      "description": "Edited cutout",
       "credit_title": "William John Swainson · Fugleramme",
-      "attribution": "William John Swainson; public-domain source scan via Wikimedia Commons; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0.",
-      "changes": "Upstream: historical plate cut and digitally restored for Fugleramme, with a pale paper halo on some figures. FederFunk: lossless RGBA WebP-to-PNG conversion only; no painted, generated or reconstructed anatomy. Composition, resizing and display color conversion occur only at render time.",
-      "prior_file_sha256": "c33511be9612c411a28401e386ec5ef44aff07f8f3ae7add3b6428cbffef554e"
+      "attribution": "William John Swainson; public-domain source scan via Wikimedia Commons; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0. FederFunk / chiamaslab, 2026-12-30. AI-assisted background removal with OpenAI image editing. Adaptation under CC BY-SA 4.0.",
+      "changes": "Fugleramme cut out and digitally restored the historical plate. FederFunk made an AI-assisted edit on 2026-12-30. Removed the entire leafy stem, including its sections crossing behind both wings, and cleared the paper around the tail feathers. Adaptation shared under CC BY-SA 4.0.",
+      "prior_file_sha256": "c33511be9612c411a28401e386ec5ef44aff07f8f3ae7add3b6428cbffef554e",
+      "subject_geometry": {
+        "sha256": "63898f3f6a6f6fe05e1ff1db4a5a6a0fab4257f243a643940536fe1e7868511f",
+        "pixel_sha256": "b8d0938536c779a20c3bef72048d948ef615f72b86a6bcd9161526b2bb2b1c28",
+        "size": [
+          1428,
+          1102
+        ],
+        "polygons": [],
+        "exclude": [],
+        "review": {
+          "status": "reviewed",
+          "date": "2026-12-30",
+          "scope": "Bird-only alpha after reviewed support removal."
+        }
+      },
+      "edit_method": "AI-assisted support removal"
     },
     {
       "id": "fugleramme-na-setophaga-coronata",
@@ -3779,7 +3003,7 @@
       "scientific_name": "Dryocopus pileatus",
       "common_name": "Pileated Woodpecker",
       "title": "Louis Agassiz Fuertes · Fugleramme",
-      "variant": "Louis Agassiz Fuertes · single bird",
+      "variant": "Historical illustration · bird only (edited)",
       "creator": "Louis Agassiz Fuertes",
       "date": "1910–1923",
       "rights": "CC BY-SA 4.0",
@@ -3788,37 +3012,53 @@
       "upstream_url": "https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/birds/dryocopus-pileatus.webp",
       "attribution_url": "https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/ATTRIBUTION.md",
       "source_sha256": "377c3f53d16fe9d0b4c9a6921a8dd6e8d505790cf023fb5520ef581edace98ec",
-      "pixel_sha256": "c932aaaa6d3cb121356ca22710e57f221918b5730bbac497259122dfba526687",
-      "sha256": "58dc1674189fa0d34ed823bab32949b0b9bb24541a7f8110c7cf0c70ceb26522",
-      "width": 701,
-      "height": 1200,
+      "pixel_sha256": "d739a88b3c4b37e335a2038dff6d1e6b0d3adb7efa98efd770d43e4f1ea385fe",
+      "sha256": "87f93ed05cc90df4a694345b3a4670e03a62402af24e3bf4c8779881dc12fa6f",
+      "width": 1076,
+      "height": 1462,
       "review": {
         "status": "reviewed",
-        "date": "2026-10-18",
-        "species_check": "Pinned upstream manifest at 4c41f772a0574e4348f6ff722b1acf97d536fc8b maps assets/artwork/classic/birds/dryocopus-pileatus.webp to Dryocopus pileatus; the linked historical source and prepared figure were checked for the reported species.",
-        "orientation": "Single woodpecker climbing head-up; bill, red crest, wings, tail and gripping feet retained with a narrow trunk section.",
-        "crop": "Single woodpecker climbing head-up; bill, red crest, wings, tail and gripping feet retained with a narrow trunk section. Paper-composited transparent pixels were reviewed at full size; exactly one bird is visible and no adjacent bird is retained.",
-        "scope": "Individually inspected at full size and on a paper contact sheet against the pinned upstream species mapping and linked historical source. Identity, orientation, number of birds, visible anatomy, perimeter and retained perch or ground were reviewed. Multi-bird alternatives were excluded. This is not a whole-collection approval.",
+        "date": "2026-12-30",
+        "species_check": "Pileated Woodpecker. Red crest, white neck stripes, red cheek mark, long open bill and a dark spread wing with prominent white patches.",
+        "orientation": "Upright climbing pose, head facing right, near wing fanned right, tail down.",
+        "crop": "Removed the full trunk and bark around the bill, wing and tail. Completed the tips of the visible gripping toes above the wing. Bill, plumage and extremities lie inside the transparent canvas.",
+        "scope": "Compared the isolated bird to the installed illustration. AI-assisted reconstruction and fine color, feather and toe detail may differ from the historical print.",
         "reviewed_source_sha256": "377c3f53d16fe9d0b4c9a6921a8dd6e8d505790cf023fb5520ef581edace98ec",
-        "reviewed_pixel_sha256": "c932aaaa6d3cb121356ca22710e57f221918b5730bbac497259122dfba526687",
-        "reviewed_sha256": "58dc1674189fa0d34ed823bab32949b0b9bb24541a7f8110c7cf0c70ceb26522"
+        "reviewed_pixel_sha256": "d739a88b3c4b37e335a2038dff6d1e6b0d3adb7efa98efd770d43e4f1ea385fe",
+        "reviewed_sha256": "87f93ed05cc90df4a694345b3a4670e03a62402af24e3bf4c8779881dc12fa6f"
       },
       "source_collection": "fugleramme-north-america-reviewed",
       "source_revision": "4c41f772a0574e4348f6ff722b1acf97d536fc8b",
       "file": "birds/fugleramme-na-dryocopus-pileatus.png",
       "group": "birds",
-      "description": "Historical bird",
+      "description": "Edited cutout",
       "credit_title": "Louis Agassiz Fuertes · Fugleramme",
-      "attribution": "Louis Agassiz Fuertes; historical source scan via Wikimedia Commons, Biodiversity Heritage Library or Internet Archive; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0.",
-      "changes": "Upstream: historical plate cut and digitally restored for Fugleramme, with a pale paper halo on some figures. FederFunk: lossless RGBA WebP-to-PNG conversion only; no painted, generated or reconstructed anatomy. Composition, resizing and display color conversion occur only at render time.",
-      "prior_file_sha256": "fa320d6a3e8ea594d9d3d30bbd29c7d1a37cdcbb2f2a75a314093d322876dbe6"
+      "attribution": "Louis Agassiz Fuertes; historical source scan via Wikimedia Commons, Biodiversity Heritage Library or Internet Archive; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0. FederFunk / chiamaslab, 2026-12-30. AI-assisted background removal with OpenAI image editing. Adaptation under CC BY-SA 4.0.",
+      "changes": "Fugleramme cut out and digitally restored the historical plate. FederFunk made an AI-assisted edit on 2026-12-30. Removed the full trunk and bark around the bill, wing and tail. Completed the tips of the visible gripping toes above the wing. Adaptation shared under CC BY-SA 4.0.",
+      "prior_file_sha256": "fa320d6a3e8ea594d9d3d30bbd29c7d1a37cdcbb2f2a75a314093d322876dbe6",
+      "subject_geometry": {
+        "sha256": "87f93ed05cc90df4a694345b3a4670e03a62402af24e3bf4c8779881dc12fa6f",
+        "pixel_sha256": "d739a88b3c4b37e335a2038dff6d1e6b0d3adb7efa98efd770d43e4f1ea385fe",
+        "size": [
+          1076,
+          1462
+        ],
+        "polygons": [],
+        "exclude": [],
+        "review": {
+          "status": "reviewed",
+          "date": "2026-12-30",
+          "scope": "Bird-only alpha after reviewed support removal."
+        }
+      },
+      "edit_method": "AI-assisted support removal"
     },
     {
       "id": "fugleramme-na-gavia-immer-2",
       "scientific_name": "Gavia immer",
       "common_name": "Common Loon",
       "title": "von Wright, Svenska Fåglar · Fugleramme",
-      "variant": "von Wright, Svenska Fåglar · single bird",
+      "variant": "Historical illustration · bird only (edited)",
       "creator": "Magnus, Wilhelm and Ferdinand von Wright",
       "date": "1828–1929",
       "rights": "CC BY-SA 4.0",
@@ -3827,37 +3067,53 @@
       "upstream_url": "https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/birds/gavia-immer-2.webp",
       "attribution_url": "https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/ATTRIBUTION.md",
       "source_sha256": "fe1830f1fc8c0bab09a070842b96114fc926953bf16a91f76f0b7d501203e605",
-      "pixel_sha256": "232ae11c435e1fca3f929e5cd082a49d024e3d24baa08c03b1026c540437b374",
-      "sha256": "a0a762aa4aa656d2491fc7b558b9e608c23e2d650ebe7fd0bbb09b22546a0103",
-      "width": 1200,
-      "height": 588,
+      "pixel_sha256": "5f0b83f44897506c3115bf3a7ec0d03e12c7b8baccb03d31fcbedbdc0ca35b55",
+      "sha256": "d5423051fd16f5a9122607a05c2f197bd0fe903f9582e8de6567afea2b258ddc",
+      "width": 1791,
+      "height": 878,
       "review": {
         "status": "reviewed",
-        "date": "2026-10-18",
-        "species_check": "Pinned upstream manifest at 4c41f772a0574e4348f6ff722b1acf97d536fc8b maps assets/artwork/classic/birds/gavia-immer-2.webp to Gavia immer; the linked historical source and prepared figure were checked for the reported species.",
-        "orientation": "Single swimming loon in right-facing profile; bill, neck, body, folded wing and tail retained with a small water patch.",
-        "crop": "Single swimming loon in right-facing profile; bill, neck, body, folded wing and tail retained with a small water patch. Paper-composited transparent pixels were reviewed at full size; exactly one bird is visible and no adjacent bird is retained.",
-        "scope": "Individually inspected at full size and on a paper contact sheet against the pinned upstream species mapping and linked historical source. Identity, orientation, number of birds, visible anatomy, perimeter and retained perch or ground were reviewed. Multi-bird alternatives were excluded. This is not a whole-collection approval.",
+        "date": "2026-12-30",
+        "species_check": "Common Loon. Dark head, pointed bill, striped neck, checkerboard back, white underside and a visible webbed foot.",
+        "orientation": "Low horizontal pose facing right with one foot projecting forward below the belly.",
+        "crop": "Removed the rocky shore, water and pale border, including the gaps around the visible foot. Bill, plumage and extremities lie inside the transparent canvas.",
+        "scope": "Compared the isolated bird to the installed illustration. AI-assisted reconstruction and fine color, feather and toe detail may differ from the historical print.",
         "reviewed_source_sha256": "fe1830f1fc8c0bab09a070842b96114fc926953bf16a91f76f0b7d501203e605",
-        "reviewed_pixel_sha256": "232ae11c435e1fca3f929e5cd082a49d024e3d24baa08c03b1026c540437b374",
-        "reviewed_sha256": "a0a762aa4aa656d2491fc7b558b9e608c23e2d650ebe7fd0bbb09b22546a0103"
+        "reviewed_pixel_sha256": "5f0b83f44897506c3115bf3a7ec0d03e12c7b8baccb03d31fcbedbdc0ca35b55",
+        "reviewed_sha256": "d5423051fd16f5a9122607a05c2f197bd0fe903f9582e8de6567afea2b258ddc"
       },
       "source_collection": "fugleramme-north-america-reviewed",
       "source_revision": "4c41f772a0574e4348f6ff722b1acf97d536fc8b",
       "file": "birds/fugleramme-na-gavia-immer-2.png",
       "group": "birds",
-      "description": "Historical bird",
+      "description": "Edited cutout",
       "credit_title": "von Wright, Svenska Fåglar · Fugleramme",
-      "attribution": "Magnus, Wilhelm and Ferdinand von Wright; rawpixel digitization; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0.",
-      "changes": "Upstream: historical plate cut and digitally restored for Fugleramme, with a pale paper halo on some figures. FederFunk: lossless RGBA WebP-to-PNG conversion only; no painted, generated or reconstructed anatomy. Composition, resizing and display color conversion occur only at render time.",
-      "prior_file_sha256": "7da28c5ab6c841327ce008cae8530f7838a638856c9c472f8bd3eaae0204fe22"
+      "attribution": "Magnus, Wilhelm and Ferdinand von Wright; rawpixel digitization; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0. FederFunk / chiamaslab, 2026-12-30. AI-assisted background removal with OpenAI image editing. Adaptation under CC BY-SA 4.0.",
+      "changes": "Fugleramme cut out and digitally restored the historical plate. FederFunk made an AI-assisted edit on 2026-12-30. Removed the rocky shore, water and pale border, including the gaps around the visible foot. Adaptation shared under CC BY-SA 4.0.",
+      "prior_file_sha256": "7da28c5ab6c841327ce008cae8530f7838a638856c9c472f8bd3eaae0204fe22",
+      "subject_geometry": {
+        "sha256": "d5423051fd16f5a9122607a05c2f197bd0fe903f9582e8de6567afea2b258ddc",
+        "pixel_sha256": "5f0b83f44897506c3115bf3a7ec0d03e12c7b8baccb03d31fcbedbdc0ca35b55",
+        "size": [
+          1791,
+          878
+        ],
+        "polygons": [],
+        "exclude": [],
+        "review": {
+          "status": "reviewed",
+          "date": "2026-12-30",
+          "scope": "Bird-only alpha after reviewed support removal."
+        }
+      },
+      "edit_method": "AI-assisted support removal"
     },
     {
       "id": "fugleramme-na-sayornis-nigricans",
       "scientific_name": "Sayornis nigricans",
       "common_name": "Black Phoebe",
       "title": "William John Swainson · Fugleramme",
-      "variant": "William John Swainson · single bird",
+      "variant": "Historical illustration · bird only (edited)",
       "creator": "William John Swainson",
       "date": "1841",
       "rights": "CC BY-SA 4.0",
@@ -3866,37 +3122,53 @@
       "upstream_url": "https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/birds/sayornis-nigricans.webp",
       "attribution_url": "https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/ATTRIBUTION.md",
       "source_sha256": "9797013bc9af7dc6bebb62f1723ce61b975d93b414ea71ab02aae7cfc68d0a56",
-      "pixel_sha256": "d23d5d840ddc5669ae5167cf9ec95104456b019587f1e84a8e41744e142fe2ff",
-      "sha256": "b702d6e0c18a3f85b619a9e1d3677a43c4c9c2bddb457b54d1350449ea820b4e",
-      "width": 864,
-      "height": 1200,
+      "pixel_sha256": "471a703ce582c2e2acc3dade7c1d71094d771527cc0882e3fed9087537d0accc",
+      "sha256": "911f6ba6d451d963f7fe1cc17174003f19b43a8c07e34dd18ab1cef697d70c3b",
+      "width": 1064,
+      "height": 1478,
       "review": {
         "status": "reviewed",
-        "date": "2026-10-18",
-        "species_check": "Pinned upstream manifest at 4c41f772a0574e4348f6ff722b1acf97d536fc8b maps assets/artwork/classic/birds/sayornis-nigricans.webp to Sayornis nigricans; the linked historical source and prepared figure were checked for the reported species.",
-        "orientation": "Single phoebe in left-facing profile; bill, wings, long tail and visible feet retained with a short branch.",
-        "crop": "Single phoebe in left-facing profile; bill, wings, long tail and visible feet retained with a short branch. Paper-composited transparent pixels were reviewed at full size; exactly one bird is visible and no adjacent bird is retained.",
-        "scope": "Individually inspected at full size and on a paper contact sheet against the pinned upstream species mapping and linked historical source. Identity, orientation, number of birds, visible anatomy, perimeter and retained perch or ground were reviewed. Multi-bird alternatives were excluded. This is not a whole-collection approval.",
+        "date": "2026-12-30",
+        "species_check": "Black Phoebe. Dark head and breast, fine bill bristles, pale belly and long dark tail.",
+        "orientation": "Right profile with tail down and left, one foot extended and one close to the belly.",
+        "crop": "Removed the entire forked green limb, including the tip behind the back. Completed the toes on the former perch. Bill, plumage and extremities lie inside the transparent canvas.",
+        "scope": "Compared the isolated bird to the installed illustration. AI-assisted reconstruction and fine color, feather and toe detail may differ from the historical print.",
         "reviewed_source_sha256": "9797013bc9af7dc6bebb62f1723ce61b975d93b414ea71ab02aae7cfc68d0a56",
-        "reviewed_pixel_sha256": "d23d5d840ddc5669ae5167cf9ec95104456b019587f1e84a8e41744e142fe2ff",
-        "reviewed_sha256": "b702d6e0c18a3f85b619a9e1d3677a43c4c9c2bddb457b54d1350449ea820b4e"
+        "reviewed_pixel_sha256": "471a703ce582c2e2acc3dade7c1d71094d771527cc0882e3fed9087537d0accc",
+        "reviewed_sha256": "911f6ba6d451d963f7fe1cc17174003f19b43a8c07e34dd18ab1cef697d70c3b"
       },
       "source_collection": "fugleramme-north-america-reviewed",
       "source_revision": "4c41f772a0574e4348f6ff722b1acf97d536fc8b",
       "file": "birds/fugleramme-na-sayornis-nigricans.png",
       "group": "birds",
-      "description": "Historical bird",
+      "description": "Edited cutout",
       "credit_title": "William John Swainson · Fugleramme",
-      "attribution": "William John Swainson; public-domain source scan via Wikimedia Commons; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0.",
-      "changes": "Upstream: historical plate cut and digitally restored for Fugleramme, with a pale paper halo on some figures. FederFunk: lossless RGBA WebP-to-PNG conversion only; no painted, generated or reconstructed anatomy. Composition, resizing and display color conversion occur only at render time.",
-      "prior_file_sha256": "bfd6bcaaf4af43b5e8b20f178a134a8f983b07f016490457003ee92c3ebbb3dc"
+      "attribution": "William John Swainson; public-domain source scan via Wikimedia Commons; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0. FederFunk / chiamaslab, 2026-12-30. AI-assisted background removal with OpenAI image editing. Adaptation under CC BY-SA 4.0.",
+      "changes": "Fugleramme cut out and digitally restored the historical plate. FederFunk made an AI-assisted edit on 2026-12-30. Removed the entire forked green limb, including the tip behind the back. Completed the toes on the former perch. Adaptation shared under CC BY-SA 4.0.",
+      "prior_file_sha256": "bfd6bcaaf4af43b5e8b20f178a134a8f983b07f016490457003ee92c3ebbb3dc",
+      "subject_geometry": {
+        "sha256": "911f6ba6d451d963f7fe1cc17174003f19b43a8c07e34dd18ab1cef697d70c3b",
+        "pixel_sha256": "471a703ce582c2e2acc3dade7c1d71094d771527cc0882e3fed9087537d0accc",
+        "size": [
+          1064,
+          1478
+        ],
+        "polygons": [],
+        "exclude": [],
+        "review": {
+          "status": "reviewed",
+          "date": "2026-12-30",
+          "scope": "Bird-only alpha after reviewed support removal."
+        }
+      },
+      "edit_method": "AI-assisted support removal"
     },
     {
       "id": "fugleramme-na-myadestes-townsendi",
       "scientific_name": "Myadestes townsendi",
       "common_name": "Townsend's Solitaire",
       "title": "Audubon, Birds of America · Fugleramme",
-      "variant": "Audubon, Birds of America · single bird",
+      "variant": "Historical illustration · bird only (edited)",
       "creator": "John James Audubon; Robert Havell",
       "date": "1829–1838",
       "rights": "CC BY-SA 4.0",
@@ -3905,30 +3177,46 @@
       "upstream_url": "https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/birds/myadestes-townsendi.webp",
       "attribution_url": "https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/ATTRIBUTION.md",
       "source_sha256": "51c2820bbeb8ee9310732f3032b74ad0fdf486323ec4ad2ff86d5322d40b523f",
-      "pixel_sha256": "d2c400963a4baa02e4d60f1a325d5d044f760c1881f0ad35e27cc43061479356",
-      "sha256": "5a6fa5a349141fd40568ace65889dc24e3ae0a1e3dd324b4337cb3daeacfda8f",
-      "width": 1058,
-      "height": 903,
+      "pixel_sha256": "630167340dc7e52a802b4f515896b9cd0b4bdd704035027d024189f1ff2eef3e",
+      "sha256": "8d679d52d97e6140df601c1f1ae00b113aa632e5265150d0290ab659edfb1246",
+      "width": 1358,
+      "height": 1159,
       "review": {
         "status": "reviewed",
-        "date": "2026-10-18",
-        "species_check": "Pinned upstream manifest at 4c41f772a0574e4348f6ff722b1acf97d536fc8b maps assets/artwork/classic/birds/myadestes-townsendi.webp to Myadestes townsendi; the linked historical source and prepared figure were checked for the reported species.",
-        "orientation": "Single solitaire in left-facing profile with raised wings; bill, wings, long tail and visible feet retained on a short branch.",
-        "crop": "Single solitaire in left-facing profile with raised wings; bill, wings, long tail and visible feet retained on a short branch. Paper-composited transparent pixels were reviewed at full size; exactly one bird is visible and no adjacent bird is retained.",
-        "scope": "Individually inspected at full size and on a paper contact sheet against the pinned upstream species mapping and linked historical source. Identity, orientation, number of birds, visible anatomy, perimeter and retained perch or ground were reviewed. Multi-bird alternatives were excluded. This is not a whole-collection approval.",
+        "date": "2026-12-30",
+        "species_check": "Townsend's Solitaire. Brown-gray body, pale eye ring, buff wing patch, contrasting feather edges and white outer tail feathers.",
+        "orientation": "Body diagonal with slightly open bill at lower left and a fanned tail raised to the right.",
+        "crop": "Removed the long forked twig and paper between the legs. Reconstructed fine toe details. Bill, plumage and extremities lie inside the transparent canvas.",
+        "scope": "Compared the isolated bird to the installed illustration. AI-assisted reconstruction and fine color, feather and toe detail may differ from the historical print.",
         "reviewed_source_sha256": "51c2820bbeb8ee9310732f3032b74ad0fdf486323ec4ad2ff86d5322d40b523f",
-        "reviewed_pixel_sha256": "d2c400963a4baa02e4d60f1a325d5d044f760c1881f0ad35e27cc43061479356",
-        "reviewed_sha256": "5a6fa5a349141fd40568ace65889dc24e3ae0a1e3dd324b4337cb3daeacfda8f"
+        "reviewed_pixel_sha256": "630167340dc7e52a802b4f515896b9cd0b4bdd704035027d024189f1ff2eef3e",
+        "reviewed_sha256": "8d679d52d97e6140df601c1f1ae00b113aa632e5265150d0290ab659edfb1246"
       },
       "source_collection": "fugleramme-north-america-reviewed",
       "source_revision": "4c41f772a0574e4348f6ff722b1acf97d536fc8b",
       "file": "birds/fugleramme-na-myadestes-townsendi.png",
       "group": "birds",
-      "description": "Historical bird",
+      "description": "Edited cutout",
       "credit_title": "Audubon, Birds of America · Fugleramme",
-      "attribution": "John James Audubon; Robert Havell; courtesy of the John James Audubon Center at Mill Grove, Montgomery County Audubon Collection, and Zebra Publishing; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0.",
-      "changes": "Upstream: historical plate cut and digitally restored for Fugleramme, with a pale paper halo on some figures. FederFunk: lossless RGBA WebP-to-PNG conversion only; no painted, generated or reconstructed anatomy. Composition, resizing and display color conversion occur only at render time.",
-      "prior_file_sha256": "9643df04505a171776b325c74dcce571ce8b531436a14d3dbc2d4a10e730ec30"
+      "attribution": "John James Audubon; Robert Havell; courtesy of the John James Audubon Center at Mill Grove, Montgomery County Audubon Collection, and Zebra Publishing; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0. FederFunk / chiamaslab, 2026-12-30. AI-assisted background removal with OpenAI image editing. Adaptation under CC BY-SA 4.0.",
+      "changes": "Fugleramme cut out and digitally restored the historical plate. FederFunk made an AI-assisted edit on 2026-12-30. Removed the long forked twig and paper between the legs. Reconstructed fine toe details. Adaptation shared under CC BY-SA 4.0.",
+      "prior_file_sha256": "9643df04505a171776b325c74dcce571ce8b531436a14d3dbc2d4a10e730ec30",
+      "subject_geometry": {
+        "sha256": "8d679d52d97e6140df601c1f1ae00b113aa632e5265150d0290ab659edfb1246",
+        "pixel_sha256": "630167340dc7e52a802b4f515896b9cd0b4bdd704035027d024189f1ff2eef3e",
+        "size": [
+          1358,
+          1159
+        ],
+        "polygons": [],
+        "exclude": [],
+        "review": {
+          "status": "reviewed",
+          "date": "2026-12-30",
+          "scope": "Bird-only alpha after reviewed support removal."
+        }
+      },
+      "edit_method": "AI-assisted support removal"
     },
     {
       "id": "fugleramme-na-callipepla-californica",
@@ -4013,7 +3301,7 @@
       "scientific_name": "Falco sparverius",
       "common_name": "American Kestrel",
       "title": "Audubon, Birds of America · Fugleramme",
-      "variant": "Audubon, Birds of America · single bird",
+      "variant": "Historical illustration · bird only (edited)",
       "creator": "John James Audubon; Robert Havell",
       "date": "1829–1838",
       "rights": "CC BY-SA 4.0",
@@ -4022,30 +3310,46 @@
       "upstream_url": "https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/birds/falco-sparverius.webp",
       "attribution_url": "https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/ATTRIBUTION.md",
       "source_sha256": "37ebc126d0012067d896ffa2b5f0cd8f91a048eb278f28b5d17654d6d105ed98",
-      "pixel_sha256": "79ea6e909e61168d73764e8f5016cbe77e27c1bffc713356a1497c3bfa4eac95",
-      "sha256": "a56fe02e296eb8f0700eee072da0cb9e4c839cc2276eaa2e89ce896b92e1aefa",
-      "width": 908,
-      "height": 1182,
+      "pixel_sha256": "f54c4570a49d7ec68087534248a46030df5f151af0e3402543892bfcb975ef23",
+      "sha256": "e171368a8bf8008312e2d28d9ca95a9ce63f97338a9efd9dac28f8d5828f558d",
+      "width": 1099,
+      "height": 1431,
       "review": {
         "status": "reviewed",
-        "date": "2026-10-18",
-        "species_check": "Pinned upstream manifest at 4c41f772a0574e4348f6ff722b1acf97d536fc8b maps assets/artwork/classic/birds/falco-sparverius.webp to Falco sparverius; the linked historical source and prepared figure were checked for the reported species.",
-        "orientation": "Single upright kestrel in left-facing profile; bill, wings, barred tail and both feet retained on the source branch.",
-        "crop": "Single upright kestrel in left-facing profile; bill, wings, barred tail and both feet retained on the source branch. Paper-composited transparent pixels were reviewed at full size; exactly one bird is visible and no adjacent bird is retained.",
-        "scope": "Individually inspected at full size and on a paper contact sheet against the pinned upstream species mapping and linked historical source. Identity, orientation, number of birds, visible anatomy, perimeter and retained perch or ground were reviewed. Multi-bird alternatives were excluded. This is not a whole-collection approval.",
+        "date": "2026-12-30",
+        "species_check": "American Kestrel. Rufous crown patch, dark vertical facial marks, spotted breast, barred gray wings and a rust tail with a wide black band.",
+        "orientation": "Head turned right with partly extended wings, spread feet and fanned tail down.",
+        "crop": "Removed the diagonal branch. Continued the interrupted wing and tail patterns and completed the two gripping feet. Bill, plumage and extremities lie inside the transparent canvas.",
+        "scope": "Compared the isolated bird to the installed illustration. AI-assisted reconstruction and fine color, feather and toe detail may differ from the historical print.",
         "reviewed_source_sha256": "37ebc126d0012067d896ffa2b5f0cd8f91a048eb278f28b5d17654d6d105ed98",
-        "reviewed_pixel_sha256": "79ea6e909e61168d73764e8f5016cbe77e27c1bffc713356a1497c3bfa4eac95",
-        "reviewed_sha256": "a56fe02e296eb8f0700eee072da0cb9e4c839cc2276eaa2e89ce896b92e1aefa"
+        "reviewed_pixel_sha256": "f54c4570a49d7ec68087534248a46030df5f151af0e3402543892bfcb975ef23",
+        "reviewed_sha256": "e171368a8bf8008312e2d28d9ca95a9ce63f97338a9efd9dac28f8d5828f558d"
       },
       "source_collection": "fugleramme-north-america-reviewed",
       "source_revision": "4c41f772a0574e4348f6ff722b1acf97d536fc8b",
       "file": "birds/fugleramme-na-falco-sparverius.png",
       "group": "birds",
-      "description": "Historical bird",
+      "description": "Edited cutout",
       "credit_title": "Audubon, Birds of America · Fugleramme",
-      "attribution": "John James Audubon; Robert Havell; courtesy of the John James Audubon Center at Mill Grove, Montgomery County Audubon Collection, and Zebra Publishing; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0.",
-      "changes": "Upstream: historical plate cut and digitally restored for Fugleramme, with a pale paper halo on some figures. FederFunk: lossless RGBA WebP-to-PNG conversion only; no painted, generated or reconstructed anatomy. Composition, resizing and display color conversion occur only at render time.",
-      "prior_file_sha256": "542ebe13c0b521a2cbfacd6b6f0ffa07a94f788d98447486f36ac27e55fde829"
+      "attribution": "John James Audubon; Robert Havell; courtesy of the John James Audubon Center at Mill Grove, Montgomery County Audubon Collection, and Zebra Publishing; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0. FederFunk / chiamaslab, 2026-12-30. AI-assisted background removal with OpenAI image editing. Adaptation under CC BY-SA 4.0.",
+      "changes": "Fugleramme cut out and digitally restored the historical plate. FederFunk made an AI-assisted edit on 2026-12-30. Removed the diagonal branch. Continued the interrupted wing and tail patterns and completed the two gripping feet. Adaptation shared under CC BY-SA 4.0.",
+      "prior_file_sha256": "542ebe13c0b521a2cbfacd6b6f0ffa07a94f788d98447486f36ac27e55fde829",
+      "subject_geometry": {
+        "sha256": "e171368a8bf8008312e2d28d9ca95a9ce63f97338a9efd9dac28f8d5828f558d",
+        "pixel_sha256": "f54c4570a49d7ec68087534248a46030df5f151af0e3402543892bfcb975ef23",
+        "size": [
+          1099,
+          1431
+        ],
+        "polygons": [],
+        "exclude": [],
+        "review": {
+          "status": "reviewed",
+          "date": "2026-12-30",
+          "scope": "Bird-only alpha after reviewed support removal."
+        }
+      },
+      "edit_method": "AI-assisted support removal"
     },
     {
       "id": "fugleramme-na-corthylio-calendula",
@@ -4169,7 +3473,7 @@
       "scientific_name": "Thryomanes bewickii",
       "common_name": "Bewick's Wren",
       "title": "Audubon, Birds of America · Fugleramme",
-      "variant": "Audubon, Birds of America · single bird",
+      "variant": "Historical illustration · bird only (edited)",
       "creator": "John James Audubon; Robert Havell",
       "date": "1829–1838",
       "rights": "CC BY-SA 4.0",
@@ -4178,37 +3482,53 @@
       "upstream_url": "https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/birds/thryomanes-bewickii.webp",
       "attribution_url": "https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/ATTRIBUTION.md",
       "source_sha256": "95f9de7b38d798564682037de69ebc5a74ab8656358fe1ec4f0b4b6b9cdbbba7",
-      "pixel_sha256": "60de893db8d90f59ed11779843b2787aa680cb11eaa290af4e7ba2e1a3df21be",
-      "sha256": "73e30715fadf2448a1ac0a4cb2c2b72211eb9be3665d596f60e2958c377f91b1",
-      "width": 801,
-      "height": 1200,
+      "pixel_sha256": "eb48df1111f537a2e1aeb86ae5b81605d318b6370f900845643cf894b5ceae8e",
+      "sha256": "94c5943e3ab682eb149acb2ab174ee60235e69928b53f59c88bf619349d9a2e6",
+      "width": 1432,
+      "height": 1098,
       "review": {
         "status": "reviewed",
-        "date": "2026-10-18",
-        "species_check": "Pinned upstream manifest at 4c41f772a0574e4348f6ff722b1acf97d536fc8b maps assets/artwork/classic/birds/thryomanes-bewickii.webp to Thryomanes bewickii; the linked historical source and prepared figure were checked for the reported species.",
-        "orientation": "Single wren in left-facing climbing pose; bill, wings, barred raised tail and gripping feet retained with a trunk strip.",
-        "crop": "Single wren in left-facing climbing pose; bill, wings, barred raised tail and gripping feet retained with a trunk strip. Paper-composited transparent pixels were reviewed at full size; exactly one bird is visible and no adjacent bird is retained.",
-        "scope": "Individually inspected at full size and on a paper contact sheet against the pinned upstream species mapping and linked historical source. Identity, orientation, number of birds, visible anatomy, perimeter and retained perch or ground were reviewed. Multi-bird alternatives were excluded. This is not a whole-collection approval.",
+        "date": "2026-12-30",
+        "species_check": "Bewick's Wren. Pale eyebrow and throat, long narrow bill, brown back and high barred tail with white outer marks.",
+        "orientation": "Facing right with the tail cocked up to the left.",
+        "crop": "Removed the vertical trunk and diagonal branch beneath the two feet. Completed toe outlines where they overlapped bark. Bill, plumage and extremities lie inside the transparent canvas.",
+        "scope": "Compared the isolated bird to the installed illustration. AI-assisted reconstruction and fine color, feather and toe detail may differ from the historical print.",
         "reviewed_source_sha256": "95f9de7b38d798564682037de69ebc5a74ab8656358fe1ec4f0b4b6b9cdbbba7",
-        "reviewed_pixel_sha256": "60de893db8d90f59ed11779843b2787aa680cb11eaa290af4e7ba2e1a3df21be",
-        "reviewed_sha256": "73e30715fadf2448a1ac0a4cb2c2b72211eb9be3665d596f60e2958c377f91b1"
+        "reviewed_pixel_sha256": "eb48df1111f537a2e1aeb86ae5b81605d318b6370f900845643cf894b5ceae8e",
+        "reviewed_sha256": "94c5943e3ab682eb149acb2ab174ee60235e69928b53f59c88bf619349d9a2e6"
       },
       "source_collection": "fugleramme-north-america-reviewed",
       "source_revision": "4c41f772a0574e4348f6ff722b1acf97d536fc8b",
       "file": "birds/fugleramme-na-thryomanes-bewickii.png",
       "group": "birds",
-      "description": "Historical bird",
+      "description": "Edited cutout",
       "credit_title": "Audubon, Birds of America · Fugleramme",
-      "attribution": "John James Audubon; Robert Havell; courtesy of the John James Audubon Center at Mill Grove, Montgomery County Audubon Collection, and Zebra Publishing; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0.",
-      "changes": "Upstream: historical plate cut and digitally restored for Fugleramme, with a pale paper halo on some figures. FederFunk: lossless RGBA WebP-to-PNG conversion only; no painted, generated or reconstructed anatomy. Composition, resizing and display color conversion occur only at render time.",
-      "prior_file_sha256": "02f73105db14a51fe16c176d79b712393f756feec716d804c6014392c4ccd77f"
+      "attribution": "John James Audubon; Robert Havell; courtesy of the John James Audubon Center at Mill Grove, Montgomery County Audubon Collection, and Zebra Publishing; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0. FederFunk / chiamaslab, 2026-12-30. AI-assisted background removal with OpenAI image editing. Adaptation under CC BY-SA 4.0.",
+      "changes": "Fugleramme cut out and digitally restored the historical plate. FederFunk made an AI-assisted edit on 2026-12-30. Removed the vertical trunk and diagonal branch beneath the two feet. Completed toe outlines where they overlapped bark. Adaptation shared under CC BY-SA 4.0.",
+      "prior_file_sha256": "02f73105db14a51fe16c176d79b712393f756feec716d804c6014392c4ccd77f",
+      "subject_geometry": {
+        "sha256": "94c5943e3ab682eb149acb2ab174ee60235e69928b53f59c88bf619349d9a2e6",
+        "pixel_sha256": "eb48df1111f537a2e1aeb86ae5b81605d318b6370f900845643cf894b5ceae8e",
+        "size": [
+          1432,
+          1098
+        ],
+        "polygons": [],
+        "exclude": [],
+        "review": {
+          "status": "reviewed",
+          "date": "2026-12-30",
+          "scope": "Bird-only alpha after reviewed support removal."
+        }
+      },
+      "edit_method": "AI-assisted support removal"
     },
     {
       "id": "fugleramme-na-quiscalus-quiscula",
       "scientific_name": "Quiscalus quiscula",
       "common_name": "Common Grackle",
       "title": "Vieillot · Fugleramme",
-      "variant": "Vieillot · single bird",
+      "variant": "Historical illustration · bird only (edited)",
       "creator": "Louis Pierre Vieillot and collaborators",
       "date": "1825–1834",
       "rights": "CC BY-SA 4.0",
@@ -4217,30 +3537,46 @@
       "upstream_url": "https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/birds/quiscalus-quiscula.webp",
       "attribution_url": "https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/ATTRIBUTION.md",
       "source_sha256": "c524603e86a1923308a9c1e83848c0ba78304c58e73afc53b4f8f4f9327e0271",
-      "pixel_sha256": "667cea3c8ba76d6c423affba6e6dd443fcbc00e2c78df4ea2fa1e5f84f360da3",
-      "sha256": "dfd961097d4bc7b85e550b23df09e167fc6529e69ebe258a1ab90bca782f42e3",
-      "width": 980,
-      "height": 1200,
+      "pixel_sha256": "dea3cf96e1ea8d3b0123e9ba0c350977b5a56040ec7c1b680f4d5bdb358e0d3e",
+      "sha256": "faeeac7557e3b674e738da9dbc2584ecdb7c25e2ac99d6914ef90d112cc872b9",
+      "width": 1136,
+      "height": 1385,
       "review": {
         "status": "reviewed",
-        "date": "2026-10-18",
-        "species_check": "Pinned upstream manifest at 4c41f772a0574e4348f6ff722b1acf97d536fc8b maps assets/artwork/classic/birds/quiscalus-quiscula.webp to Quiscalus quiscula; the linked historical source and prepared figure were checked for the reported species.",
-        "orientation": "Single iridescent grackle in right-facing profile; bill, wings, long tail and both feet retained on a short branch.",
-        "crop": "Single iridescent grackle in right-facing profile; bill, wings, long tail and both feet retained on a short branch. Paper-composited transparent pixels were reviewed at full size; exactly one bird is visible and no adjacent bird is retained.",
-        "scope": "Individually inspected at full size and on a paper contact sheet against the pinned upstream species mapping and linked historical source. Identity, orientation, number of birds, visible anatomy, perimeter and retained perch or ground were reviewed. Multi-bird alternatives were excluded. This is not a whole-collection approval.",
+        "date": "2026-12-30",
+        "species_check": "Common Grackle. Light eye and long bill, iridescent neck, blue and bronze feather markings and long dark tail.",
+        "orientation": "Tall left-facing profile with tail down to the right.",
+        "crop": "Removed the stump, side twig and branch. Reconstructed the curved toes below the two slim legs. Bill, plumage and extremities lie inside the transparent canvas.",
+        "scope": "Compared the isolated bird to the installed illustration. AI-assisted reconstruction and fine color, feather and toe detail may differ from the historical print.",
         "reviewed_source_sha256": "c524603e86a1923308a9c1e83848c0ba78304c58e73afc53b4f8f4f9327e0271",
-        "reviewed_pixel_sha256": "667cea3c8ba76d6c423affba6e6dd443fcbc00e2c78df4ea2fa1e5f84f360da3",
-        "reviewed_sha256": "dfd961097d4bc7b85e550b23df09e167fc6529e69ebe258a1ab90bca782f42e3"
+        "reviewed_pixel_sha256": "dea3cf96e1ea8d3b0123e9ba0c350977b5a56040ec7c1b680f4d5bdb358e0d3e",
+        "reviewed_sha256": "faeeac7557e3b674e738da9dbc2584ecdb7c25e2ac99d6914ef90d112cc872b9"
       },
       "source_collection": "fugleramme-north-america-reviewed",
       "source_revision": "4c41f772a0574e4348f6ff722b1acf97d536fc8b",
       "file": "birds/fugleramme-na-quiscalus-quiscula.png",
       "group": "birds",
-      "description": "Historical bird",
+      "description": "Edited cutout",
       "credit_title": "Vieillot · Fugleramme",
-      "attribution": "Louis Pierre Vieillot and historical collaborators; University of Amsterdam Special Collections source via Wikimedia Commons; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0.",
-      "changes": "Upstream: historical plate cut and digitally restored for Fugleramme, with a pale paper halo on some figures. FederFunk: lossless RGBA WebP-to-PNG conversion only; no painted, generated or reconstructed anatomy. Composition, resizing and display color conversion occur only at render time.",
-      "prior_file_sha256": "351ac6653cb28d6e66c467e5011e85593ff2cf82803e572e7ad30e62414cffea"
+      "attribution": "Louis Pierre Vieillot and historical collaborators; University of Amsterdam Special Collections source via Wikimedia Commons; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0. FederFunk / chiamaslab, 2026-12-30. AI-assisted background removal with OpenAI image editing. Adaptation under CC BY-SA 4.0.",
+      "changes": "Fugleramme cut out and digitally restored the historical plate. FederFunk made an AI-assisted edit on 2026-12-30. Removed the stump, side twig and branch. Reconstructed the curved toes below the two slim legs. Adaptation shared under CC BY-SA 4.0.",
+      "prior_file_sha256": "351ac6653cb28d6e66c467e5011e85593ff2cf82803e572e7ad30e62414cffea",
+      "subject_geometry": {
+        "sha256": "faeeac7557e3b674e738da9dbc2584ecdb7c25e2ac99d6914ef90d112cc872b9",
+        "pixel_sha256": "dea3cf96e1ea8d3b0123e9ba0c350977b5a56040ec7c1b680f4d5bdb358e0d3e",
+        "size": [
+          1136,
+          1385
+        ],
+        "polygons": [],
+        "exclude": [],
+        "review": {
+          "status": "reviewed",
+          "date": "2026-12-30",
+          "scope": "Bird-only alpha after reviewed support removal."
+        }
+      },
+      "edit_method": "AI-assisted support removal"
     },
     {
       "id": "fugleramme-na-anser-albifrons-2",
@@ -4341,7 +3677,7 @@
       "scientific_name": "Athene cunicularia",
       "common_name": "Burrowing Owl",
       "title": "Audubon, Birds of America · Fugleramme",
-      "variant": "Audubon, Birds of America · single bird",
+      "variant": "Historical illustration · bird only (edited)",
       "creator": "John James Audubon; Robert Havell",
       "date": "1829–1838",
       "rights": "CC BY-SA 4.0",
@@ -4350,37 +3686,53 @@
       "upstream_url": "https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/birds/athene-cunicularia.webp",
       "attribution_url": "https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/ATTRIBUTION.md",
       "source_sha256": "2e39dcc78e53ae204e51175cf0d8ea0bad35c2354645b2d4591a8be2866aa900",
-      "pixel_sha256": "6ed531c54735706fb2fb818c219cb09a4f2f1d50c90576d2e0f91af6e2fb2486",
-      "sha256": "ba2a3b64e96925dc1392f119e6f1d78c476f4879699cb5e8b22f99eec9518e03",
-      "width": 930,
-      "height": 1200,
+      "pixel_sha256": "15bd9ad07c937684ff7ce572839587151a4040b7aafe5750f9fd780616a0593a",
+      "sha256": "1601c8a0743f2a6da09aab8673938de08c66c4d2e25aff27b8d3e87bf13224a8",
+      "width": 1105,
+      "height": 1424,
       "review": {
         "status": "reviewed",
-        "date": "2026-10-18",
-        "species_check": "Pinned upstream manifest at 4c41f772a0574e4348f6ff722b1acf97d536fc8b maps assets/artwork/classic/birds/athene-cunicularia.webp to Athene cunicularia; the linked historical source and prepared figure were checked for the reported species.",
-        "orientation": "Single owl in left-facing profile; head, body, folded wings, tail and long legs retained on a short original perch.",
-        "crop": "Single owl in left-facing profile; head, body, folded wings, tail and long legs retained on a short original perch. Paper-composited transparent pixels were reviewed at full size; exactly one bird is visible and no adjacent bird is retained.",
-        "scope": "Individually inspected at full size and on a paper contact sheet against the pinned upstream species mapping and linked historical source. Identity, orientation, number of birds, visible anatomy, perimeter and retained perch or ground were reviewed. Multi-bird alternatives were excluded. This is not a whole-collection approval.",
+        "date": "2026-12-30",
+        "species_check": "Burrowing Owl. Spotted brown head without tufts, pale yellow eyes, barred underparts, spotted wing and long legs.",
+        "orientation": "Head turned toward viewer, tail lower left and one foot held higher.",
+        "crop": "Removed the sloping twig, enclosed paper and stray scan lines. Completed the toes around the former support. Bill, plumage and extremities lie inside the transparent canvas.",
+        "scope": "Compared the isolated bird to the installed illustration. AI-assisted reconstruction and fine color, feather and toe detail may differ from the historical print.",
         "reviewed_source_sha256": "2e39dcc78e53ae204e51175cf0d8ea0bad35c2354645b2d4591a8be2866aa900",
-        "reviewed_pixel_sha256": "6ed531c54735706fb2fb818c219cb09a4f2f1d50c90576d2e0f91af6e2fb2486",
-        "reviewed_sha256": "ba2a3b64e96925dc1392f119e6f1d78c476f4879699cb5e8b22f99eec9518e03"
+        "reviewed_pixel_sha256": "15bd9ad07c937684ff7ce572839587151a4040b7aafe5750f9fd780616a0593a",
+        "reviewed_sha256": "1601c8a0743f2a6da09aab8673938de08c66c4d2e25aff27b8d3e87bf13224a8"
       },
       "source_collection": "fugleramme-north-america-reviewed",
       "source_revision": "4c41f772a0574e4348f6ff722b1acf97d536fc8b",
       "file": "birds/fugleramme-na-athene-cunicularia.png",
       "group": "birds",
-      "description": "Historical bird",
+      "description": "Edited cutout",
       "credit_title": "Audubon, Birds of America · Fugleramme",
-      "attribution": "John James Audubon; Robert Havell; courtesy of the John James Audubon Center at Mill Grove, Montgomery County Audubon Collection, and Zebra Publishing; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0.",
-      "changes": "Upstream: historical plate cut and digitally restored for Fugleramme, with a pale paper halo on some figures. FederFunk: lossless RGBA WebP-to-PNG conversion only; no painted, generated or reconstructed anatomy. Composition, resizing and display color conversion occur only at render time.",
-      "prior_file_sha256": "854cfe77b695e5ef986d66a33c572116e0a0c17d505903724b656148f8b92f21"
+      "attribution": "John James Audubon; Robert Havell; courtesy of the John James Audubon Center at Mill Grove, Montgomery County Audubon Collection, and Zebra Publishing; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0. FederFunk / chiamaslab, 2026-12-30. AI-assisted background removal with OpenAI image editing. Adaptation under CC BY-SA 4.0.",
+      "changes": "Fugleramme cut out and digitally restored the historical plate. FederFunk made an AI-assisted edit on 2026-12-30. Removed the sloping twig, enclosed paper and stray scan lines. Completed the toes around the former support. Adaptation shared under CC BY-SA 4.0.",
+      "prior_file_sha256": "854cfe77b695e5ef986d66a33c572116e0a0c17d505903724b656148f8b92f21",
+      "subject_geometry": {
+        "sha256": "1601c8a0743f2a6da09aab8673938de08c66c4d2e25aff27b8d3e87bf13224a8",
+        "pixel_sha256": "15bd9ad07c937684ff7ce572839587151a4040b7aafe5750f9fd780616a0593a",
+        "size": [
+          1105,
+          1424
+        ],
+        "polygons": [],
+        "exclude": [],
+        "review": {
+          "status": "reviewed",
+          "date": "2026-12-30",
+          "scope": "Bird-only alpha after reviewed support removal."
+        }
+      },
+      "edit_method": "AI-assisted support removal"
     },
     {
       "id": "fugleramme-na-tyrannus-tyrannus",
       "scientific_name": "Tyrannus tyrannus",
       "common_name": "Eastern Kingbird",
       "title": "Louis Agassiz Fuertes · Fugleramme",
-      "variant": "Louis Agassiz Fuertes · single bird",
+      "variant": "Historical illustration · bird only (edited)",
       "creator": "Louis Agassiz Fuertes",
       "date": "1910–1923",
       "rights": "CC BY-SA 4.0",
@@ -4389,37 +3741,53 @@
       "upstream_url": "https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/birds/tyrannus-tyrannus.webp",
       "attribution_url": "https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/ATTRIBUTION.md",
       "source_sha256": "bc152fc148eccf4625e2af7b23762f4f3b79260465a3aee49d9e982f4b97f7b2",
-      "pixel_sha256": "e6ac41f99f7a3eba5fb66cfa59301cdc4dc67c6140f5eae56c932fe35a28badc",
-      "sha256": "fe20da9984a02c5a9d65900bdf0927b60b70cc7d5cfd0571b198fcea8bfe939c",
-      "width": 945,
-      "height": 1200,
+      "pixel_sha256": "3ffeb98da988b054a8a09354c995434caebe73ecab98e5dcc4aca1470ed5345d",
+      "sha256": "18db3e6cdacbdde1b8f60f4a71187d8048b75ea576aceb796401d00b5c6056cb",
+      "width": 1586,
+      "height": 992,
       "review": {
         "status": "reviewed",
-        "date": "2026-10-18",
-        "species_check": "Pinned upstream manifest at 4c41f772a0574e4348f6ff722b1acf97d536fc8b maps assets/artwork/classic/birds/tyrannus-tyrannus.webp to Tyrannus tyrannus; the linked historical source and prepared figure were checked for the reported species.",
-        "orientation": "Single kingbird in left-facing profile; bill, wings, white-tipped tail and both feet retained on a lichen-covered perch.",
-        "crop": "Single kingbird in left-facing profile; bill, wings, white-tipped tail and both feet retained on a lichen-covered perch. Paper-composited transparent pixels were reviewed at full size; exactly one bird is visible and no adjacent bird is retained.",
-        "scope": "Individually inspected at full size and on a paper contact sheet against the pinned upstream species mapping and linked historical source. Identity, orientation, number of birds, visible anatomy, perimeter and retained perch or ground were reviewed. Multi-bird alternatives were excluded. This is not a whole-collection approval.",
+        "date": "2026-12-30",
+        "species_check": "Eastern Kingbird. Black cap with red crown patch, gray back, white breast, folded dark wings and distinct white tips to the dark tail.",
+        "orientation": "Facing right with tail extending to the lower left and feet held together.",
+        "crop": "Removed the hanging green perch and cream paper border. Reconstructed the tips of the toes hidden in the plant. Bill, plumage and extremities lie inside the transparent canvas.",
+        "scope": "Compared the isolated bird to the installed illustration. AI-assisted reconstruction and fine color, feather and toe detail may differ from the historical print.",
         "reviewed_source_sha256": "bc152fc148eccf4625e2af7b23762f4f3b79260465a3aee49d9e982f4b97f7b2",
-        "reviewed_pixel_sha256": "e6ac41f99f7a3eba5fb66cfa59301cdc4dc67c6140f5eae56c932fe35a28badc",
-        "reviewed_sha256": "fe20da9984a02c5a9d65900bdf0927b60b70cc7d5cfd0571b198fcea8bfe939c"
+        "reviewed_pixel_sha256": "3ffeb98da988b054a8a09354c995434caebe73ecab98e5dcc4aca1470ed5345d",
+        "reviewed_sha256": "18db3e6cdacbdde1b8f60f4a71187d8048b75ea576aceb796401d00b5c6056cb"
       },
       "source_collection": "fugleramme-north-america-reviewed",
       "source_revision": "4c41f772a0574e4348f6ff722b1acf97d536fc8b",
       "file": "birds/fugleramme-na-tyrannus-tyrannus.png",
       "group": "birds",
-      "description": "Historical bird",
+      "description": "Edited cutout",
       "credit_title": "Louis Agassiz Fuertes · Fugleramme",
-      "attribution": "Louis Agassiz Fuertes; historical source scan via Wikimedia Commons, Biodiversity Heritage Library or Internet Archive; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0.",
-      "changes": "Upstream: historical plate cut and digitally restored for Fugleramme, with a pale paper halo on some figures. FederFunk: lossless RGBA WebP-to-PNG conversion only; no painted, generated or reconstructed anatomy. Composition, resizing and display color conversion occur only at render time.",
-      "prior_file_sha256": "c02945af6a69fc24e7556018bea7b0da263c975582a585057f7ade876d90f6e2"
+      "attribution": "Louis Agassiz Fuertes; historical source scan via Wikimedia Commons, Biodiversity Heritage Library or Internet Archive; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0. FederFunk / chiamaslab, 2026-12-30. AI-assisted background removal with OpenAI image editing. Adaptation under CC BY-SA 4.0.",
+      "changes": "Fugleramme cut out and digitally restored the historical plate. FederFunk made an AI-assisted edit on 2026-12-30. Removed the hanging green perch and cream paper border. Reconstructed the tips of the toes hidden in the plant. Adaptation shared under CC BY-SA 4.0.",
+      "prior_file_sha256": "c02945af6a69fc24e7556018bea7b0da263c975582a585057f7ade876d90f6e2",
+      "subject_geometry": {
+        "sha256": "18db3e6cdacbdde1b8f60f4a71187d8048b75ea576aceb796401d00b5c6056cb",
+        "pixel_sha256": "3ffeb98da988b054a8a09354c995434caebe73ecab98e5dcc4aca1470ed5345d",
+        "size": [
+          1586,
+          992
+        ],
+        "polygons": [],
+        "exclude": [],
+        "review": {
+          "status": "reviewed",
+          "date": "2026-12-30",
+          "scope": "Bird-only alpha after reviewed support removal."
+        }
+      },
+      "edit_method": "AI-assisted support removal"
     },
     {
       "id": "fugleramme-na-falco-peregrinus-2",
       "scientific_name": "Falco peregrinus",
       "common_name": "Peregrine Falcon",
       "title": "von Wright, Svenska Fåglar · Fugleramme",
-      "variant": "von Wright, Svenska Fåglar · single bird",
+      "variant": "Historical illustration · bird only (edited)",
       "creator": "Magnus, Wilhelm and Ferdinand von Wright",
       "date": "1828–1929",
       "rights": "CC BY-SA 4.0",
@@ -4428,37 +3796,53 @@
       "upstream_url": "https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/birds/falco-peregrinus-2.webp",
       "attribution_url": "https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/ATTRIBUTION.md",
       "source_sha256": "f33a6ae9199f13cad88c9619caf1fc86928b94c4d757778b453232ddc083e8a5",
-      "pixel_sha256": "7f762f4ab892051a3ac33b6d1d10cf3ff85a2aa64d3d4ba93d77abb572bd6e04",
-      "sha256": "7eb846ee8fb3c6646445f1f52d43a8b17eb1d1190265229491b42d8c16576e9c",
-      "width": 999,
-      "height": 1200,
+      "pixel_sha256": "81d2af29f7bd0f9b95f5429e7bbad4e11d59b1a1a211cfe8fc3f1304befb8e26",
+      "sha256": "2d0e800ec1fd095aef01f71fc5973444c3b30425ec953ee16665c569ba969412",
+      "width": 1144,
+      "height": 1375,
       "review": {
         "status": "reviewed",
-        "date": "2026-10-18",
-        "species_check": "Pinned upstream manifest at 4c41f772a0574e4348f6ff722b1acf97d536fc8b maps assets/artwork/classic/birds/falco-peregrinus-2.webp to Falco peregrinus; the linked historical source and prepared figure were checked for the reported species.",
-        "orientation": "Single upright falcon in right-facing profile; bill, wings, tail and both feet retained with a small rock base.",
-        "crop": "Single upright falcon in right-facing profile; bill, wings, tail and both feet retained with a small rock base. Paper-composited transparent pixels were reviewed at full size; exactly one bird is visible and no adjacent bird is retained.",
-        "scope": "Individually inspected at full size and on a paper contact sheet against the pinned upstream species mapping and linked historical source. Identity, orientation, number of birds, visible anatomy, perimeter and retained perch or ground were reviewed. Multi-bird alternatives were excluded. This is not a whole-collection approval.",
+        "date": "2026-12-30",
+        "species_check": "Peregrine Falcon. Hooked bill, bold black cheek stripe, dark crown, streaked underparts and yellow feet with black talons.",
+        "orientation": "Upright with head turned back toward the left and wings folded above the tail.",
+        "crop": "Removed the rock ledge, plants and pale border. Separated the splayed yellow toes and black talons from the rock. Bill, plumage and extremities lie inside the transparent canvas.",
+        "scope": "Compared the isolated bird to the installed illustration. AI-assisted reconstruction and fine color, feather and toe detail may differ from the historical print.",
         "reviewed_source_sha256": "f33a6ae9199f13cad88c9619caf1fc86928b94c4d757778b453232ddc083e8a5",
-        "reviewed_pixel_sha256": "7f762f4ab892051a3ac33b6d1d10cf3ff85a2aa64d3d4ba93d77abb572bd6e04",
-        "reviewed_sha256": "7eb846ee8fb3c6646445f1f52d43a8b17eb1d1190265229491b42d8c16576e9c"
+        "reviewed_pixel_sha256": "81d2af29f7bd0f9b95f5429e7bbad4e11d59b1a1a211cfe8fc3f1304befb8e26",
+        "reviewed_sha256": "2d0e800ec1fd095aef01f71fc5973444c3b30425ec953ee16665c569ba969412"
       },
       "source_collection": "fugleramme-north-america-reviewed",
       "source_revision": "4c41f772a0574e4348f6ff722b1acf97d536fc8b",
       "file": "birds/fugleramme-na-falco-peregrinus-2.png",
       "group": "birds",
-      "description": "Historical bird",
+      "description": "Edited cutout",
       "credit_title": "von Wright, Svenska Fåglar · Fugleramme",
-      "attribution": "Magnus, Wilhelm and Ferdinand von Wright; rawpixel digitization; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0.",
-      "changes": "Upstream: historical plate cut and digitally restored for Fugleramme, with a pale paper halo on some figures. FederFunk: lossless RGBA WebP-to-PNG conversion only; no painted, generated or reconstructed anatomy. Composition, resizing and display color conversion occur only at render time.",
-      "prior_file_sha256": "34785036412f72f6b18bba6c16d20e52fbc0b041c842e5527bd85528444b2b6f"
+      "attribution": "Magnus, Wilhelm and Ferdinand von Wright; rawpixel digitization; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0. FederFunk / chiamaslab, 2026-12-30. AI-assisted background removal with OpenAI image editing. Adaptation under CC BY-SA 4.0.",
+      "changes": "Fugleramme cut out and digitally restored the historical plate. FederFunk made an AI-assisted edit on 2026-12-30. Removed the rock ledge, plants and pale border. Separated the splayed yellow toes and black talons from the rock. Adaptation shared under CC BY-SA 4.0.",
+      "prior_file_sha256": "34785036412f72f6b18bba6c16d20e52fbc0b041c842e5527bd85528444b2b6f",
+      "subject_geometry": {
+        "sha256": "2d0e800ec1fd095aef01f71fc5973444c3b30425ec953ee16665c569ba969412",
+        "pixel_sha256": "81d2af29f7bd0f9b95f5429e7bbad4e11d59b1a1a211cfe8fc3f1304befb8e26",
+        "size": [
+          1144,
+          1375
+        ],
+        "polygons": [],
+        "exclude": [],
+        "review": {
+          "status": "reviewed",
+          "date": "2026-12-30",
+          "scope": "Bird-only alpha after reviewed support removal."
+        }
+      },
+      "edit_method": "AI-assisted support removal"
     },
     {
       "id": "fugleramme-na-sitta-carolinensis",
       "scientific_name": "Sitta carolinensis",
       "common_name": "White-breasted Nuthatch",
       "title": "Audubon, Birds of America · Fugleramme",
-      "variant": "Audubon, Birds of America · single bird",
+      "variant": "Historical illustration · bird only (edited)",
       "creator": "John James Audubon; Robert Havell",
       "date": "1829–1838",
       "rights": "CC BY-SA 4.0",
@@ -4467,30 +3851,46 @@
       "upstream_url": "https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/birds/sitta-carolinensis.webp",
       "attribution_url": "https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/ATTRIBUTION.md",
       "source_sha256": "f30c26ba7130f0061b71f15d1150e2daee3a38aead775632f78ac1b39f3e2c75",
-      "pixel_sha256": "bf3b26e2d85565c19180ff4b47e576d1fdd10b0338a821afdb5ad234ae7543a1",
-      "sha256": "8678d60c6b4d3c63edf502479c51746871c3edd1ef6c3e9838f102099d53859a",
-      "width": 1200,
-      "height": 896,
+      "pixel_sha256": "3470481da39d56c52facf50e0bbe610632c08df0857457351393c40ade7e4668",
+      "sha256": "c6b4d05f8a7ca147400cc8c718dc619003a5a87ca3504218eb865629b5772704",
+      "width": 1451,
+      "height": 1084,
       "review": {
         "status": "reviewed",
-        "date": "2026-10-18",
-        "species_check": "Pinned upstream manifest at 4c41f772a0574e4348f6ff722b1acf97d536fc8b maps assets/artwork/classic/birds/sitta-carolinensis.webp to Sitta carolinensis; the linked historical source and prepared figure were checked for the reported species.",
-        "orientation": "Single nuthatch in its natural head-down climbing pose; bill, wings, tail and gripping feet retained with a narrow branch.",
-        "crop": "Single nuthatch in its natural head-down climbing pose; bill, wings, tail and gripping feet retained with a narrow branch. Paper-composited transparent pixels were reviewed at full size; exactly one bird is visible and no adjacent bird is retained.",
-        "scope": "Individually inspected at full size and on a paper contact sheet against the pinned upstream species mapping and linked historical source. Identity, orientation, number of birds, visible anatomy, perimeter and retained perch or ground were reviewed. Multi-bird alternatives were excluded. This is not a whole-collection approval.",
+        "date": "2026-12-30",
+        "species_check": "White-breasted Nuthatch. Black cap, white face and breast, pointed bill, gray wing and rusty undertail with black and white tail markings.",
+        "orientation": "Original inverted clinging pose with bill at lower left and tail at upper right.",
+        "crop": "Removed the lichen-covered horizontal branch. Reconstructed the narrow obscured strip of the neck, breast, underside and toes. Bill, plumage and extremities lie inside the transparent canvas.",
+        "scope": "Compared the isolated bird to the installed illustration. AI-assisted reconstruction and fine color, feather and toe detail may differ from the historical print.",
         "reviewed_source_sha256": "f30c26ba7130f0061b71f15d1150e2daee3a38aead775632f78ac1b39f3e2c75",
-        "reviewed_pixel_sha256": "bf3b26e2d85565c19180ff4b47e576d1fdd10b0338a821afdb5ad234ae7543a1",
-        "reviewed_sha256": "8678d60c6b4d3c63edf502479c51746871c3edd1ef6c3e9838f102099d53859a"
+        "reviewed_pixel_sha256": "3470481da39d56c52facf50e0bbe610632c08df0857457351393c40ade7e4668",
+        "reviewed_sha256": "c6b4d05f8a7ca147400cc8c718dc619003a5a87ca3504218eb865629b5772704"
       },
       "source_collection": "fugleramme-north-america-reviewed",
       "source_revision": "4c41f772a0574e4348f6ff722b1acf97d536fc8b",
       "file": "birds/fugleramme-na-sitta-carolinensis.png",
       "group": "birds",
-      "description": "Historical bird",
+      "description": "Edited cutout",
       "credit_title": "Audubon, Birds of America · Fugleramme",
-      "attribution": "John James Audubon; Robert Havell; courtesy of the John James Audubon Center at Mill Grove, Montgomery County Audubon Collection, and Zebra Publishing; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0.",
-      "changes": "Upstream: historical plate cut and digitally restored for Fugleramme, with a pale paper halo on some figures. FederFunk: lossless RGBA WebP-to-PNG conversion only; no painted, generated or reconstructed anatomy. Composition, resizing and display color conversion occur only at render time.",
-      "prior_file_sha256": "9cea87ff40f6275c005bb27ff7e12af52afa28930c44070182edf6db060a2ea7"
+      "attribution": "John James Audubon; Robert Havell; courtesy of the John James Audubon Center at Mill Grove, Montgomery County Audubon Collection, and Zebra Publishing; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0. FederFunk / chiamaslab, 2026-12-30. AI-assisted background removal with OpenAI image editing. Adaptation under CC BY-SA 4.0.",
+      "changes": "Fugleramme cut out and digitally restored the historical plate. FederFunk made an AI-assisted edit on 2026-12-30. Removed the lichen-covered horizontal branch. Reconstructed the narrow obscured strip of the neck, breast, underside and toes. Adaptation shared under CC BY-SA 4.0.",
+      "prior_file_sha256": "9cea87ff40f6275c005bb27ff7e12af52afa28930c44070182edf6db060a2ea7",
+      "subject_geometry": {
+        "sha256": "c6b4d05f8a7ca147400cc8c718dc619003a5a87ca3504218eb865629b5772704",
+        "pixel_sha256": "3470481da39d56c52facf50e0bbe610632c08df0857457351393c40ade7e4668",
+        "size": [
+          1451,
+          1084
+        ],
+        "polygons": [],
+        "exclude": [],
+        "review": {
+          "status": "reviewed",
+          "date": "2026-12-30",
+          "scope": "Bird-only alpha after reviewed support removal."
+        }
+      },
+      "edit_method": "AI-assisted support removal"
     },
     {
       "id": "pine-siskin-audubon-180-upper",

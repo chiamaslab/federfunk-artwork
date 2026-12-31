@@ -20,13 +20,16 @@ your changes. A credit is welcome even where no permission is required.
 For example, a modified bat study could carry this line
 
 > Yuma Myotis, FederFunk Naturalist (chiamaslab), 2026.
-> [AI-generated illustration](https://github.com/chiamaslab/federfunk-artwork/blob/v1.0.0/bats/yuma-myotis-flight.png)
+> [AI-generated illustration](https://github.com/chiamaslab/federfunk-artwork/blob/v1.1.0/bats/yuma-myotis-flight.png)
 > under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 > Mirrored and resized for an e-paper display.
 
 ## Historical sources
 
-Public-domain illustrations remain public domain. The four historical bat
+Public-domain illustrations remain public domain. The Mountain Chickadee
+and Great Horned Owl cutouts use AI-assisted editing. CC BY 4.0 covers
+any original contributions we can license in these two edits.
+The four historical bat
 cutouts use AI-assisted extraction. The field references for the five new bat
 studies document appearance and taxonomy. Those sources supplied no images.
 
@@ -35,8 +38,8 @@ studies document appearance and taxonomy. Those sources supplied no images.
 - **39 Fugleramme illustrations** carry [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
   Retain the listed artists, digitizers, institutions, restoration credits,
   source links, license and change history. Share adaptations under the same
-  terms. Our Brown Creeper, Greater White-fronted Goose and Ring-necked
-  Pheasant edits are also released under CC BY-SA 4.0.
+  terms. All 25 of our AI-assisted bird cutouts from this collection
+  are released under CC BY-SA 4.0.
 - **Two Allan Brooks scans** from *The birds of California*, plates 15 and 18,
   carry [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). Preserve
   their titles, artist and library credits, source and license links, and
