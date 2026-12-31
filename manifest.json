@@ -777,51 +777,54 @@
       "scientific_name": "Corvus brachyrhynchos",
       "common_name": "American Crow",
       "title": "Audubon, 1827–1838",
-      "variant": "default",
+      "variant": "Historical illustration · bird only (edited)",
       "creator": "John James Audubon",
       "date": "1827–1838",
       "rights": "Public domain",
       "rights_url": "https://commons.wikimedia.org/wiki/File:156_American_Crow.jpg#Licensing",
       "source_url": "https://commons.wikimedia.org/wiki/File:156_American_Crow.jpg",
       "source_sha256": "68cf286505af93a77c479ca26ff08b273de6875201308f4e8c656ba0eabcd40f",
-      "sha256": "1732a8d12e0648a215861883cda25ac6e66aa814be456c876465dd24ec857937",
-      "width": 970,
-      "height": 785,
+      "sha256": "610cf8c03b122bee86c3c1e705ba38c6c3eb518639e56d1e8da99eb48398efde",
+      "width": 1394,
+      "height": 1128,
       "review": {
         "status": "reviewed",
-        "date": "2026-10-14",
-        "species_check": "Audubon plate 156 American Crow; source identification retained, no raven substitution.",
-        "orientation": "Original forward-leaning pose.",
-        "crop": "Individually compared source and cutout composited on paper. Visible toes and second gripping foot restored. Original plant lines crossing the leg remain; the surrounding fruit and foliage are excluded.",
-        "reviewed_sha256": "1732a8d12e0648a215861883cda25ac6e66aa814be456c876465dd24ec857937",
-        "reviewed_pixel_sha256": "a0a2097a6a11d3d10f111fc6aba56dbafb593446606e45c6457fe43553551048"
+        "date": "2026-12-30",
+        "species_check": "American Crow. The dark folded wings, long tail, solid black bill and two differently extended feet correspond to Audubon’s crow.",
+        "orientation": "Leaning forward to the right with the bill lowered, one foot tucked and the other extended.",
+        "crop": "Removed cream and green slivers along the wing, tail, belly and legs. Reconstructed the shin and curled toes where stems and wood had covered them. Bill, tail and extremities fit within the transparent canvas.",
+        "scope": "Compared with the source on a contrasting background and on paper. AI-assisted interpretation can affect feather, bill and foot details.",
+        "reviewed_source_sha256": "68cf286505af93a77c479ca26ff08b273de6875201308f4e8c656ba0eabcd40f",
+        "reviewed_pixel_sha256": "a2ce6756da179deb7292e9c4ee67c0444f078cc986c04a454f387b549660d3cd",
+        "reviewed_sha256": "610cf8c03b122bee86c3c1e705ba38c6c3eb518639e56d1e8da99eb48398efde"
       },
       "subject_geometry": {
-        "sha256": "1732a8d12e0648a215861883cda25ac6e66aa814be456c876465dd24ec857937",
+        "sha256": "610cf8c03b122bee86c3c1e705ba38c6c3eb518639e56d1e8da99eb48398efde",
+        "pixel_sha256": "a2ce6756da179deb7292e9c4ee67c0444f078cc986c04a454f387b549660d3cd",
         "size": [
-          970,
-          785
+          1394,
+          1128
         ],
         "polygons": [],
         "exclude": [],
         "review": {
           "status": "reviewed",
-          "date": "2026-10-14",
-          "method": "Visual review of full prepared RGBA on white; normalized exclusion polygons over visible perches.",
-          "notes": "Reviewed complete bird including visible bill, wings, tail and feet; no substantial external perch remains, so the prepared alpha is the subject mask.",
-          "limitation": "Visible-ink estimate, not biological body area. Anti-aliased edge pixels and small occluded toe/perch boundaries are approximate."
+          "date": "2026-12-30",
+          "scope": "Reviewed the bird silhouette against dark and paper backgrounds."
         }
       },
       "file": "birds/american-crow-audubon.png",
       "group": "birds",
-      "description": "Historical bird",
+      "description": "Edited cutout",
       "credit_title": "Audubon, 1827–1838",
-      "attribution": "John James Audubon. Source via Wikimedia Commons. Preparation by FederFunk Naturalist (chiamaslab), 2026. CC BY 4.0 applies to any original contributions only.",
-      "changes": "FederFunk traced the silhouette, applied an alpha mask, cropped the figure and resized it for display.",
-      "pixel_sha256": "a0a2097a6a11d3d10f111fc6aba56dbafb593446606e45c6457fe43553551048",
+      "attribution": "John James Audubon. Source via Wikimedia Commons. Preparation by FederFunk Naturalist (chiamaslab), 2026. CC BY 4.0 applies to any original contributions only. FederFunk / chiamaslab, 2026-12-30. AI-assisted edge cleanup and support removal with OpenAI image editing. Original contributions shared under CC BY 4.0.",
+      "changes": "FederFunk traced, cropped and resized the source illustration. FederFunk made an AI-assisted edit on 2026-12-30. Removed cream and green slivers along the wing, tail, belly and legs. Reconstructed the shin and curled toes where stems and wood had covered them. Fine details may differ from the print. The historical illustration remains public domain.",
+      "pixel_sha256": "a2ce6756da179deb7292e9c4ee67c0444f078cc986c04a454f387b549660d3cd",
       "contribution_url": "https://github.com/chiamaslab/federfunk-artwork",
       "contribution_rights_url": "https://creativecommons.org/licenses/by/4.0/",
-      "prior_file_sha256": "372ad901cfa9e3f7a196ca7fefcb7c2e7e14fafbc18e4420dbc88f202c5cdcd6"
+      "prior_file_sha256": "372ad901cfa9e3f7a196ca7fefcb7c2e7e14fafbc18e4420dbc88f202c5cdcd6",
+      "pose": "Leaning forward to the right with the bill lowered, one foot tucked and the other extended.",
+      "edit_method": "AI-assisted edge cleanup and support removal"
     },
     {
       "id": "red-breasted-nuthatch-seton",
@@ -1003,7 +1006,7 @@
       "scientific_name": "Spinus psaltria",
       "common_name": "Lesser Goldfinch",
       "title": "Allan Brooks · male, 1923",
-      "variant": "Allan Brooks · male, 1923",
+      "variant": "Allan Brooks · male, 1923 · bird only (edited)",
       "creator": "Allan Brooks; Biodiversity Heritage Library / Smithsonian Libraries (scan)",
       "date": "1923",
       "rights": "CC BY 2.0 (source scan; historical illustration public domain)",
@@ -1011,63 +1014,47 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:The_birds_of_California_%28Plate_18%29_%287699539986%29.jpg",
       "archive_url": "https://www.biodiversitylibrary.org/page/39754137",
       "source_sha256": "4fa37198847b0963a1f3c13530f6c4cc9771dc2b1db4dbc836d771d9c52db762",
-      "sha256": "7405b43b9e6c260b8c916e73cd8081bf056c3fb94c271be53805180aaaad4e2a",
-      "width": 704,
-      "height": 538,
+      "sha256": "7605dbff860621c4e9620477ae5f4c2390a2f9a0db53832aa4f4ee7427f642e9",
+      "width": 1435,
+      "height": 1096,
       "review": {
         "status": "reviewed",
-        "date": "2026-10-14",
-        "species_check": "Brooks plate 18 is identified as Carduelis psaltria, current Spinus psaltria; upper male selected.",
-        "orientation": "Original right-facing perched pose.",
-        "crop": "Individually compared source and cutout composited on paper. Complete bill, wing and tail retained. Original twig crossing the wing and a short perch at the feet remain; no reconstruction of occluded anatomy.",
-        "reviewed_sha256": "7405b43b9e6c260b8c916e73cd8081bf056c3fb94c271be53805180aaaad4e2a",
-        "reviewed_pixel_sha256": "ecb8abe6d0865abe3c320f54cb1916a2dd7dc3173580d7e057bfeab0a8f4e16f"
+        "date": "2026-12-30",
+        "species_check": "Lesser Goldfinch. The male has a dark cap, olive back, yellow breast, short grey bill and pale bars across the dark folded wing.",
+        "orientation": "Right-facing profile with the tail descending to the left.",
+        "crop": "Removed the pale strip on the back, the stem crossing the rump and the twig and paper beneath the belly. Reconstructed parts of the olive feathers and both feet. Bill, tail and extremities fit within the transparent canvas.",
+        "scope": "Compared with the source on a contrasting background and on paper. AI-assisted interpretation can affect feather, bill and foot details.",
+        "reviewed_source_sha256": "4fa37198847b0963a1f3c13530f6c4cc9771dc2b1db4dbc836d771d9c52db762",
+        "reviewed_pixel_sha256": "caee6180cf3659b356207b3edf60c5b03da78b462a6f3356fb15de0e91d0a77f",
+        "reviewed_sha256": "7605dbff860621c4e9620477ae5f4c2390a2f9a0db53832aa4f4ee7427f642e9"
       },
       "subject_geometry": {
-        "sha256": "7405b43b9e6c260b8c916e73cd8081bf056c3fb94c271be53805180aaaad4e2a",
+        "sha256": "7605dbff860621c4e9620477ae5f4c2390a2f9a0db53832aa4f4ee7427f642e9",
+        "pixel_sha256": "caee6180cf3659b356207b3edf60c5b03da78b462a6f3356fb15de0e91d0a77f",
         "size": [
-          704,
-          538
+          1435,
+          1096
         ],
         "polygons": [],
-        "exclude": [
-          [
-            [
-              0.635,
-              0.795
-            ],
-            [
-              0.81,
-              0.95
-            ],
-            [
-              0.82,
-              0.98
-            ],
-            [
-              0.69,
-              0.85
-            ]
-          ]
-        ],
+        "exclude": [],
         "review": {
           "status": "reviewed",
-          "date": "2026-10-14",
-          "method": "Visual review of full prepared RGBA on white; normalized exclusion polygons over visible perches.",
-          "notes": "Exposed brown twig below the foot excluded; small overlapping toes remain in the visible bird mask.",
-          "limitation": "Visible-ink estimate, not biological body area. Anti-aliased edge pixels and small occluded toe/perch boundaries are approximate."
+          "date": "2026-12-30",
+          "scope": "Reviewed the bird silhouette against dark and paper backgrounds."
         }
       },
       "file": "birds/lesser-goldfinch-brooks-male.png",
       "group": "birds",
-      "description": "Historical bird",
+      "description": "Edited cutout",
       "credit_title": "The birds of California, plate 18 · 1923",
-      "attribution": "Allan Brooks; Biodiversity Heritage Library / Smithsonian Libraries, CC BY 2.0. Cropped, masked and resized. Preparation by FederFunk Naturalist (chiamaslab), 2026. CC BY 4.0 applies to any original contributions only.",
-      "changes": "FederFunk traced the silhouette, applied an alpha mask, cropped the figure and resized it for display.",
-      "pixel_sha256": "ecb8abe6d0865abe3c320f54cb1916a2dd7dc3173580d7e057bfeab0a8f4e16f",
+      "attribution": "Allan Brooks; Biodiversity Heritage Library / Smithsonian Libraries, CC BY 2.0. Cropped, masked and resized. Preparation by FederFunk Naturalist (chiamaslab), 2026. CC BY 4.0 applies to any original contributions only. FederFunk / chiamaslab, 2026-12-30. AI-assisted edge cleanup and support removal with OpenAI image editing. Original contributions shared under CC BY 4.0.",
+      "changes": "FederFunk traced, cropped and resized the source illustration. FederFunk made an AI-assisted edit on 2026-12-30. Removed the pale strip on the back, the stem crossing the rump and the twig and paper beneath the belly. Reconstructed parts of the olive feathers and both feet. Fine details may differ from the print. The historical illustration remains public domain. Source scan under CC BY 2.0.",
+      "pixel_sha256": "caee6180cf3659b356207b3edf60c5b03da78b462a6f3356fb15de0e91d0a77f",
       "contribution_url": "https://github.com/chiamaslab/federfunk-artwork",
       "contribution_rights_url": "https://creativecommons.org/licenses/by/4.0/",
-      "prior_file_sha256": "b9dfd07648ab773b1adfaa60844ab45ad6e7db7df2282149a18794e99f64bae5"
+      "prior_file_sha256": "b9dfd07648ab773b1adfaa60844ab45ad6e7db7df2282149a18794e99f64bae5",
+      "pose": "Right-facing profile with the tail descending to the left.",
+      "edit_method": "AI-assisted edge cleanup and support removal"
     },
     {
       "id": "rufous-hummingbird-gould-male",
@@ -2207,7 +2194,7 @@
       "scientific_name": "Haemorhous mexicanus",
       "common_name": "House Finch",
       "title": "Audubon · leaning male · Fugleramme",
-      "variant": "Audubon · leaning male",
+      "variant": "Audubon · leaning male · bird only (edited)",
       "creator": "John James Audubon; Robert Havell",
       "date": "1829–1838",
       "rights": "CC BY-SA 4.0",
@@ -2216,81 +2203,46 @@
       "upstream_url": "https://github.com/arnegiacomo/fugleramme/blob/33b943b41222b980f7bde913f3453028ea401fe7/assets/artwork/classic/birds/haemorhous-mexicanus.webp",
       "attribution_url": "https://github.com/arnegiacomo/fugleramme/blob/33b943b41222b980f7bde913f3453028ea401fe7/assets/artwork/classic/ATTRIBUTION.md",
       "source_sha256": "ebe620c710251f9eb7c665323f681c69c64827020385d6ad539b1627fe01e679",
-      "pixel_sha256": "5a7a30fa280b04ae88b72a5009b969adbd944e096d549b90f032715f7b42bc54",
-      "sha256": "7bea379423dc94436490a2d7eb410fdec5d52d17f793240707bddaa43309f8ea",
-      "width": 1200,
-      "height": 598,
+      "pixel_sha256": "c28431d3922cf98bf43cc7c7e0033d771072e6d3fe572c13f698c0ee06c93e44",
+      "sha256": "6538ae9856f7d1cf992cb2a3e0c61fa4555f831b36ef612dcb007544bd4a3a2b",
+      "width": 1776,
+      "height": 886,
       "subject_geometry": {
-        "pixel_sha256": "5a7a30fa280b04ae88b72a5009b969adbd944e096d549b90f032715f7b42bc54",
+        "sha256": "6538ae9856f7d1cf992cb2a3e0c61fa4555f831b36ef612dcb007544bd4a3a2b",
+        "pixel_sha256": "c28431d3922cf98bf43cc7c7e0033d771072e6d3fe572c13f698c0ee06c93e44",
         "size": [
-          1200,
-          598
+          1776,
+          886
         ],
         "polygons": [],
-        "exclude": [
-          [
-            [
-              0.155,
-              0.8
-            ],
-            [
-              0.165,
-              0.84
-            ],
-            [
-              0.22,
-              0.87
-            ],
-            [
-              0.23,
-              0.85
-            ]
-          ],
-          [
-            [
-              0.285,
-              0.855
-            ],
-            [
-              0.46,
-              0.89
-            ],
-            [
-              0.46,
-              0.92
-            ],
-            [
-              0.275,
-              0.89
-            ]
-          ]
-        ],
+        "exclude": [],
         "review": {
           "status": "reviewed",
-          "date": "2026-10-14",
-          "notes": "Traced the visible bird against the full prepared image; external leaves and perch excluded. Small toe/perch boundaries and paper halo are approximate. Geometry changes measurement only."
+          "date": "2026-12-30",
+          "scope": "Reviewed the bird silhouette against dark and paper backgrounds."
         }
       },
       "review": {
         "status": "reviewed",
-        "date": "2026-10-14",
-        "species_check": "Red-breasted finch second from top in Audubon plate 424, labelled Crimson-fronted Finch (Fringilla frontalis); matches historical House Finch figure, not blue Lazuli Finch above.",
-        "orientation": "Original right-facing leaning/feeding pose, both feet on twig.",
-        "crop": "Bill, wings, tail and feet match original. Short twig retained; other species and long botanical stems excluded upstream.",
-        "scope": "Individually compared pinned upstream cutout on white with the linked complete historical plate. Identity, orientation, visible anatomy, number of birds, perimeter and retained perch reviewed. This is not a whole-library approval.",
+        "date": "2026-12-30",
+        "species_check": "House Finch. The male has a red head and breast, streaked pale flanks, pink rump and brown wings with light edging.",
+        "orientation": "Low right-facing lean with a raised folded wing and the tail pointing left.",
+        "crop": "Removed the pale paper border and the twig across both feet. Separated the toes and restored the claw outlines. Bill, tail and extremities fit within the transparent canvas.",
+        "scope": "Compared with the source on a contrasting background and on paper. AI-assisted interpretation can affect feather, bill and foot details.",
         "reviewed_source_sha256": "ebe620c710251f9eb7c665323f681c69c64827020385d6ad539b1627fe01e679",
-        "reviewed_pixel_sha256": "5a7a30fa280b04ae88b72a5009b969adbd944e096d549b90f032715f7b42bc54",
-        "reviewed_sha256": "7bea379423dc94436490a2d7eb410fdec5d52d17f793240707bddaa43309f8ea"
+        "reviewed_pixel_sha256": "c28431d3922cf98bf43cc7c7e0033d771072e6d3fe572c13f698c0ee06c93e44",
+        "reviewed_sha256": "6538ae9856f7d1cf992cb2a3e0c61fa4555f831b36ef612dcb007544bd4a3a2b"
       },
       "source_collection": "fugleramme-classic-reviewed",
       "source_revision": "33b943b41222b980f7bde913f3453028ea401fe7",
       "file": "birds/fugleramme-haemorhous-mexicanus.png",
       "group": "birds",
-      "description": "Historical bird",
+      "description": "Edited cutout",
       "credit_title": "Audubon · leaning male · Fugleramme",
-      "attribution": "John James Audubon; Robert Havell; historical plate, cutout and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Courtesy of the John James Audubon Center at Mill Grove, Montgomery County Audubon Collection, and Zebra Publishing. Prepared artwork: CC BY-SA 4.0.",
-      "changes": "Upstream: historical plate cut and digitally restored for Fugleramme, with paper halo. Federfunk: lossless RGBA WebP-to-PNG conversion only; no new painted, generated or reconstructed anatomy. Composition, resizing and optional display color conversion occur only at render time.",
-      "prior_file_sha256": "7307dc78f0ec9f4a5dbb920b69ceddf39d58904e6b8d60549ac349f85e764c15"
+      "attribution": "John James Audubon; Robert Havell; historical plate, cutout and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Courtesy of the John James Audubon Center at Mill Grove, Montgomery County Audubon Collection, and Zebra Publishing. Prepared artwork: CC BY-SA 4.0. FederFunk / chiamaslab, 2026-12-30. AI-assisted edge cleanup and support removal with OpenAI image editing. Adaptation under CC BY-SA 4.0.",
+      "changes": "Fugleramme cut out and digitally restored the historical illustration. FederFunk made an AI-assisted edit on 2026-12-30. Removed the pale paper border and the twig across both feet. Separated the toes and restored the claw outlines. Fine details may differ from the print. Adaptation shared under CC BY-SA 4.0.",
+      "prior_file_sha256": "7307dc78f0ec9f4a5dbb920b69ceddf39d58904e6b8d60549ac349f85e764c15",
+      "edit_method": "AI-assisted edge cleanup and support removal"
     },
     {
       "id": "fugleramme-piranga-ludoviciana",
@@ -2870,7 +2822,7 @@
       "scientific_name": "Tachycineta thalassina",
       "common_name": "Violet-green Swallow",
       "title": "Audubon, Birds of America · Fugleramme",
-      "variant": "Audubon, Birds of America · single bird",
+      "variant": "Historical illustration · bird only (edited)",
       "creator": "John James Audubon; Robert Havell",
       "date": "1829–1838",
       "rights": "CC BY-SA 4.0",
@@ -2879,30 +2831,46 @@
       "upstream_url": "https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/birds/tachycineta-thalassina.webp",
       "attribution_url": "https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/ATTRIBUTION.md",
       "source_sha256": "0183eeee1561535f7f6c8b16f0131ec308aef374769c99c72dfc7285d764d55f",
-      "pixel_sha256": "32d7f0f700c798d7516fc078227ea1d56ce12cc38651f8d819859c320837dbd0",
-      "sha256": "78fefa847d981dd5e0a4692dec2a00340fe1dbc5f4d9ad6aebbd4d25eb888155",
-      "width": 1009,
-      "height": 1054,
+      "pixel_sha256": "6a2918a3ba6b8c1e18382733e4687441cf6d41e2bec14da8b3bd5a7252272999",
+      "sha256": "324e2026a64cee0e1271a06931f8dabfb8a7f0f8557925ecef0511d3bfcc1128",
+      "width": 1227,
+      "height": 1282,
       "review": {
         "status": "reviewed",
-        "date": "2026-10-18",
-        "species_check": "Pinned upstream manifest at 4c41f772a0574e4348f6ff722b1acf97d536fc8b maps assets/artwork/classic/birds/tachycineta-thalassina.webp to Tachycineta thalassina; the linked historical source and prepared figure were checked for the reported species.",
-        "orientation": "Single swallow in flight in the original steep banking pose; head, both wings, body and forked tail are complete.",
-        "crop": "Single swallow in flight in the original steep banking pose; head, both wings, body and forked tail are complete. Paper-composited transparent pixels were reviewed at full size; exactly one bird is visible and no adjacent bird is retained.",
-        "scope": "Individually inspected at full size and on a paper contact sheet against the pinned upstream species mapping and linked historical source. Identity, orientation, number of birds, visible anatomy, perimeter and retained perch or ground were reviewed. Multi-bird alternatives were excluded. This is not a whole-collection approval.",
+        "date": "2026-12-30",
+        "species_check": "Violet-green Swallow. The steeply banking swallow has swept wings, a green back, violet shoulders, a white cheek and a forked tail.",
+        "orientation": "Dorsal flight view with the head at lower left and both wings spread upward.",
+        "crop": "Removed the pale paper outline and stray horizontal lines. Kept the natural white cheek, throat and flank separate from the transparent surroundings. Bill, tail and extremities fit within the transparent canvas.",
+        "scope": "Compared with the source on a contrasting background and on paper. AI-assisted interpretation can affect feather, bill and foot details.",
         "reviewed_source_sha256": "0183eeee1561535f7f6c8b16f0131ec308aef374769c99c72dfc7285d764d55f",
-        "reviewed_pixel_sha256": "32d7f0f700c798d7516fc078227ea1d56ce12cc38651f8d819859c320837dbd0",
-        "reviewed_sha256": "78fefa847d981dd5e0a4692dec2a00340fe1dbc5f4d9ad6aebbd4d25eb888155"
+        "reviewed_pixel_sha256": "6a2918a3ba6b8c1e18382733e4687441cf6d41e2bec14da8b3bd5a7252272999",
+        "reviewed_sha256": "324e2026a64cee0e1271a06931f8dabfb8a7f0f8557925ecef0511d3bfcc1128"
       },
       "source_collection": "fugleramme-north-america-reviewed",
       "source_revision": "4c41f772a0574e4348f6ff722b1acf97d536fc8b",
       "file": "birds/fugleramme-na-tachycineta-thalassina.png",
       "group": "birds",
-      "description": "Historical bird",
+      "description": "Edited cutout",
       "credit_title": "Audubon, Birds of America · Fugleramme",
-      "attribution": "John James Audubon; Robert Havell; courtesy of the John James Audubon Center at Mill Grove, Montgomery County Audubon Collection, and Zebra Publishing; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0.",
-      "changes": "Upstream: historical plate cut and digitally restored for Fugleramme, with a pale paper halo on some figures. FederFunk: lossless RGBA WebP-to-PNG conversion only; no painted, generated or reconstructed anatomy. Composition, resizing and display color conversion occur only at render time.",
-      "prior_file_sha256": "4556df2edf4d9a3c455bdbed89b232ed578e2b84a7763849e72b7650df2b9b17"
+      "attribution": "John James Audubon; Robert Havell; courtesy of the John James Audubon Center at Mill Grove, Montgomery County Audubon Collection, and Zebra Publishing; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0. FederFunk / chiamaslab, 2026-12-30. AI-assisted edge cleanup with OpenAI image editing. Adaptation under CC BY-SA 4.0.",
+      "changes": "Fugleramme cut out and digitally restored the historical illustration. FederFunk made an AI-assisted edit on 2026-12-30. Removed the pale paper outline and stray horizontal lines. Kept the natural white cheek, throat and flank separate from the transparent surroundings. Fine details may differ from the print. Adaptation shared under CC BY-SA 4.0.",
+      "prior_file_sha256": "4556df2edf4d9a3c455bdbed89b232ed578e2b84a7763849e72b7650df2b9b17",
+      "subject_geometry": {
+        "sha256": "324e2026a64cee0e1271a06931f8dabfb8a7f0f8557925ecef0511d3bfcc1128",
+        "pixel_sha256": "6a2918a3ba6b8c1e18382733e4687441cf6d41e2bec14da8b3bd5a7252272999",
+        "size": [
+          1227,
+          1282
+        ],
+        "polygons": [],
+        "exclude": [],
+        "review": {
+          "status": "reviewed",
+          "date": "2026-12-30",
+          "scope": "Reviewed the bird silhouette against dark and paper backgrounds."
+        }
+      },
+      "edit_method": "AI-assisted edge cleanup"
     },
     {
       "id": "fugleramme-na-selasphorus-platycercus",
@@ -3356,7 +3324,7 @@
       "scientific_name": "Corthylio calendula",
       "common_name": "Ruby-crowned Kinglet",
       "title": "Audubon, Birds of America · Fugleramme",
-      "variant": "Audubon, Birds of America · single bird",
+      "variant": "Historical illustration · bird only (edited)",
       "creator": "John James Audubon; Robert Havell",
       "date": "1829–1838",
       "rights": "CC BY-SA 4.0",
@@ -3365,30 +3333,46 @@
       "upstream_url": "https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/birds/corthylio-calendula.webp",
       "attribution_url": "https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/ATTRIBUTION.md",
       "source_sha256": "dfdf37ac48f15e257b200cc0780583adee8dba306a41c940439ae13acc62051a",
-      "pixel_sha256": "f655ab36698c9c1fc4a9ec4d0982f2525990af8c65c803b33626b1bb7b1b2d43",
-      "sha256": "9e08503a62fa748c973e7ebda24f0114c221ceaa47beafe00ae22f5151722c2e",
-      "width": 664,
-      "height": 413,
+      "pixel_sha256": "f6519d0f70c1ec3087a7a1cfff396b7a49574d14bca2911a30687a14ec9dbace",
+      "sha256": "173c039405b88164c4343752c69a35b00c806f7b8897c415e72bf3eaca60f8af",
+      "width": 1591,
+      "height": 989,
       "review": {
         "status": "reviewed",
-        "date": "2026-10-18",
-        "species_check": "Pinned upstream manifest at 4c41f772a0574e4348f6ff722b1acf97d536fc8b maps assets/artwork/classic/birds/corthylio-calendula.webp to Corthylio calendula; the linked historical source and prepared figure were checked for the reported species.",
-        "orientation": "Single kinglet in right-facing profile; bill, raised ruby crown, wings, tail and both feet retained on a narrow twig.",
-        "crop": "Single kinglet in right-facing profile; bill, raised ruby crown, wings, tail and both feet retained on a narrow twig. Paper-composited transparent pixels were reviewed at full size; exactly one bird is visible and no adjacent bird is retained.",
-        "scope": "Individually inspected at full size and on a paper contact sheet against the pinned upstream species mapping and linked historical source. Identity, orientation, number of birds, visible anatomy, perimeter and retained perch or ground were reviewed. Multi-bird alternatives were excluded. This is not a whole-collection approval.",
+        "date": "2026-12-30",
+        "species_check": "Ruby-crowned Kinglet. The vivid ruby crown, olive back, thin pointed bill and gold-edged dark wings match the Audubon figure.",
+        "orientation": "Overhead view angled up to the right with the tail extending left.",
+        "crop": "Removed the cream margin and twig. Restored the slim diagonal leg and the visible toes against the pale belly. Bill, tail and extremities fit within the transparent canvas.",
+        "scope": "Compared with the source on a contrasting background and on paper. AI-assisted interpretation can affect feather, bill and foot details.",
         "reviewed_source_sha256": "dfdf37ac48f15e257b200cc0780583adee8dba306a41c940439ae13acc62051a",
-        "reviewed_pixel_sha256": "f655ab36698c9c1fc4a9ec4d0982f2525990af8c65c803b33626b1bb7b1b2d43",
-        "reviewed_sha256": "9e08503a62fa748c973e7ebda24f0114c221ceaa47beafe00ae22f5151722c2e"
+        "reviewed_pixel_sha256": "f6519d0f70c1ec3087a7a1cfff396b7a49574d14bca2911a30687a14ec9dbace",
+        "reviewed_sha256": "173c039405b88164c4343752c69a35b00c806f7b8897c415e72bf3eaca60f8af"
       },
       "source_collection": "fugleramme-north-america-reviewed",
       "source_revision": "4c41f772a0574e4348f6ff722b1acf97d536fc8b",
       "file": "birds/fugleramme-na-corthylio-calendula.png",
       "group": "birds",
-      "description": "Historical bird",
+      "description": "Edited cutout",
       "credit_title": "Audubon, Birds of America · Fugleramme",
-      "attribution": "John James Audubon; Robert Havell; courtesy of the John James Audubon Center at Mill Grove, Montgomery County Audubon Collection, and Zebra Publishing; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0.",
-      "changes": "Upstream: historical plate cut and digitally restored for Fugleramme, with a pale paper halo on some figures. FederFunk: lossless RGBA WebP-to-PNG conversion only; no painted, generated or reconstructed anatomy. Composition, resizing and display color conversion occur only at render time.",
-      "prior_file_sha256": "244a5168d7a5d589a35a25d0f92c7536cac29986ffeb320134b22d7739a40e09"
+      "attribution": "John James Audubon; Robert Havell; courtesy of the John James Audubon Center at Mill Grove, Montgomery County Audubon Collection, and Zebra Publishing; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0. FederFunk / chiamaslab, 2026-12-30. AI-assisted edge cleanup and support removal with OpenAI image editing. Adaptation under CC BY-SA 4.0.",
+      "changes": "Fugleramme cut out and digitally restored the historical illustration. FederFunk made an AI-assisted edit on 2026-12-30. Removed the cream margin and twig. Restored the slim diagonal leg and the visible toes against the pale belly. Fine details may differ from the print. Adaptation shared under CC BY-SA 4.0.",
+      "prior_file_sha256": "244a5168d7a5d589a35a25d0f92c7536cac29986ffeb320134b22d7739a40e09",
+      "subject_geometry": {
+        "sha256": "173c039405b88164c4343752c69a35b00c806f7b8897c415e72bf3eaca60f8af",
+        "pixel_sha256": "f6519d0f70c1ec3087a7a1cfff396b7a49574d14bca2911a30687a14ec9dbace",
+        "size": [
+          1591,
+          989
+        ],
+        "polygons": [],
+        "exclude": [],
+        "review": {
+          "status": "reviewed",
+          "date": "2026-12-30",
+          "scope": "Reviewed the bird silhouette against dark and paper backgrounds."
+        }
+      },
+      "edit_method": "AI-assisted edge cleanup and support removal"
     },
     {
       "id": "fugleramme-na-psaltriparus-minimus-2",
@@ -3434,7 +3418,7 @@
       "scientific_name": "Pinicola enucleator",
       "common_name": "Pine Grosbeak",
       "title": "von Wright, Svenska Fåglar · Fugleramme",
-      "variant": "von Wright, Svenska Fåglar · single bird",
+      "variant": "Historical illustration · bird only (edited)",
       "creator": "Magnus, Wilhelm and Ferdinand von Wright",
       "date": "1828–1929",
       "rights": "CC BY-SA 4.0",
@@ -3443,30 +3427,46 @@
       "upstream_url": "https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/birds/pinicola-enucleator-2.webp",
       "attribution_url": "https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/ATTRIBUTION.md",
       "source_sha256": "16c2c8e2b50edb4ae79f1e0caa520b6b89f4171de7fb65f52d7a942000435709",
-      "pixel_sha256": "1a13d6228d5ab3dbc15046f610408f6a59aa631646d738b0e677301a68cdfb0f",
-      "sha256": "1883778ab7b1b20c5473544c0e9fd704cb886acfe109594ec916bdffaf322ad6",
-      "width": 1193,
-      "height": 1013,
+      "pixel_sha256": "7668062743b3f3d926a0ddce38a56088b42db122977b619fc4a36792e4a04a12",
+      "sha256": "1d6eaa0f0a537bcd81ec5a8977d2ba68f499acbb252a884f8267ec187a9d4c09",
+      "width": 1361,
+      "height": 1156,
       "review": {
         "status": "reviewed",
-        "date": "2026-10-18",
-        "species_check": "Pinned upstream manifest at 4c41f772a0574e4348f6ff722b1acf97d536fc8b maps assets/artwork/classic/birds/pinicola-enucleator-2.webp to Pinicola enucleator; the linked historical source and prepared figure were checked for the reported species.",
-        "orientation": "Single female-type grosbeak in left-facing profile; bill, wings, tail and both feet retained on a short branch.",
-        "crop": "Single female-type grosbeak in left-facing profile; bill, wings, tail and both feet retained on a short branch. Paper-composited transparent pixels were reviewed at full size; exactly one bird is visible and no adjacent bird is retained.",
-        "scope": "Individually inspected at full size and on a paper contact sheet against the pinned upstream species mapping and linked historical source. Identity, orientation, number of birds, visible anatomy, perimeter and retained perch or ground were reviewed. Multi-bird alternatives were excluded. This is not a whole-collection approval.",
+        "date": "2026-12-30",
+        "species_check": "Pine Grosbeak. The mottled russet head and breast, heavy dark bill, white wing bars and long tail match the von Wright figure.",
+        "orientation": "Left-facing profile with the long tail angled down to the right.",
+        "crop": "Removed the broad ivory border, diagonal stalk and paper around the feet. Reconstructed the exposed claws and kept the pale wing bars. Bill, tail and extremities fit within the transparent canvas.",
+        "scope": "Compared with the source on a contrasting background and on paper. AI-assisted interpretation can affect feather, bill and foot details.",
         "reviewed_source_sha256": "16c2c8e2b50edb4ae79f1e0caa520b6b89f4171de7fb65f52d7a942000435709",
-        "reviewed_pixel_sha256": "1a13d6228d5ab3dbc15046f610408f6a59aa631646d738b0e677301a68cdfb0f",
-        "reviewed_sha256": "1883778ab7b1b20c5473544c0e9fd704cb886acfe109594ec916bdffaf322ad6"
+        "reviewed_pixel_sha256": "7668062743b3f3d926a0ddce38a56088b42db122977b619fc4a36792e4a04a12",
+        "reviewed_sha256": "1d6eaa0f0a537bcd81ec5a8977d2ba68f499acbb252a884f8267ec187a9d4c09"
       },
       "source_collection": "fugleramme-north-america-reviewed",
       "source_revision": "4c41f772a0574e4348f6ff722b1acf97d536fc8b",
       "file": "birds/fugleramme-na-pinicola-enucleator-2.png",
       "group": "birds",
-      "description": "Historical bird",
+      "description": "Edited cutout",
       "credit_title": "von Wright, Svenska Fåglar · Fugleramme",
-      "attribution": "Magnus, Wilhelm and Ferdinand von Wright; rawpixel digitization; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0.",
-      "changes": "Upstream: historical plate cut and digitally restored for Fugleramme, with a pale paper halo on some figures. FederFunk: lossless RGBA WebP-to-PNG conversion only; no painted, generated or reconstructed anatomy. Composition, resizing and display color conversion occur only at render time.",
-      "prior_file_sha256": "0105d64ee4b86d7f1af156e11603714bb764f35c278244f121407d6b8f37c74f"
+      "attribution": "Magnus, Wilhelm and Ferdinand von Wright; rawpixel digitization; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0. FederFunk / chiamaslab, 2026-12-30. AI-assisted edge cleanup and support removal with OpenAI image editing. Adaptation under CC BY-SA 4.0.",
+      "changes": "Fugleramme cut out and digitally restored the historical illustration. FederFunk made an AI-assisted edit on 2026-12-30. Removed the broad ivory border, diagonal stalk and paper around the feet. Reconstructed the exposed claws and kept the pale wing bars. Fine details may differ from the print. Adaptation shared under CC BY-SA 4.0.",
+      "prior_file_sha256": "0105d64ee4b86d7f1af156e11603714bb764f35c278244f121407d6b8f37c74f",
+      "subject_geometry": {
+        "sha256": "1d6eaa0f0a537bcd81ec5a8977d2ba68f499acbb252a884f8267ec187a9d4c09",
+        "pixel_sha256": "7668062743b3f3d926a0ddce38a56088b42db122977b619fc4a36792e4a04a12",
+        "size": [
+          1361,
+          1156
+        ],
+        "polygons": [],
+        "exclude": [],
+        "review": {
+          "status": "reviewed",
+          "date": "2026-12-30",
+          "scope": "Reviewed the bird silhouette against dark and paper backgrounds."
+        }
+      },
+      "edit_method": "AI-assisted edge cleanup and support removal"
     },
     {
       "id": "fugleramme-na-thryomanes-bewickii",
@@ -5336,7 +5336,7 @@
       "scientific_name": "Porzana carolina",
       "common_name": "Sora",
       "title": "Audubon · Sora · Female · walking left",
-      "variant": "Female · walking left",
+      "variant": "Female · walking left · bird only (edited)",
       "creator": "John James Audubon",
       "date": "1827–1838",
       "rights": "Public domain",
@@ -5344,761 +5344,48 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:233_Sora_or_Rail.jpg",
       "attribution_url": "https://commons.wikimedia.org/wiki/File:233_Sora_or_Rail.jpg",
       "source_sha256": "df4314d8e527a583357dbf31bba0f237e5ea5ef7d3a5a0fd3e08ade4ed5ca8b3",
-      "pixel_sha256": "3981dcd56ab93b91ba2d2202ade1768eec2a68aeedb1adacf70726572259e913",
-      "sha256": "39b9ba03e12186f25f67c23c41582d7fc9265be6918ba60b4ff68df259b94858",
-      "width": 1400,
-      "height": 986,
+      "pixel_sha256": "dc0a43afc407efd283a95adae1855b7cbb02e51e1108f5df335768affae1520a",
+      "sha256": "50a7f2037661fd21b9210f16437ec27508f93fd15c711872dead87a8b0895ea8",
+      "width": 1494,
+      "height": 1053,
       "subject_geometry": {
+        "sha256": "50a7f2037661fd21b9210f16437ec27508f93fd15c711872dead87a8b0895ea8",
+        "pixel_sha256": "dc0a43afc407efd283a95adae1855b7cbb02e51e1108f5df335768affae1520a",
         "size": [
-          1400,
-          986
+          1494,
+          1053
         ],
-        "polygons": [
-          [
-            [
-              0.0006242532855436516,
-              0.1689478150190921
-            ],
-            [
-              0.015232974910394265,
-              0.14819261773440814
-            ],
-            [
-              0.03913978494623655,
-              0.12366991938905379
-            ],
-            [
-              0.06437574671445631,
-              0.10480271531607994
-            ],
-            [
-              0.08562425328554363,
-              0.07650403054730577
-            ],
-            [
-              0.10820489844683406,
-              0.06329656342808639
-            ],
-            [
-              0.13742234169653528,
-              0.05763682647433193
-            ],
-            [
-              0.15070489844683405,
-              0.06329656342808639
-            ],
-            [
-              0.16398745519713254,
-              0.07273228680526105
-            ],
-            [
-              0.17726702508960568,
-              0.08782350445481545
-            ],
-            [
-              0.1878942652329748,
-              0.10291472210436983
-            ],
-            [
-              0.20117383512544795,
-              0.12178192617734407
-            ],
-            [
-              0.2184408602150538,
-              0.13498939329656345
-            ],
-            [
-              0.23172341696535256,
-              0.14442087399236303
-            ],
-            [
-              0.24633213859020317,
-              0.15008061094611785
-            ],
-            [
-              0.26758363201911584,
-              0.15574034789987268
-            ],
-            [
-              0.28750597371565106,
-              0.1595120916419178
-            ],
-            [
-              0.3140681003584229,
-              0.16517182859567264
-            ],
-            [
-              0.3472729988052569,
-              0.16705982180738235
-            ],
-            [
-              0.38047491039426523,
-              0.16517182859567264
-            ],
-            [
-              0.4070400238948627,
-              0.16328807806533724
-            ],
-            [
-              0.42696236559139794,
-              0.1595120916419178
-            ],
-            [
-              0.4389157706093189,
-              0.15574034789987268
-            ],
-            [
-              0.4508691756272402,
-              0.1406491302503183
-            ],
-            [
-              0.4668070489844683,
-              0.12932965634280863
-            ],
-            [
-              0.485400238948626,
-              0.12366991938905379
-            ],
-            [
-              0.5066517323775389,
-              0.12366991938905379
-            ],
-            [
-              0.527900238948626,
-              0.12555366991938918
-            ],
-            [
-              0.5531362007168458,
-              0.131213406873144
-            ],
-            [
-              0.5730585424133813,
-              0.13876113703860857
-            ],
-            [
-              0.5929808841099165,
-              0.14630886720407313
-            ],
-            [
-              0.6129032258064516,
-              0.15574034789987268
-            ],
-            [
-              0.6381391875746714,
-              0.16705982180738235
-            ],
-            [
-              0.6620459976105136,
-              0.17083156554942708
-            ],
-            [
-              0.6859528076463559,
-              0.17649130250318193
-            ],
-            [
-              0.7138440860215053,
-              0.17649130250318193
-            ],
-            [
-              0.7390770609318997,
-              0.1746075519728469
-            ],
-            [
-              0.7616577060931898,
-              0.1689478150190921
-            ],
-            [
-              0.7988440860215053,
-              0.13498939329656345
-            ],
-            [
-              0.8347043010752688,
-              0.09725498515061501
-            ],
-            [
-              0.8732228195937873,
-              0.06329656342808639
-            ],
-            [
-              0.9077538829151732,
-              0.034997878659312594
-            ],
-            [
-              0.9436140979689368,
-              0.0010394569367839703
-            ],
-            [
-              0.9276762246117084,
-              0.04254560882477715
-            ],
-            [
-              0.9011140979689367,
-              0.09537123462028001
-            ],
-            [
-              0.8732228195937873,
-              0.13876113703860857
-            ],
-            [
-              0.850642174432497,
-              0.16328807806533724
-            ],
-            [
-              0.9037694145758661,
-              0.1123504454815445
-            ],
-            [
-              0.9250209080047791,
-              0.09348324140857028
-            ],
-            [
-              0.9143936678614099,
-              0.131213406873144
-            ],
-            [
-              0.8944713261648745,
-              0.17649130250318193
-            ],
-            [
-              0.8679091995221028,
-              0.2198854476028852
-            ],
-            [
-              0.8493160095579451,
-              0.2632753500212134
-            ],
-            [
-              0.845331541218638,
-              0.2783665676707678
-            ],
-            [
-              0.857284946236559,
-              0.28968604157827743
-            ],
-            [
-              0.8705645161290322,
-              0.30289350869749687
-            ],
-            [
-              0.8586111111111111,
-              0.33119219346627066
-            ],
-            [
-              0.8280645161290322,
-              0.3859015697921085
-            ],
-            [
-              0.8041577060931899,
-              0.3991090369113279
-            ],
-            [
-              0.8015023894862605,
-              0.45193466270683075
-            ],
-            [
-              0.8041577060931899,
-              0.5141917691981331
-            ],
-            [
-              0.8054868578255676,
-              0.5594696648281714
-            ],
-            [
-              0.8519713261648745,
-              0.5915400933389904
-            ],
-            [
-              0.8758781362007168,
-              0.625498515061519
-            ],
-            [
-              0.8639247311827957,
-              0.6405897327110733
-            ],
-            [
-              0.8333781362007168,
-              0.6217267713194738
-            ],
-            [
-              0.796188769414576,
-              0.5839923631735258
-            ],
-            [
-              0.7736111111111111,
-              0.5764488756894356
-            ],
-            [
-              0.7377508960573476,
-              0.5575816716164617
-            ],
-            [
-              0.6979062126642772,
-              0.5481501909206618
-            ],
-            [
-              0.6500925925925927,
-              0.5443742044972423
-            ],
-            [
-              0.5996206690561529,
-              0.5406024607551972
-            ],
-            [
-              0.5757138590203106,
-              0.5443742044972423
-            ],
-            [
-              0.5863410991636797,
-              0.5896521001272806
-            ],
-            [
-              0.5903255675029868,
-              0.6236105218498093
-            ],
-            [
-              0.5796983273596177,
-              0.6368179889690282
-            ],
-            [
-              0.5637604540023896,
-              0.6217267713194738
-            ],
-            [
-              0.5531362007168458,
-              0.5858803563852355
-            ],
-            [
-              0.5411827956989248,
-              0.542490453966907
-            ],
-            [
-              0.5066517323775389,
-              0.5273949936359779
-            ],
-            [
-              0.4668070489844683,
-              0.5141917691981331
-            ],
-            [
-              0.42961768219832724,
-              0.5009843020789138
-            ],
-            [
-              0.4003972520908004,
-              0.4783453542638948
-            ],
-            [
-              0.3671953405017921,
-              0.45193466270683075
-            ],
-            [
-              0.33399044205495815,
-              0.4179762409843021
-            ],
-            [
-              0.29414575866188775,
-              0.3764700890963089
-            ],
-            [
-              0.2543010752688171,
-              0.33308018667798034
-            ],
-            [
-              0.21445639187574672,
-              0.2953457785320323
-            ],
-            [
-              0.19453405017921152,
-              0.27082308018667794
-            ],
-            [
-              0.17461170848267632,
-              0.25195587611370374
-            ],
-            [
-              0.15468936678614087,
-              0.2349766652524396
-            ],
-            [
-              0.14008064516129026,
-              0.22931692829868477
-            ],
-            [
-              0.12148446833930691,
-              0.2161094611794654
-            ],
-            [
-              0.10820489844683406,
-              0.21233771743742028
-            ],
-            [
-              0.09359318996415782,
-              0.18781077641069158
-            ],
-            [
-              0.08163978494623654,
-              0.1746075519728469
-            ],
-            [
-              0.08031362007168469,
-              0.15196860415782756
-            ],
-            [
-              0.0882825567502986,
-              0.14819261773440814
-            ],
-            [
-              0.08429808841099151,
-              0.13498939329656345
-            ],
-            [
-              0.06304659498207883,
-              0.14442087399236303
-            ],
-            [
-              0.03913978494623655,
-              0.15385235468816297
-            ]
-          ],
-          [
-            [
-              0.5664187574671445,
-              0.6217267713194738
-            ],
-            [
-              0.5836827956989248,
-              0.6236105218498093
-            ],
-            [
-              0.577043010752688,
-              0.6387059821807384
-            ],
-            [
-              0.5425119474313023,
-              0.6613449299957573
-            ],
-            [
-              0.5000089605734767,
-              0.6877556215528213
-            ],
-            [
-              0.46016427718040626,
-              0.7103945693678403
-            ],
-            [
-              0.442900238948626,
-              0.7443529910903689
-            ],
-            [
-              0.42696236559139794,
-              0.7858591429783625
-            ],
-            [
-              0.40571087216248497,
-              0.8386805260924907
-            ],
-            [
-              0.41102449223416954,
-              0.8047221043699616
-            ],
-            [
-              0.4243040621266427,
-              0.7613322019516334
-            ],
-            [
-              0.440241935483871,
-              0.7254857870173951
-            ],
-            [
-              0.4136798088410992,
-              0.7292617734408146
-            ],
-            [
-              0.3658661887694146,
-              0.748124734832414
-            ],
-            [
-              0.3060991636798088,
-              0.7669919389053883
-            ],
-            [
-              0.2635991636798088,
-              0.7820831565549426
-            ],
-            [
-              0.2821923536439665,
-              0.7632201951633432
-            ],
-            [
-              0.33399044205495815,
-              0.7386932541366145
-            ],
-            [
-              0.393757467144564,
-              0.7141663131098854
-            ],
-            [
-              0.43360215053763435,
-              0.7028468392023758
-            ],
-            [
-              0.3818040621266427,
-              0.7028468392023758
-            ],
-            [
-              0.3393040621266427,
-              0.6934153585065762
-            ],
-            [
-              0.30211469534050167,
-              0.6745481544336019
-            ],
-            [
-              0.3207078853046594,
-              0.672664403903267
-            ],
-            [
-              0.363210872162485,
-              0.6858676283411116
-            ],
-            [
-              0.40305555555555567,
-              0.6896436147645311
-            ],
-            [
-              0.4575089605734766,
-              0.6896436147645311
-            ],
-            [
-              0.51860513739546,
-              0.6594569367840476
-            ]
-          ],
-          [
-            [
-              0.8625955794504182,
-              0.625498515061519
-            ],
-            [
-              0.8798626045400239,
-              0.625498515061519
-            ],
-            [
-              0.9077538829151732,
-              0.672664403903267
-            ],
-            [
-              0.9409587813620072,
-              0.7368052609249044
-            ],
-            [
-              0.9781451612903226,
-              0.795290623674162
-            ],
-            [
-              0.9861140979689368,
-              0.827361052184981
-            ],
-            [
-              0.9768189964157707,
-              0.8443402630462451
-            ],
-            [
-              0.9861140979689368,
-              0.9028256257955027
-            ],
-            [
-              0.9940830346475507,
-              0.9650827322868052
-            ],
-            [
-              0.9993966547192352,
-              0.9990411540093338
-            ],
-            [
-              0.9874432497013143,
-              0.9820619431480697
-            ],
-            [
-              0.9794743130227,
-              0.9499915146372507
-            ],
-            [
-              0.9675209080047791,
-              0.9047136190072125
-            ],
-            [
-              0.963536439665472,
-              0.8556597369537547
-            ],
-            [
-              0.9489277180406214,
-              0.8839584217225286
-            ],
-            [
-              0.9117383512544803,
-              0.9084853627492576
-            ],
-            [
-              0.8692383512544803,
-              0.9348960543063217
-            ],
-            [
-              0.8280645161290322,
-              0.9537632583792959
-            ],
-            [
-              0.8068130227001195,
-              0.9669707254985149
-            ],
-            [
-              0.8161111111111111,
-              0.9499915146372507
-            ],
-            [
-              0.854626642771804,
-              0.9198048366567669
-            ],
-            [
-              0.899784946236559,
-              0.8915061518879931
-            ],
-            [
-              0.9422849462365592,
-              0.8537759864234198
-            ],
-            [
-              0.9542383512544803,
-              0.8330207891387358
-            ],
-            [
-              0.9250209080047791,
-              0.8462282562579552
-            ],
-            [
-              0.8944713261648745,
-              0.8481162494696649
-            ],
-            [
-              0.8519713261648745,
-              0.8349087823504455
-            ],
-            [
-              0.8187664277180405,
-              0.8160415782774713
-            ],
-            [
-              0.8015023894862605,
-              0.8028383538396267
-            ],
-            [
-              0.8147819593787337,
-              0.7990623674162072
-            ],
-            [
-              0.8533004778972522,
-              0.8160415782774713
-            ],
-            [
-              0.8851762246117084,
-              0.8235893084429359
-            ],
-            [
-              0.9183781362007167,
-              0.8235893084429359
-            ],
-            [
-              0.9475985663082438,
-              0.8122698345354266
-            ],
-            [
-              0.9290053763440861,
-              0.7726516758591431
-            ],
-            [
-              0.9011140979689367,
-              0.7179422995333049
-            ],
-            [
-              0.8732228195937873,
-              0.6632286805260923
-            ]
-          ],
-          [
-            [
-              0.4535244922341695,
-              0.7066228256257956
-            ],
-            [
-              0.4707915173237754,
-              0.7047348324140859
-            ],
-            [
-              0.4933691756272402,
-              0.7047348324140859
-            ],
-            [
-              0.515946833930705,
-              0.7028468392023758
-            ],
-            [
-              0.5265740740740742,
-              0.7009630886720407
-            ],
-            [
-              0.5345430107526881,
-              0.7047348324140859
-            ],
-            [
-              0.5225896057347671,
-              0.7103945693678403
-            ],
-            [
-              0.5000089605734767,
-              0.7141663131098854
-            ],
-            [
-              0.4707915173237754,
-              0.7179422995333049
-            ],
-            [
-              0.4535244922341695,
-              0.7179422995333049
-            ]
-          ]
-        ],
+        "polygons": [],
         "exclude": [],
-        "pixel_sha256": "3981dcd56ab93b91ba2d2202ade1768eec2a68aeedb1adacf70726572259e913",
         "review": {
           "status": "reviewed",
-          "date": "2026-10-14",
-          "notes": "Visible bird silhouette, including both legs and all visible toes. Background log and reeds omitted from the cutout; original occlusions and small ambiguous source-colored edge remnants retained.",
-          "limitation": "Visible original bird area, with fine feather and toe edges approximated by reviewed polygons; not a biological body-area measurement."
+          "date": "2026-12-30",
+          "scope": "Reviewed the bird silhouette against dark and paper backgrounds."
         }
       },
       "review": {
         "status": "reviewed",
-        "date": "2026-10-14",
-        "species_check": "Porzana carolina; Printed 2 above the left bird's back; caption identifies female 2.",
-        "orientation": "Horizontal body, head facing left, raised tail to the right; feet stand on the original log.",
-        "crop": "Complete visible bill, head, raised tail, body and fine toes traced. Rear feathers end at the original overlap with the central male; the neighbouring bird and background log are omitted.",
-        "limitation": "The rear wing edge is partly hidden by the male in the original plate; that natural occlusion remains.",
-        "scope": "Individually compared full prepared RGBA on paper and neutral backgrounds against the original plate, with independent visual review of visible anatomy, silhouette, orientation and retained objects. Labels describe the historical figure, not sex or age inferred from detections.",
+        "date": "2026-12-30",
+        "species_check": "Sora. Compared with the female on Audubon’s plate 233. The olive bill, red iris, pale throat, marked wings, barred flanks and long toes match the walking bird.",
+        "orientation": "Walking left with neck extended, tail raised and one leg trailing to the right.",
+        "crop": "Restored the lower bill, mouth line and continuous upper throat using the female on plate 233 as a reference. Removed the angular notch below the bill. The rear outline is interpreted where the neighboring bird overlaps the original. Bill, tail and extremities fit within the transparent canvas.",
+        "scope": "Compared with the source on a contrasting background and on paper. AI-assisted interpretation can affect feather, bill and foot details.",
         "reviewed_source_sha256": "df4314d8e527a583357dbf31bba0f237e5ea5ef7d3a5a0fd3e08ade4ed5ca8b3",
-        "reviewed_pixel_sha256": "3981dcd56ab93b91ba2d2202ade1768eec2a68aeedb1adacf70726572259e913",
-        "reviewed_sha256": "39b9ba03e12186f25f67c23c41582d7fc9265be6918ba60b4ff68df259b94858"
+        "reviewed_pixel_sha256": "dc0a43afc407efd283a95adae1855b7cbb02e51e1108f5df335768affae1520a",
+        "reviewed_sha256": "50a7f2037661fd21b9210f16437ec27508f93fd15c711872dead87a8b0895ea8"
       },
       "source_collection": "audubon-public-domain-reviewed",
       "source_revision": "1aafa158181a616ae393835db0be0755e978875ace640efdfb2eb54e7a7fc46b",
       "file": "birds/sora-audubon-233-left.png",
       "group": "birds",
-      "description": "Historical bird",
+      "description": "Edited cutout",
       "credit_title": "Audubon · Sora · Female · walking left",
-      "attribution": "John James Audubon, The Birds of America, plate 233; scan credited to University of Pittsburgh via Wikimedia Commons (public domain). Preparation by FederFunk Naturalist (chiamaslab), 2026. CC BY 4.0 applies to any original contributions only.",
-      "changes": "FederFunk: manually traced alpha contour, tight bounding crop, and proportional resize to at most 1400 pixels. Original source pigment and orientation retained; no painting, generative fill, reconstructed anatomy, recoloring or white-key removal. Original occlusions remain. Composition and approved display color conversion occur only when rendered.",
+      "attribution": "John James Audubon, The Birds of America, plate 233; scan credited to University of Pittsburgh via Wikimedia Commons (public domain). Preparation by FederFunk Naturalist (chiamaslab), 2026. CC BY 4.0 applies to any original contributions only. FederFunk / chiamaslab, 2026-12-30. AI-assisted bill and throat restoration with OpenAI image editing. Original contributions shared under CC BY 4.0.",
+      "changes": "FederFunk traced, cropped and resized the source illustration. FederFunk made an AI-assisted edit on 2026-12-30. Restored the lower bill, mouth line and continuous upper throat using the female on plate 233 as a reference. Removed the angular notch below the bill. The rear outline is interpreted where the neighboring bird overlaps the original. Fine details may differ from the print. The historical illustration remains public domain.",
       "contribution_url": "https://github.com/chiamaslab/federfunk-artwork",
       "contribution_rights_url": "https://creativecommons.org/licenses/by/4.0/",
-      "prior_file_sha256": "d4f3815a1cddda144a1940d2a7c9e799e1f2422a37242ae7c4af5bd4a97960f6"
+      "prior_file_sha256": "d4f3815a1cddda144a1940d2a7c9e799e1f2422a37242ae7c4af5bd4a97960f6",
+      "edit_method": "AI-assisted bill and throat restoration"
     },
     {
       "id": "sora-audubon-233-center",
@@ -8779,5 +8066,6 @@
       "rights_url": "https://creativecommons.org/licenses/by/4.0/",
       "prior_file_sha256": "770bbc96944bd616d4eee72536eb95cb323eaa99c51a951220a9e00d1e742e19"
     }
-  ]
+  ],
+  "version": "1.1.1"
 }

@@ -3,9 +3,9 @@ FederFunk Naturalist  /  Credits by image
 American Crow  /  Corvus brachyrhynchos
 birds/american-crow-audubon.png
 Audubon, 1827–1838
-John James Audubon. Source via Wikimedia Commons. Preparation by FederFunk Naturalist (chiamaslab), 2026. CC BY 4.0 applies to any original contributions only.
+John James Audubon. Source via Wikimedia Commons. Preparation by FederFunk Naturalist (chiamaslab), 2026. CC BY 4.0 applies to any original contributions only. FederFunk / chiamaslab, 2026-12-30. AI-assisted edge cleanup and support removal with OpenAI image editing. Original contributions shared under CC BY 4.0.
 Public domain
-FederFunk traced the silhouette, applied an alpha mask, cropped the figure and resized it for display.
+FederFunk traced, cropped and resized the source illustration. FederFunk made an AI-assisted edit on 2026-12-30. Removed cream and green slivers along the wing, tail, belly and legs. Reconstructed the shin and curled toes where stems and wood had covered them. Fine details may differ from the print. The historical illustration remains public domain.
 https://commons.wikimedia.org/wiki/File:156_American_Crow.jpg
 https://commons.wikimedia.org/wiki/File:156_American_Crow.jpg#Licensing
 https://github.com/chiamaslab/federfunk-artwork
@@ -489,9 +489,9 @@ https://creativecommons.org/licenses/by/4.0/
 House Finch  /  Haemorhous mexicanus
 birds/fugleramme-haemorhous-mexicanus.png
 Audubon · leaning male · Fugleramme
-John James Audubon; Robert Havell; historical plate, cutout and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Courtesy of the John James Audubon Center at Mill Grove, Montgomery County Audubon Collection, and Zebra Publishing. Prepared artwork: CC BY-SA 4.0.
+John James Audubon; Robert Havell; historical plate, cutout and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Courtesy of the John James Audubon Center at Mill Grove, Montgomery County Audubon Collection, and Zebra Publishing. Prepared artwork: CC BY-SA 4.0. FederFunk / chiamaslab, 2026-12-30. AI-assisted edge cleanup and support removal with OpenAI image editing. Adaptation under CC BY-SA 4.0.
 CC BY-SA 4.0
-Upstream: historical plate cut and digitally restored for Fugleramme, with paper halo. Federfunk: lossless RGBA WebP-to-PNG conversion only; no new painted, generated or reconstructed anatomy. Composition, resizing and optional display color conversion occur only at render time.
+Fugleramme cut out and digitally restored the historical illustration. FederFunk made an AI-assisted edit on 2026-12-30. Removed the pale paper border and the twig across both feet. Separated the toes and restored the claw outlines. Fine details may differ from the print. Adaptation shared under CC BY-SA 4.0.
 https://media.audubon.org/boa_illustration/plate-424-lazuli-finch.jpg
 https://github.com/arnegiacomo/fugleramme/blob/33b943b41222b980f7bde913f3453028ea401fe7/assets/artwork/classic/birds/haemorhous-mexicanus.webp
 https://github.com/arnegiacomo/fugleramme/blob/33b943b41222b980f7bde913f3453028ea401fe7/assets/artwork/classic/ATTRIBUTION.md
@@ -534,9 +534,9 @@ https://creativecommons.org/licenses/by/4.0/
 Lesser Goldfinch  /  Spinus psaltria
 birds/lesser-goldfinch-brooks-male.png
 The birds of California, plate 18 · 1923
-Allan Brooks; Biodiversity Heritage Library / Smithsonian Libraries, CC BY 2.0. Cropped, masked and resized. Preparation by FederFunk Naturalist (chiamaslab), 2026. CC BY 4.0 applies to any original contributions only.
+Allan Brooks; Biodiversity Heritage Library / Smithsonian Libraries, CC BY 2.0. Cropped, masked and resized. Preparation by FederFunk Naturalist (chiamaslab), 2026. CC BY 4.0 applies to any original contributions only. FederFunk / chiamaslab, 2026-12-30. AI-assisted edge cleanup and support removal with OpenAI image editing. Original contributions shared under CC BY 4.0.
 CC BY 2.0 (source scan; historical illustration public domain)
-FederFunk traced the silhouette, applied an alpha mask, cropped the figure and resized it for display.
+FederFunk traced, cropped and resized the source illustration. FederFunk made an AI-assisted edit on 2026-12-30. Removed the pale strip on the back, the stem crossing the rump and the twig and paper beneath the belly. Reconstructed parts of the olive feathers and both feet. Fine details may differ from the print. The historical illustration remains public domain. Source scan under CC BY 2.0.
 https://commons.wikimedia.org/wiki/File:The_birds_of_California_%28Plate_18%29_%287699539986%29.jpg
 https://www.biodiversitylibrary.org/page/39754137
 https://creativecommons.org/licenses/by/2.0/
@@ -614,9 +614,9 @@ https://creativecommons.org/licenses/by-sa/4.0/
 Pine Grosbeak  /  Pinicola enucleator
 birds/fugleramme-na-pinicola-enucleator-2.png
 von Wright, Svenska Fåglar · Fugleramme
-Magnus, Wilhelm and Ferdinand von Wright; rawpixel digitization; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0.
+Magnus, Wilhelm and Ferdinand von Wright; rawpixel digitization; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0. FederFunk / chiamaslab, 2026-12-30. AI-assisted edge cleanup and support removal with OpenAI image editing. Adaptation under CC BY-SA 4.0.
 CC BY-SA 4.0
-Upstream: historical plate cut and digitally restored for Fugleramme, with a pale paper halo on some figures. FederFunk: lossless RGBA WebP-to-PNG conversion only; no painted, generated or reconstructed anatomy. Composition, resizing and display color conversion occur only at render time.
+Fugleramme cut out and digitally restored the historical illustration. FederFunk made an AI-assisted edit on 2026-12-30. Removed the broad ivory border, diagonal stalk and paper around the feet. Reconstructed the exposed claws and kept the pale wing bars. Fine details may differ from the print. Adaptation shared under CC BY-SA 4.0.
 https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00228.jpg
 https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/birds/pinicola-enucleator-2.webp
 https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/ATTRIBUTION.md
@@ -703,9 +703,9 @@ https://creativecommons.org/licenses/by/4.0/
 Ruby-crowned Kinglet  /  Corthylio calendula
 birds/fugleramme-na-corthylio-calendula.png
 Audubon, Birds of America · Fugleramme
-John James Audubon; Robert Havell; courtesy of the John James Audubon Center at Mill Grove, Montgomery County Audubon Collection, and Zebra Publishing; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0.
+John James Audubon; Robert Havell; courtesy of the John James Audubon Center at Mill Grove, Montgomery County Audubon Collection, and Zebra Publishing; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0. FederFunk / chiamaslab, 2026-12-30. AI-assisted edge cleanup and support removal with OpenAI image editing. Adaptation under CC BY-SA 4.0.
 CC BY-SA 4.0
-Upstream: historical plate cut and digitally restored for Fugleramme, with a pale paper halo on some figures. FederFunk: lossless RGBA WebP-to-PNG conversion only; no painted, generated or reconstructed anatomy. Composition, resizing and display color conversion occur only at render time.
+Fugleramme cut out and digitally restored the historical illustration. FederFunk made an AI-assisted edit on 2026-12-30. Removed the cream margin and twig. Restored the slim diagonal leg and the visible toes against the pale belly. Fine details may differ from the print. Adaptation shared under CC BY-SA 4.0.
 https://www.audubon.org/art/birds-of-america/ruby-crowned-wren
 https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/birds/corthylio-calendula.webp
 https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/ATTRIBUTION.md
@@ -748,9 +748,9 @@ The complete notice is included in MIT.txt.
 Sora  /  Porzana carolina
 birds/sora-audubon-233-left.png
 Audubon · Sora · Female · walking left
-John James Audubon, The Birds of America, plate 233; scan credited to University of Pittsburgh via Wikimedia Commons (public domain). Preparation by FederFunk Naturalist (chiamaslab), 2026. CC BY 4.0 applies to any original contributions only.
+John James Audubon, The Birds of America, plate 233; scan credited to University of Pittsburgh via Wikimedia Commons (public domain). Preparation by FederFunk Naturalist (chiamaslab), 2026. CC BY 4.0 applies to any original contributions only. FederFunk / chiamaslab, 2026-12-30. AI-assisted bill and throat restoration with OpenAI image editing. Original contributions shared under CC BY 4.0.
 Public domain
-FederFunk: manually traced alpha contour, tight bounding crop, and proportional resize to at most 1400 pixels. Original source pigment and orientation retained; no painting, generative fill, reconstructed anatomy, recoloring or white-key removal. Original occlusions remain. Composition and approved display color conversion occur only when rendered.
+FederFunk traced, cropped and resized the source illustration. FederFunk made an AI-assisted edit on 2026-12-30. Restored the lower bill, mouth line and continuous upper throat using the female on plate 233 as a reference. Removed the angular notch below the bill. The rear outline is interpreted where the neighboring bird overlaps the original. Fine details may differ from the print. The historical illustration remains public domain.
 https://commons.wikimedia.org/wiki/File:233_Sora_or_Rail.jpg
 https://commons.wikimedia.org/wiki/File:233_Sora_or_Rail.jpg#Licensing
 https://github.com/chiamaslab/federfunk-artwork
@@ -836,9 +836,9 @@ https://creativecommons.org/licenses/by-sa/4.0/
 Violet-green Swallow  /  Tachycineta thalassina
 birds/fugleramme-na-tachycineta-thalassina.png
 Audubon, Birds of America · Fugleramme
-John James Audubon; Robert Havell; courtesy of the John James Audubon Center at Mill Grove, Montgomery County Audubon Collection, and Zebra Publishing; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0.
+John James Audubon; Robert Havell; courtesy of the John James Audubon Center at Mill Grove, Montgomery County Audubon Collection, and Zebra Publishing; historical plate cut and digital restoration by Fugleramme / Arne Giacomo Munthe-Kaas. Prepared artwork: CC BY-SA 4.0. FederFunk / chiamaslab, 2026-12-30. AI-assisted edge cleanup with OpenAI image editing. Adaptation under CC BY-SA 4.0.
 CC BY-SA 4.0
-Upstream: historical plate cut and digitally restored for Fugleramme, with a pale paper halo on some figures. FederFunk: lossless RGBA WebP-to-PNG conversion only; no painted, generated or reconstructed anatomy. Composition, resizing and display color conversion occur only at render time.
+Fugleramme cut out and digitally restored the historical illustration. FederFunk made an AI-assisted edit on 2026-12-30. Removed the pale paper outline and stray horizontal lines. Kept the natural white cheek, throat and flank separate from the transparent surroundings. Fine details may differ from the print. Adaptation shared under CC BY-SA 4.0.
 https://commons.wikimedia.org/wiki/File:385_I._Bank_Swallow_-_2._Violet-green_Swallow.jpg
 https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/birds/tachycineta-thalassina.webp
 https://github.com/arnegiacomo/fugleramme/blob/4c41f772a0574e4348f6ff722b1acf97d536fc8b/assets/artwork/classic/ATTRIBUTION.md

@@ -5,8 +5,9 @@ Open index.html in a browser to browse the collection offline. Select a
 picture to see it at full resolution. Each entry includes credits, sources
 and notes about changes. Only external reference links need internet access.
 
-Choose Updated 24 to see the bird cutouts revised in version 1.1.0.
-They use the same filenames and species index as the previous release.
+Choose Latest 7 for the six edge cleanups and the repaired female Sora
+in version 1.1.1. Updated 31 includes those seven and all 24 cutouts
+from version 1.1.0. The filenames and species index have stayed the same.
 
 Using the artwork with FederFunk
 --------------------------------
@@ -49,7 +50,7 @@ https://creativecommons.org/licenses/by/4.0/
 
 For Fugleramme cutouts, keep the credits, change notices and CC BY-SA 4.0
 link. Share adaptations of those cutouts under the same terms. This includes
-the 25 AI-assisted Fugleramme edits. Two Allan Brooks source scans carry
+the 29 AI-assisted Fugleramme edits. Two Allan Brooks source scans carry
 CC BY 2.0 attribution. Include the full MIT notice with the eleven generated
 HABirdDashboard flight illustrations. Other historical source records
 identify public-domain originals. Terms are specific to individual images.

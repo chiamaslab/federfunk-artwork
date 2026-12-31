@@ -1,17 +1,22 @@
 # FederFunk Naturalist artwork
 
-[**Browse the gallery**](https://chiamaslab.github.io/federfunk-artwork/) · [Download all illustrations](https://github.com/chiamaslab/federfunk-artwork/releases/download/v1.1.0/FederFunk-Illustrations.zip) · [Download bats only](https://github.com/chiamaslab/federfunk-artwork/releases/download/v1.0.0/FederFunk-Bats.zip)
+[**Browse the gallery**](https://chiamaslab.github.io/federfunk-artwork/) · [Download all illustrations](https://github.com/chiamaslab/federfunk-artwork/releases/download/v1.1.1/FederFunk-Illustrations.zip) · [Download bats only](https://github.com/chiamaslab/federfunk-artwork/releases/download/v1.1.1/FederFunk-Bats.zip)
 
 89 transparent PNGs for nature displays, covering **63 bird species and
 9 bat species**. The 80 bird illustrations include alternate poses. Search
 by name, artist or license in the gallery. Select **Credits & reuse** under
 a drawing to see its sources and any edits.
 
-[**See the 24 updated birds**](https://chiamaslab.github.io/federfunk-artwork/#updated) in v1.1.0.
-We removed backgrounds, branches and other supports, including those in
-the Common Raven and Wild Turkey drawings. All filenames and species
-mappings are unchanged. To update a display, extract the full ZIP and
-use its `species.json` and PNGs together. The nine bats are unchanged.
+[**See the seven latest repairs**](https://chiamaslab.github.io/federfunk-artwork/#latest) in v1.1.1.
+We cleaned up the American Crow, leaning male House Finch, male Lesser
+Goldfinch, Pine Grosbeak, Ruby-crowned Kinglet and Violet-green Swallow.
+Audubon's plate 233 guided the repair of the walking female Sora's bill
+and throat.
+
+[All 31 updated birds](https://chiamaslab.github.io/federfunk-artwork/#updated)
+include the Common Raven and Wild Turkey from v1.1.0. The filenames and
+species index are unchanged. Extract the full ZIP and keep the PNGs,
+species index and credits together. The nine bats are unchanged.
 
 <table>
 <tr><td align="center"><img width="215" src="birds/black-capped-chickadee-fuertes.png" alt="Black-capped Chickadee"><br>Black-capped Chickadee</td>
@@ -31,7 +36,7 @@ including the applicable license and a description of your changes.
 For [FederFunk Naturalist](https://github.com/chiamaslab/federfunk/tree/main/naturalist),
 run one of these commands in the companion's `naturalist` directory using
 its Python environment. These commands fetch the edition pinned by your
-companion. If it pins v1.0.0, use the full ZIP above for the latest
+companion. If it pins an older version, use the full ZIP for the latest
 cutouts. See [the offline instructions](README.txt) for using the extracted
 folder with the renderer. Restart the companion after installation.
 
@@ -58,7 +63,7 @@ files = [root / name for name in names.get("Myotis lucifugus", [])]
 
 [manifest.json](manifest.json) records file and pixel SHA-256 hashes,
 scientific names, visual reviews, sources, edits and terms. [SHA256SUMS](SHA256SUMS)
-covers the release files. The [versioned release](https://github.com/chiamaslab/federfunk-artwork/releases/tag/v1.1.0)
+covers the release files. The [versioned release](https://github.com/chiamaslab/federfunk-artwork/releases/tag/v1.1.1)
 keeps these paths and hashes together.
 
 ## Provenance
