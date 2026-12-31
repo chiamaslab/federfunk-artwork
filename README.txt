@@ -5,11 +5,6 @@ Open index.html in a browser to browse the collection offline. Select a
 picture to see it at full resolution. Each entry includes credits, sources
 and notes about changes. Only external reference links need internet access.
 
-Choose Latest edit for the Audubon male Western Tanager in version 1.1.2.
-We removed the twig and cream border and reconstructed the toes.
-Updated 32 includes this bird and all 31 earlier repairs. The filenames
-and species index have stayed the same.
-
 Using the artwork with FederFunk
 --------------------------------
 Keep the folders and JSON files together. Load species.json on the machine

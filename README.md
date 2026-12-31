@@ -1,21 +1,11 @@
 # FederFunk Naturalist artwork
 
-[**Browse the gallery**](https://chiamaslab.github.io/federfunk-artwork/) · [Download all illustrations](https://github.com/chiamaslab/federfunk-artwork/releases/download/v1.1.2/FederFunk-Illustrations.zip) · [Download bats only](https://github.com/chiamaslab/federfunk-artwork/releases/download/v1.1.2/FederFunk-Bats.zip)
+[**Browse the gallery**](https://chiamaslab.github.io/federfunk-artwork/) · [Download all illustrations](https://github.com/chiamaslab/federfunk-artwork/releases/download/v1.1.3/FederFunk-Illustrations.zip) · [Download bats only](https://github.com/chiamaslab/federfunk-artwork/releases/download/v1.1.3/FederFunk-Bats.zip)
 
 89 transparent PNGs for nature displays, covering **63 bird species and
 9 bat species**. The 80 bird illustrations include alternate poses. Search
 by name, artist or license in the gallery. Select **Credits & reuse** under
 a drawing to see its sources and any edits.
-
-[**See the Audubon male Western Tanager**](https://chiamaslab.github.io/federfunk-artwork/#latest)
-in v1.1.2. We removed the twig and cream border and reconstructed the
-toes with AI-assisted editing. The colors are richer than in the source
-cutout. The singing male by Fuertes is unchanged.
-
-[All 32 updated birds](https://chiamaslab.github.io/federfunk-artwork/#updated)
-include the seven repairs from v1.1.1 and the 24 cutouts from v1.1.0.
-The filenames, species index and nine bats are unchanged. Extract the
-full ZIP and keep the PNGs, species index and credits together.
 
 <table>
 <tr><td align="center"><img width="215" src="birds/black-capped-chickadee-fuertes.png" alt="Black-capped Chickadee"><br>Black-capped Chickadee</td>
@@ -27,17 +17,18 @@ full ZIP and keep the PNGs, species index and credits together.
 
 ## Use with a display
 
-Open the extracted `index.html` for offline browsing. For a single image,
-use the PNG link under the drawing. Every PNG carries credit metadata.
+Extract the full ZIP and keep the PNGs, species index and credits together.
+Open `index.html` to browse offline. To download a single illustration,
+select the PNG link under the drawing. Each PNG includes its credits.
 Keep [the corresponding credit](CREDITS.txt) with any copy or exported print,
 including the applicable license and a description of your changes.
 
 For [FederFunk Naturalist](https://github.com/chiamaslab/federfunk/tree/main/naturalist),
 run one of these commands in the companion's `naturalist` directory using
-its Python environment. These commands fetch the edition pinned by your
-companion. If it pins an older version, use the full ZIP for the latest
-cutouts. See [the offline instructions](README.txt) for using the extracted
-folder with the renderer. Restart the companion after installation.
+its Python environment. The companion downloads a verified edition and
+applies the matching edits at display time. Restart the companion after
+installation. See [the offline instructions](README.txt) to use the full ZIP
+with your own renderer.
 
 ```sh
 python artwork_library.py --species "Myotis lucifugus" "Lasiurus cinereus"
@@ -62,7 +53,7 @@ files = [root / name for name in names.get("Myotis lucifugus", [])]
 
 [manifest.json](manifest.json) records file and pixel SHA-256 hashes,
 scientific names, visual reviews, sources, edits and terms. [SHA256SUMS](SHA256SUMS)
-covers the release files. The [versioned release](https://github.com/chiamaslab/federfunk-artwork/releases/tag/v1.1.2)
+covers the release files. The [versioned release](https://github.com/chiamaslab/federfunk-artwork/releases/tag/v1.1.3)
 keeps these paths and hashes together.
 
 ## Provenance
